@@ -4,8 +4,6 @@ A research pipeline for reconstructing tabletop objects with **SAM 3D Objects**,
 
 The current task uses a fixed-body Digit robot with a right-arm gripper to transfer a screwdriver, pliers, or adjustable wrench from a blue tote into a gray tote. SAM-derived visual assets are attached to simulated rigid bodies; separate collision geometry drives the physics.
 
-**Current status:** 2,000 successful, three-view episodes per item have been collected locally (6,000 total). The dataset is not included in this repository. No pi0.5 training has been run.
-
 **SAM 3D Objects was used to create the 3D Gaussian Splatting (3DGS) assets** and reconstructed meshes used by this environment. Metric 3DGS, meshes, collision parts, source images, and masks are included.
 
 ## Demonstration videos
