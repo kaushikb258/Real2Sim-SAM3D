@@ -10,11 +10,17 @@ The current task uses a fixed-body Digit robot with a right-arm gripper to trans
 
 Each approximately one-minute video contains **two complete successful episodes**, played faster for presentation. The layout is chin RGB (top left), wrist fisheye RGB (top right), side RGB (bottom left), and a moving elevated point-cloud view (bottom right).
 
-| Item | Video | Playback |
-| --- | --- | --- |
-| Screwdriver | [Watch / download](docs/videos/screwdriver_two_episodes_60s.mp4) | 2.27x |
-| Pliers | [Watch / download](docs/videos/pliers_two_episodes_60s.mp4) | 2.25x |
-| Wrench | [Watch / download](docs/videos/wrench_two_episodes_60s.mp4) | 2.41x |
+### Screwdriver
+
+https://github.com/user-attachments/assets/212c00c4-cb17-44d0-a5a8-0f187e53cb1e
+
+### Pliers
+
+https://github.com/user-attachments/assets/4f05abd3-a4ba-459d-af26-583d2a0b4bd5
+
+### Wrench
+
+https://github.com/user-attachments/assets/71cdd250-8b6d-423e-be73-f00aa4c23f6f
 
 All three compact demonstration videos are included directly in `docs/videos/`. The original recorded training data remains at its native timing.
 
