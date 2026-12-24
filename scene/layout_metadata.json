@@ -1,0 +1,37 @@
+{
+  "gripper": "dex1",
+  "source": "/home/kb/Real2Sim/vendor/unitree_ros/robots/g1_description/g1_29dof_mode_15_with_dex1_1.urdf",
+  "active_joints": [
+    "right_shoulder_pitch_joint",
+    "right_shoulder_roll_joint",
+    "right_shoulder_yaw_joint",
+    "right_elbow_joint",
+    "right_wrist_roll_joint",
+    "right_wrist_pitch_joint",
+    "right_wrist_yaw_joint",
+    "right_dex1_finger_joint_1",
+    "right_dex1_finger_joint_2"
+  ],
+  "nu": 9,
+  "nq": 9,
+  "totes_yaw_deg": 90,
+  "tote_gap_m": 0.0,
+  "tote_pair_offset_y_m": -0.14,
+  "status": "model_loaded; pick_and_place_not_validated",
+  "grasp_site_wrist_xyz": [
+    0.1715,
+    0,
+    0
+  ],
+  "jaw_aperture_formula_m": "0.04587683454 + q_finger_1 + q_finger_2",
+  "model_aperture_range_m": [
+    0.00587683454,
+    0.085
+  ],
+  "force_cap_per_jaw_N": 20,
+  "force_cap_total_N": 40,
+  "manufacturer_gripper_mass_kg": 0.55,
+  "manufacturer_friction_test_payload_kg": 5,
+  "manufacturer_url": "https://www.unitree.com/mobile/Dex1-1/",
+  "note": "Official collision mesh gives minimum opening 5.88 mm; do not assume it can pinch smaller objects. Mesh/inertial model may differ from current hardware."
+}

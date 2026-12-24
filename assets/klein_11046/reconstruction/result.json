@@ -1,0 +1,31 @@
+{
+  "asset_id": "klein_11046",
+  "seed": 42,
+  "seconds": 4.742313385009766,
+  "units": "SAM model units; metric calibration pending",
+  "pose": {
+    "scale": [
+      [
+        2.228452444076538,
+        2.228452444076538,
+        2.228452444076538
+      ]
+    ],
+    "translation": [
+      [
+        0.1237841248512268,
+        -0.1472093164920807,
+        1.896928310394287
+      ]
+    ],
+    "rotation": [
+      [
+        0.8089327216148376,
+        -0.06525561213493347,
+        0.042027488350868225,
+        -0.5827547907829285
+      ]
+    ]
+  },
+  "status": "reconstructed_pending_geometry_and_scale_review"
+}

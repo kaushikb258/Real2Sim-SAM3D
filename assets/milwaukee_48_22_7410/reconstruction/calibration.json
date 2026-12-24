@@ -1,0 +1,36 @@
+{
+  "units": "meters",
+  "uniform_scale": 0.25607801453089946,
+  "raw_center": [
+    0.0006868314015202603,
+    -0.004312003876117937,
+    0.0005756745962394657
+  ],
+  "raw_to_metric_rotation": [
+    [
+      -0.01098030133899125,
+      0.9999390852732571,
+      -0.0011219293143154181
+    ],
+    [
+      0.9999164350304158,
+      0.010987694856138337,
+      0.006811278720750757
+    ],
+    [
+      0.006823191230524573,
+      -0.0010470456674686879,
+      -0.9999761735945522
+    ]
+  ],
+  "target_length_m": 0.254,
+  "metric_mesh_extents": [
+    0.254,
+    0.07695563528415578,
+    0.016545612297305275
+  ],
+  "notes": [
+    "Nominal/retailer overall length applied to longest principal-axis extent; reconstruction accuracy still requires review."
+  ],
+  "status": "provisional_pending_shape_review"
+}

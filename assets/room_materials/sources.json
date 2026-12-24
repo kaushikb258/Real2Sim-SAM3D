@@ -1,0 +1,30 @@
+[
+  {
+    "asset": "concrete_floor_02",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/concrete_floor_02",
+    "download": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/concrete_floor_02/concrete_floor_02_diff_4k.jpg",
+    "sha256": "a583f2b42e921e9e85be823cc5fd59e32ab4a94a7866e196287e6651d12187d5"
+  },
+  {
+    "asset": "plastered_wall_02",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/plastered_wall_02",
+    "download": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/plastered_wall_02/plastered_wall_02_diff_4k.jpg",
+    "sha256": "dc3fbfbf4706938b4dac590c3c86c22e4d24dde4e831b28d1e27b06f85d22811"
+  },
+  {
+    "asset": "large_grey_tiles",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/large_grey_tiles",
+    "download": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/large_grey_tiles/large_grey_tiles_diff_4k.jpg",
+    "sha256": "52ab7e590570afe497dc7a81272c5bb7faee8c939128c2a395dc51bf820bd05b"
+  },
+  {
+    "asset": "beige_wall_001",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/beige_wall_001",
+    "download": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/beige_wall_001/beige_wall_001_diff_4k.jpg",
+    "sha256": "80062445c4122f72bd067cbc4ac511146c6a7de4a3bb4fe78237c9838e4def37"
+  }
+]

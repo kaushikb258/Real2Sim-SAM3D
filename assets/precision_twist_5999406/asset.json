@@ -1,0 +1,49 @@
+{
+  "asset_id": "precision_twist_5999406",
+  "model": "5999406",
+  "name": "Precision Twist Drill R40C Screw Machine Drill Bit",
+  "source_url": "https://www.mscdirect.com/product/details/78544541",
+  "reference_image": "reference/product.jpg",
+  "image_url": "https://cdn.mscdirect.com/global/images/ProductImages/7854454-23.jpg",
+  "dimensions": {
+    "overall_length": {
+      "inches": 2.5,
+      "meters": 0.0635
+    },
+    "diameter": {
+      "inches": 0.25,
+      "meters": 0.00635
+    },
+    "shank_diameter": {
+      "inches": 0.25,
+      "meters": 0.00635
+    },
+    "flute_length": {
+      "inches": 1.375,
+      "meters": 0.034925
+    },
+    "point_angle_degrees": 135
+  },
+  "scale_reference": "overall_length",
+  "status": "reconstructed_pending_simulation_validation",
+  "mass_kg": null,
+  "friction": null,
+  "inertia": null,
+  "retrieved_date": "2026-12-18",
+  "simulation_assumption": "Rigid body in photographed pose for initial pick-and-place.",
+  "reference_image_sha256": "6141cdf0eb669102a1011bc334f8694d74429ed10cf8bf563fe26aebf8f60715",
+  "sam_input": {
+    "rgb": "sam_input/rgb.png",
+    "mask": "sam_input/mask.png",
+    "mask_method": "white-background connected component with manually specified wrench crops",
+    "mask_status": "draft_pending_review"
+  },
+  "reconstruction": {
+    "gaussian_ply": "reconstruction/gaussians_raw.ply",
+    "mesh_glb": "reconstruction/mesh_raw.glb",
+    "turntable": "reconstruction/splat_turntable.mp4",
+    "multi_view": "reconstruction/splat_views.jpg",
+    "metric_calibration": "reconstruction/calibration.json"
+  },
+  "calibration": "reconstruction/calibration.json"
+}

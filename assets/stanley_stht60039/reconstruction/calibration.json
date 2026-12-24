@@ -1,0 +1,36 @@
+{
+  "units": "meters",
+  "uniform_scale": 0.19044518505152755,
+  "raw_center": [
+    -0.0006099412498274323,
+    4.052587011696418e-05,
+    0.00032249270713459064
+  ],
+  "raw_to_metric_rotation": [
+    [
+      -0.0006057373792954929,
+      0.9999459033667193,
+      -0.010383805773561312
+    ],
+    [
+      0.99999473234975,
+      0.0005725898978305279,
+      -0.003194904311720893
+    ],
+    [
+      -0.0031887858158669985,
+      -0.01038568634826912,
+      -0.9999409828405353
+    ]
+  ],
+  "target_length_m": 0.1903350649350649,
+  "metric_mesh_extents": [
+    0.1903350649350649,
+    0.02640712971215685,
+    0.024253580072539395
+  ],
+  "notes": [
+    "Approximate length derived from 4-inch shaft and source-image landmarks: tip x=8, handle join x=316, end x=585. Not a measured overall length."
+  ],
+  "status": "provisional_pending_shape_review"
+}

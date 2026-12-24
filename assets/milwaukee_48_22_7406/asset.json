@@ -1,0 +1,42 @@
+{
+  "asset_id": "milwaukee_48_22_7406",
+  "model": "48-22-7406",
+  "set_model": "48-22-7400",
+  "name": "Milwaukee 6 in. Adjustable Wrench",
+  "source_url": "https://www.acehardware.com/departments/tools/hand-tools/wrenches/2802841",
+  "dimension_source_url": "https://www.milwaukeetool.com/products/details/2-pc-6-10-adjustable-wrench-set/48-22-7400",
+  "reference_image": "../milwaukee_48_22_7400/reference/product.webp",
+  "image_url": "https://www.milwaukeetool.com/--/web-images/sc/23d508f33777485ea8c7bed8893bf099?hash=3988b8a9d63e2f850657878df5481c0d&lang=en",
+  "dimensions": {
+    "nominal_length": {
+      "inches": 6,
+      "meters": 0.15239999999999998,
+      "source_section": "Manufacturer included-tools description"
+    },
+    "thickness": null
+  },
+  "scale_reference": "nominal_length",
+  "scale_note": "Do not use the set-level 7.1-inch listing dimension for an individual wrench.",
+  "preprocessing_required": "Separate object mask for each wrench in the shared product image.",
+  "simulation_assumption": "Rigid body with jaw fixed in photographed pose.",
+  "status": "reconstructed_pending_simulation_validation",
+  "retrieved_date": "2026-12-18",
+  "friction": null,
+  "inertia": null,
+  "mass_kg": null,
+  "reference_image_sha256": "0a8f3f52cb3a0098bd5aeb1b9c666552c31ba910fd068e1a14393dc1eb7fc3dc",
+  "sam_input": {
+    "rgb": "sam_input/rgb.png",
+    "mask": "sam_input/mask.png",
+    "mask_method": "white-background connected component with manually specified wrench crops",
+    "mask_status": "draft_pending_review"
+  },
+  "reconstruction": {
+    "gaussian_ply": "reconstruction/gaussians_raw.ply",
+    "mesh_glb": "reconstruction/mesh_raw.glb",
+    "turntable": "reconstruction/splat_turntable.mp4",
+    "multi_view": "reconstruction/splat_views.jpg",
+    "metric_calibration": "reconstruction/calibration.json"
+  },
+  "calibration": "reconstruction/calibration.json"
+}

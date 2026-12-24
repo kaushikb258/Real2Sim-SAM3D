@@ -1,0 +1,7 @@
+{
+  "sam-3d-objects": "f91db411c50efee93d8db7aeb323885650f6f722",
+  "vendor/pytorch3d": "47f40e388a0273756371c9b70838f54061d59177",
+  "vendor/unitree_mujoco": "1eb6642e3f3fdfb7fb13a9794fd6a2dd93ea0e7d",
+  "vendor/unitree_ros": "37e8cf528f1e2bded0cd615b63b7b66b6881b3cc",
+  "vendor/openpi": "215abfb217dbac7d5f1273282331b9b1866c0479"
+}

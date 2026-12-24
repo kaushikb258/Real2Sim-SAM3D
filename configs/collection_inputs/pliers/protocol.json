@@ -1,0 +1,33 @@
+{
+  "trials": 24000,
+  "locations": 1000,
+  "angles_per_location": 24,
+  "sampling_seed": 202612192400003,
+  "ranges": {
+    "x": [
+      0.02,
+      0.25
+    ],
+    "y": [
+      -0.15,
+      0.1
+    ],
+    "angle_deg": [
+      0,
+      360
+    ]
+  },
+  "mass_kg": 0.1,
+  "nominal_force_N": 40,
+  "candidate_order": [
+    "A20",
+    "A25",
+    "B40"
+  ],
+  "sampling": "New IID uniform XY and independent uniform yaw draws; retained rejections, no replacement. All 24 draws per location tested.",
+  "retry": "Reset identical object pose, robot home and planner seed for each candidate; stop after full placement success. Initial/settled geometry-clearance failures are common to all candidates and skip redundant retries.",
+  "controls": "Same validated local-tangent alignment, geometry-sized aperture and floor height, 15 degree fixed torso lean, 600 IK iterations, 48 starts per vertical orientation, 5mm waypoints, 3cm clearance, extension <=0.9, slow vertical final descent, 1.12m transfer height.",
+  "interpretation": "Green means successful full placement using at most three ordered candidate attempts. This maps a finite sampled region; future data uses fresh nearby poses with physics validation, not automatic reuse of these episodes.",
+  "training": "Not started",
+  "workers": 2
+}

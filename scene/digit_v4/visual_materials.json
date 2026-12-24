@@ -1,0 +1,1354 @@
+{
+  "source": "Digit V4 USD face material subsets",
+  "materials": [
+    {
+      "name": "digit_mat_c54caf3f53",
+      "source_name": "Alum",
+      "parameters": {
+        "rgba": [
+          0.8999999761581421,
+          0.8999999761581421,
+          0.8999999761581421,
+          1.0
+        ],
+        "specular": 0.9,
+        "shininess": 0.6890815794467926,
+        "reflectance": 0.1,
+        "emission": 0.0
+      }
+    },
+    {
+      "name": "digit_mat_f2d9fe6883",
+      "source_name": "Black",
+      "parameters": {
+        "rgba": [
+          0.02316886931657791,
+          0.02316886931657791,
+          0.02316886931657791,
+          1.0
+        ],
+        "specular": 0.5,
+        "shininess": 0.5,
+        "reflectance": 0.0,
+        "emission": 0.0
+      }
+    },
+    {
+      "name": "digit_mat_79d495a618",
+      "source_name": "Alum2",
+      "parameters": {
+        "rgba": [
+          0.8999999761581421,
+          0.8999999761581421,
+          1.0,
+          1.0
+        ],
+        "specular": 0.9,
+        "shininess": 0.6746411323547363,
+        "reflectance": 0.1,
+        "emission": 0.0
+      }
+    },
+    {
+      "name": "digit_mat_3b60c7f3fb",
+      "source_name": "Alum3",
+      "parameters": {
+        "rgba": [
+          1.0,
+          0.6499446034431458,
+          0.46964147686958313,
+          1.0
+        ],
+        "specular": 0.9,
+        "shininess": 0.6746411323547363,
+        "reflectance": 0.1,
+        "emission": 0.0
+      }
+    },
+    {
+      "name": "digit_mat_d8632e3d26",
+      "source_name": "Shell",
+      "parameters": {
+        "rgba": [
+          0.023660000413656235,
+          0.800000011920929,
+          0.6894500255584717,
+          1.0
+        ],
+        "specular": 0.5,
+        "shininess": 0.7368420958518982,
+        "reflectance": 0.0,
+        "emission": 0.0
+      }
+    },
+    {
+      "name": "digit_mat_6234adfcf5",
+      "source_name": "Plastic",
+      "parameters": {
+        "rgba": [
+          0.800000011920929,
+          0.800000011920929,
+          0.800000011920929,
+          1.0
+        ],
+        "specular": 0.5,
+        "shininess": 0.871841162443161,
+        "reflectance": 0.0,
+        "emission": 0.0
+      }
+    },
+    {
+      "name": "digit_mat_85bab53156",
+      "source_name": "Translucent",
+      "parameters": {
+        "rgba": [
+          0.92,
+          0.94,
+          0.96,
+          0.85
+        ],
+        "specular": 0.5,
+        "shininess": 0.5,
+        "reflectance": 0.0,
+        "emission": 0.0
+      }
+    },
+    {
+      "name": "digit_mat_305148c589",
+      "source_name": "Eyes",
+      "parameters": {
+        "rgba": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "specular": 0.5,
+        "shininess": 0.5,
+        "reflectance": 0.0,
+        "emission": 1.0
+      }
+    },
+    {
+      "name": "digit_mat_d281101235",
+      "source_name": "Green_Led",
+      "parameters": {
+        "rgba": [
+          0.07722,
+          1.0,
+          0.0,
+          1.0
+        ],
+        "specular": 0.5,
+        "shininess": 0.5,
+        "reflectance": 0.0,
+        "emission": 1.0
+      }
+    },
+    {
+      "name": "digit_mat_301231a3ec",
+      "source_name": "Black2",
+      "parameters": {
+        "rgba": [
+          0.0745818093419075,
+          0.06064879149198532,
+          0.15211820602416992,
+          1.0
+        ],
+        "specular": 0.5,
+        "shininess": 0.8971119225025177,
+        "reflectance": 0.0,
+        "emission": 0.0
+      }
+    },
+    {
+      "name": "digit_mat_03b8daace8",
+      "source_name": "Aluminum_Anodized",
+      "parameters": {
+        "rgba": [
+          0.35,
+          0.35,
+          0.35,
+          1.0
+        ],
+        "specular": 0.5,
+        "shininess": 0.5,
+        "reflectance": 0.0,
+        "emission": 0.0
+      }
+    },
+    {
+      "name": "digit_mat_28bfc6d816",
+      "source_name": "unbound",
+      "parameters": {
+        "rgba": [
+          0.4,
+          0.4,
+          0.4,
+          1.0
+        ],
+        "specular": 0.5,
+        "shininess": 0.5,
+        "reflectance": 0.0,
+        "emission": 0.0
+      }
+    },
+    {
+      "name": "digit_mat_dc9567ab95",
+      "source_name": "Aluminum_Cast",
+      "parameters": {
+        "rgba": [
+          0.45,
+          0.45,
+          0.45,
+          1.0
+        ],
+        "specular": 0.5,
+        "shininess": 0.5,
+        "reflectance": 0.0,
+        "emission": 0.0
+      }
+    },
+    {
+      "name": "digit_mat_0b580bc562",
+      "source_name": "OmniPBR",
+      "parameters": {
+        "rgba": [
+          0.0,
+          0.018800832331180573,
+          0.03375530242919922,
+          1.0
+        ],
+        "specular": 0.9,
+        "shininess": 1.0,
+        "reflectance": 0.1,
+        "emission": 0.0
+      }
+    },
+    {
+      "name": "digit_mat_207509b0ec",
+      "source_name": "Plastic_ABS",
+      "parameters": {
+        "rgba": [
+          0.025,
+          0.025,
+          0.025,
+          1.0
+        ],
+        "specular": 0.5,
+        "shininess": 0.5,
+        "reflectance": 0.0,
+        "emission": 0.0
+      }
+    }
+  ],
+  "visuals": [
+    {
+      "name": "digit_visual_0_0",
+      "source_geom": "digit_mesh_0",
+      "body": "left_leg_hip_roll",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_0_0.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 11327
+    },
+    {
+      "name": "digit_visual_0_1",
+      "source_geom": "digit_mesh_0",
+      "body": "left_leg_hip_roll",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_0_1.obj",
+      "material": "digit_mat_f2d9fe6883",
+      "triangles": 46804
+    },
+    {
+      "name": "digit_visual_1_0",
+      "source_geom": "digit_mesh_1",
+      "body": "left_leg_hip_yaw",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_1_0.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 8847
+    },
+    {
+      "name": "digit_visual_1_1",
+      "source_geom": "digit_mesh_1",
+      "body": "left_leg_hip_yaw",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_1_1.obj",
+      "material": "digit_mat_f2d9fe6883",
+      "triangles": 1803
+    },
+    {
+      "name": "digit_visual_2_0",
+      "source_geom": "digit_mesh_2",
+      "body": "left_leg_hip_pitch",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_2_0.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 28677
+    },
+    {
+      "name": "digit_visual_2_1",
+      "source_geom": "digit_mesh_2",
+      "body": "left_leg_hip_pitch",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_2_1.obj",
+      "material": "digit_mat_f2d9fe6883",
+      "triangles": 6354
+    },
+    {
+      "name": "digit_visual_2_2",
+      "source_geom": "digit_mesh_2",
+      "body": "left_leg_hip_pitch",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_2_2.obj",
+      "material": "digit_mat_79d495a618",
+      "triangles": 1344
+    },
+    {
+      "name": "digit_visual_3_0",
+      "source_geom": "digit_mesh_3",
+      "body": "left_leg_achilles_rod",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_3_0.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 248
+    },
+    {
+      "name": "digit_visual_3_1",
+      "source_geom": "digit_mesh_3",
+      "body": "left_leg_achilles_rod",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_3_1.obj",
+      "material": "digit_mat_3b60c7f3fb",
+      "triangles": 1380
+    },
+    {
+      "name": "digit_visual_4_0",
+      "source_geom": "digit_mesh_4",
+      "body": "left_leg_knee",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_4_0.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 2312
+    },
+    {
+      "name": "digit_visual_5_0",
+      "source_geom": "digit_mesh_5",
+      "body": "left_leg_knee",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_5_0.obj",
+      "material": "digit_mat_d8632e3d26",
+      "triangles": 18184
+    },
+    {
+      "name": "digit_visual_5_1",
+      "source_geom": "digit_mesh_5",
+      "body": "left_leg_knee",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_5_1.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 10030
+    },
+    {
+      "name": "digit_visual_5_2",
+      "source_geom": "digit_mesh_5",
+      "body": "left_leg_knee",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_5_2.obj",
+      "material": "digit_mat_f2d9fe6883",
+      "triangles": 3144
+    },
+    {
+      "name": "digit_visual_6_0",
+      "source_geom": "digit_mesh_6",
+      "body": "left_leg_tarsus",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_6_0.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 16134
+    },
+    {
+      "name": "digit_visual_6_1",
+      "source_geom": "digit_mesh_6",
+      "body": "left_leg_tarsus",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_6_1.obj",
+      "material": "digit_mat_79d495a618",
+      "triangles": 838
+    },
+    {
+      "name": "digit_visual_6_2",
+      "source_geom": "digit_mesh_6",
+      "body": "left_leg_tarsus",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_6_2.obj",
+      "material": "digit_mat_3b60c7f3fb",
+      "triangles": 782
+    },
+    {
+      "name": "digit_visual_7_0",
+      "source_geom": "digit_mesh_7",
+      "body": "left_leg_toe_a",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_7_0.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 7966
+    },
+    {
+      "name": "digit_visual_8_0",
+      "source_geom": "digit_mesh_8",
+      "body": "left_leg_toe_a_rod",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_8_0.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 584
+    },
+    {
+      "name": "digit_visual_8_1",
+      "source_geom": "digit_mesh_8",
+      "body": "left_leg_toe_a_rod",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_8_1.obj",
+      "material": "digit_mat_3b60c7f3fb",
+      "triangles": 1148
+    },
+    {
+      "name": "digit_visual_9_0",
+      "source_geom": "digit_mesh_9",
+      "body": "left_leg_toe_b",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_9_0.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 7966
+    },
+    {
+      "name": "digit_visual_10_0",
+      "source_geom": "digit_mesh_10",
+      "body": "left_leg_toe_b_rod",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_10_0.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 224
+    },
+    {
+      "name": "digit_visual_10_1",
+      "source_geom": "digit_mesh_10",
+      "body": "left_leg_toe_b_rod",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_10_1.obj",
+      "material": "digit_mat_3b60c7f3fb",
+      "triangles": 1148
+    },
+    {
+      "name": "digit_visual_11_0",
+      "source_geom": "digit_mesh_11",
+      "body": "left_leg_toe_pitch",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_11_0.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 1873
+    },
+    {
+      "name": "digit_visual_12_0",
+      "source_geom": "digit_mesh_12",
+      "body": "left_leg_toe_roll",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_12_0.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 12225
+    },
+    {
+      "name": "digit_visual_12_1",
+      "source_geom": "digit_mesh_12",
+      "body": "left_leg_toe_roll",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_12_1.obj",
+      "material": "digit_mat_f2d9fe6883",
+      "triangles": 2809
+    },
+    {
+      "name": "digit_visual_13_0",
+      "source_geom": "digit_mesh_13",
+      "body": "left_arm_shoulder_pitch",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_13_0.obj",
+      "material": "digit_mat_f2d9fe6883",
+      "triangles": 13186
+    },
+    {
+      "name": "digit_visual_13_1",
+      "source_geom": "digit_mesh_13",
+      "body": "left_arm_shoulder_pitch",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_13_1.obj",
+      "material": "digit_mat_79d495a618",
+      "triangles": 848
+    },
+    {
+      "name": "digit_visual_13_2",
+      "source_geom": "digit_mesh_13",
+      "body": "left_arm_shoulder_pitch",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_13_2.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 32627
+    },
+    {
+      "name": "digit_visual_14_0",
+      "source_geom": "digit_mesh_14",
+      "body": "left_arm_shoulder_roll",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_14_0.obj",
+      "material": "digit_mat_f2d9fe6883",
+      "triangles": 4511
+    },
+    {
+      "name": "digit_visual_14_1",
+      "source_geom": "digit_mesh_14",
+      "body": "left_arm_shoulder_roll",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_14_1.obj",
+      "material": "digit_mat_79d495a618",
+      "triangles": 872
+    },
+    {
+      "name": "digit_visual_15_0",
+      "source_geom": "digit_mesh_15",
+      "body": "left_arm_shoulder_yaw",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_15_0.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 23497
+    },
+    {
+      "name": "digit_visual_15_1",
+      "source_geom": "digit_mesh_15",
+      "body": "left_arm_shoulder_yaw",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_15_1.obj",
+      "material": "digit_mat_f2d9fe6883",
+      "triangles": 4546
+    },
+    {
+      "name": "digit_visual_15_2",
+      "source_geom": "digit_mesh_15",
+      "body": "left_arm_shoulder_yaw",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_15_2.obj",
+      "material": "digit_mat_79d495a618",
+      "triangles": 1744
+    },
+    {
+      "name": "digit_visual_16_0",
+      "source_geom": "digit_mesh_16",
+      "body": "left_arm_elbow",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_16_0.obj",
+      "material": "digit_mat_f2d9fe6883",
+      "triangles": 3938
+    },
+    {
+      "name": "digit_visual_16_1",
+      "source_geom": "digit_mesh_16",
+      "body": "left_arm_elbow",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_16_1.obj",
+      "material": "digit_mat_79d495a618",
+      "triangles": 872
+    },
+    {
+      "name": "digit_visual_17_0",
+      "source_geom": "digit_mesh_17",
+      "body": "left_arm_wrist_roll",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_17_0.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 27945
+    },
+    {
+      "name": "digit_visual_17_1",
+      "source_geom": "digit_mesh_17",
+      "body": "left_arm_wrist_roll",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_17_1.obj",
+      "material": "digit_mat_f2d9fe6883",
+      "triangles": 11231
+    },
+    {
+      "name": "digit_visual_18_0",
+      "source_geom": "digit_mesh_18",
+      "body": "left_arm_wrist_pitch",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_18_0.obj",
+      "material": "digit_mat_6234adfcf5",
+      "triangles": 19831
+    },
+    {
+      "name": "digit_visual_18_1",
+      "source_geom": "digit_mesh_18",
+      "body": "left_arm_wrist_pitch",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_18_1.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 924
+    },
+    {
+      "name": "digit_visual_19_0",
+      "source_geom": "digit_mesh_19",
+      "body": "left_arm_wrist_yaw",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_19_0.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 9153
+    },
+    {
+      "name": "digit_visual_19_1",
+      "source_geom": "digit_mesh_19",
+      "body": "left_arm_wrist_yaw",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_19_1.obj",
+      "material": "digit_mat_79d495a618",
+      "triangles": 3296
+    },
+    {
+      "name": "digit_visual_19_2",
+      "source_geom": "digit_mesh_19",
+      "body": "left_arm_wrist_yaw",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_19_2.obj",
+      "material": "digit_mat_3b60c7f3fb",
+      "triangles": 1411
+    },
+    {
+      "name": "digit_visual_19_3",
+      "source_geom": "digit_mesh_19",
+      "body": "left_arm_wrist_yaw",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_19_3.obj",
+      "material": "digit_mat_f2d9fe6883",
+      "triangles": 2882
+    },
+    {
+      "name": "digit_visual_20_0",
+      "source_geom": "digit_mesh_20",
+      "body": "right_leg_hip_roll",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_20_0.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 11320
+    },
+    {
+      "name": "digit_visual_20_1",
+      "source_geom": "digit_mesh_20",
+      "body": "right_leg_hip_roll",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_20_1.obj",
+      "material": "digit_mat_f2d9fe6883",
+      "triangles": 46809
+    },
+    {
+      "name": "digit_visual_21_0",
+      "source_geom": "digit_mesh_21",
+      "body": "right_leg_hip_yaw",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_21_0.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 8847
+    },
+    {
+      "name": "digit_visual_21_1",
+      "source_geom": "digit_mesh_21",
+      "body": "right_leg_hip_yaw",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_21_1.obj",
+      "material": "digit_mat_f2d9fe6883",
+      "triangles": 1803
+    },
+    {
+      "name": "digit_visual_22_0",
+      "source_geom": "digit_mesh_22",
+      "body": "right_leg_hip_pitch",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_22_0.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 23610
+    },
+    {
+      "name": "digit_visual_22_1",
+      "source_geom": "digit_mesh_22",
+      "body": "right_leg_hip_pitch",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_22_1.obj",
+      "material": "digit_mat_f2d9fe6883",
+      "triangles": 4208
+    },
+    {
+      "name": "digit_visual_22_2",
+      "source_geom": "digit_mesh_22",
+      "body": "right_leg_hip_pitch",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_22_2.obj",
+      "material": "digit_mat_79d495a618",
+      "triangles": 904
+    },
+    {
+      "name": "digit_visual_23_0",
+      "source_geom": "digit_mesh_23",
+      "body": "right_leg_achilles_rod",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_23_0.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 248
+    },
+    {
+      "name": "digit_visual_23_1",
+      "source_geom": "digit_mesh_23",
+      "body": "right_leg_achilles_rod",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_23_1.obj",
+      "material": "digit_mat_3b60c7f3fb",
+      "triangles": 1380
+    },
+    {
+      "name": "digit_visual_24_0",
+      "source_geom": "digit_mesh_24",
+      "body": "right_leg_knee",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_24_0.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 2312
+    },
+    {
+      "name": "digit_visual_25_0",
+      "source_geom": "digit_mesh_25",
+      "body": "right_leg_knee",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_25_0.obj",
+      "material": "digit_mat_d8632e3d26",
+      "triangles": 16694
+    },
+    {
+      "name": "digit_visual_25_1",
+      "source_geom": "digit_mesh_25",
+      "body": "right_leg_knee",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_25_1.obj",
+      "material": "digit_mat_f2d9fe6883",
+      "triangles": 3144
+    },
+    {
+      "name": "digit_visual_25_2",
+      "source_geom": "digit_mesh_25",
+      "body": "right_leg_knee",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_25_2.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 9578
+    },
+    {
+      "name": "digit_visual_26_0",
+      "source_geom": "digit_mesh_26",
+      "body": "right_leg_tarsus",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_26_0.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 16168
+    },
+    {
+      "name": "digit_visual_26_1",
+      "source_geom": "digit_mesh_26",
+      "body": "right_leg_tarsus",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_26_1.obj",
+      "material": "digit_mat_3b60c7f3fb",
+      "triangles": 782
+    },
+    {
+      "name": "digit_visual_26_2",
+      "source_geom": "digit_mesh_26",
+      "body": "right_leg_tarsus",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_26_2.obj",
+      "material": "digit_mat_79d495a618",
+      "triangles": 838
+    },
+    {
+      "name": "digit_visual_27_0",
+      "source_geom": "digit_mesh_27",
+      "body": "right_leg_toe_a",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_27_0.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 7966
+    },
+    {
+      "name": "digit_visual_28_0",
+      "source_geom": "digit_mesh_28",
+      "body": "right_leg_toe_a_rod",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_28_0.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 584
+    },
+    {
+      "name": "digit_visual_28_1",
+      "source_geom": "digit_mesh_28",
+      "body": "right_leg_toe_a_rod",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_28_1.obj",
+      "material": "digit_mat_3b60c7f3fb",
+      "triangles": 1148
+    },
+    {
+      "name": "digit_visual_29_0",
+      "source_geom": "digit_mesh_29",
+      "body": "right_leg_toe_b",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_29_0.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 7966
+    },
+    {
+      "name": "digit_visual_30_0",
+      "source_geom": "digit_mesh_30",
+      "body": "right_leg_toe_b_rod",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_30_0.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 224
+    },
+    {
+      "name": "digit_visual_30_1",
+      "source_geom": "digit_mesh_30",
+      "body": "right_leg_toe_b_rod",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_30_1.obj",
+      "material": "digit_mat_3b60c7f3fb",
+      "triangles": 1148
+    },
+    {
+      "name": "digit_visual_31_0",
+      "source_geom": "digit_mesh_31",
+      "body": "right_leg_toe_pitch",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_31_0.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 1873
+    },
+    {
+      "name": "digit_visual_32_0",
+      "source_geom": "digit_mesh_32",
+      "body": "right_leg_toe_roll",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_32_0.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 12225
+    },
+    {
+      "name": "digit_visual_32_1",
+      "source_geom": "digit_mesh_32",
+      "body": "right_leg_toe_roll",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_32_1.obj",
+      "material": "digit_mat_f2d9fe6883",
+      "triangles": 2809
+    },
+    {
+      "name": "digit_visual_33_0",
+      "source_geom": "digit_mesh_33",
+      "body": "right_arm_shoulder_pitch",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_33_0.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 32621
+    },
+    {
+      "name": "digit_visual_33_1",
+      "source_geom": "digit_mesh_33",
+      "body": "right_arm_shoulder_pitch",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_33_1.obj",
+      "material": "digit_mat_f2d9fe6883",
+      "triangles": 13186
+    },
+    {
+      "name": "digit_visual_33_2",
+      "source_geom": "digit_mesh_33",
+      "body": "right_arm_shoulder_pitch",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_33_2.obj",
+      "material": "digit_mat_79d495a618",
+      "triangles": 848
+    },
+    {
+      "name": "digit_visual_34_0",
+      "source_geom": "digit_mesh_34",
+      "body": "right_arm_shoulder_roll",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_34_0.obj",
+      "material": "digit_mat_f2d9fe6883",
+      "triangles": 4511
+    },
+    {
+      "name": "digit_visual_34_1",
+      "source_geom": "digit_mesh_34",
+      "body": "right_arm_shoulder_roll",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_34_1.obj",
+      "material": "digit_mat_79d495a618",
+      "triangles": 1090
+    },
+    {
+      "name": "digit_visual_35_0",
+      "source_geom": "digit_mesh_35",
+      "body": "right_arm_shoulder_yaw",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_35_0.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 23508
+    },
+    {
+      "name": "digit_visual_35_1",
+      "source_geom": "digit_mesh_35",
+      "body": "right_arm_shoulder_yaw",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_35_1.obj",
+      "material": "digit_mat_f2d9fe6883",
+      "triangles": 4546
+    },
+    {
+      "name": "digit_visual_35_2",
+      "source_geom": "digit_mesh_35",
+      "body": "right_arm_shoulder_yaw",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_35_2.obj",
+      "material": "digit_mat_79d495a618",
+      "triangles": 1744
+    },
+    {
+      "name": "digit_visual_36_0",
+      "source_geom": "digit_mesh_36",
+      "body": "right_arm_elbow",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_36_0.obj",
+      "material": "digit_mat_f2d9fe6883",
+      "triangles": 3938
+    },
+    {
+      "name": "digit_visual_36_1",
+      "source_geom": "digit_mesh_36",
+      "body": "right_arm_elbow",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_36_1.obj",
+      "material": "digit_mat_79d495a618",
+      "triangles": 1090
+    },
+    {
+      "name": "digit_visual_37_0",
+      "source_geom": "digit_mesh_37",
+      "body": "right_arm_wrist_roll",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_37_0.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 27971
+    },
+    {
+      "name": "digit_visual_37_1",
+      "source_geom": "digit_mesh_37",
+      "body": "right_arm_wrist_roll",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_37_1.obj",
+      "material": "digit_mat_f2d9fe6883",
+      "triangles": 11231
+    },
+    {
+      "name": "digit_visual_38_0",
+      "source_geom": "digit_mesh_38",
+      "body": "right_arm_wrist_pitch",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_38_0.obj",
+      "material": "digit_mat_6234adfcf5",
+      "triangles": 19833
+    },
+    {
+      "name": "digit_visual_38_1",
+      "source_geom": "digit_mesh_38",
+      "body": "right_arm_wrist_pitch",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_38_1.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 1138
+    },
+    {
+      "name": "digit_visual_39_0",
+      "source_geom": "digit_mesh_39",
+      "body": "right_arm_wrist_yaw",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_39_0.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 9171
+    },
+    {
+      "name": "digit_visual_39_1",
+      "source_geom": "digit_mesh_39",
+      "body": "right_arm_wrist_yaw",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_39_1.obj",
+      "material": "digit_mat_3b60c7f3fb",
+      "triangles": 1411
+    },
+    {
+      "name": "digit_visual_39_2",
+      "source_geom": "digit_mesh_39",
+      "body": "right_arm_wrist_yaw",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_39_2.obj",
+      "material": "digit_mat_79d495a618",
+      "triangles": 3296
+    },
+    {
+      "name": "digit_visual_39_3",
+      "source_geom": "digit_mesh_39",
+      "body": "right_arm_wrist_yaw",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_39_3.obj",
+      "material": "digit_mat_f2d9fe6883",
+      "triangles": 2874
+    },
+    {
+      "name": "digit_visual_40_0",
+      "source_geom": "digit_mesh_40",
+      "body": "torso_base",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_40_0.obj",
+      "material": "digit_mat_85bab53156",
+      "triangles": 3716
+    },
+    {
+      "name": "digit_visual_41_0",
+      "source_geom": "digit_mesh_41",
+      "body": "torso_base",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_41_0.obj",
+      "material": "digit_mat_85bab53156",
+      "triangles": 5825
+    },
+    {
+      "name": "digit_visual_42_0",
+      "source_geom": "digit_mesh_42",
+      "body": "torso_base",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_42_0.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 3716
+    },
+    {
+      "name": "digit_visual_43_0",
+      "source_geom": "digit_mesh_43",
+      "body": "torso_base",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_43_0.obj",
+      "material": "digit_mat_305148c589",
+      "triangles": 4702
+    },
+    {
+      "name": "digit_visual_44_0",
+      "source_geom": "digit_mesh_44",
+      "body": "torso_base",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_44_0.obj",
+      "material": "digit_mat_d281101235",
+      "triangles": 871
+    },
+    {
+      "name": "digit_visual_45_0",
+      "source_geom": "digit_mesh_45",
+      "body": "torso_base",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_45_0.obj",
+      "material": "digit_mat_6234adfcf5",
+      "triangles": 5594
+    },
+    {
+      "name": "digit_visual_46_0",
+      "source_geom": "digit_mesh_46",
+      "body": "torso_base",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_46_0.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 5786
+    },
+    {
+      "name": "digit_visual_47_0",
+      "source_geom": "digit_mesh_47",
+      "body": "torso_base",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_47_0.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 5786
+    },
+    {
+      "name": "digit_visual_48_0",
+      "source_geom": "digit_mesh_48",
+      "body": "torso_base",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_48_0.obj",
+      "material": "digit_mat_f2d9fe6883",
+      "triangles": 3813
+    },
+    {
+      "name": "digit_visual_49_0",
+      "source_geom": "digit_mesh_49",
+      "body": "torso_base",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_49_0.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 588
+    },
+    {
+      "name": "digit_visual_50_0",
+      "source_geom": "digit_mesh_50",
+      "body": "torso_base",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_50_0.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 588
+    },
+    {
+      "name": "digit_visual_51_0",
+      "source_geom": "digit_mesh_51",
+      "body": "torso_base",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_51_0.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 11323
+    },
+    {
+      "name": "digit_visual_51_1",
+      "source_geom": "digit_mesh_51",
+      "body": "torso_base",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_51_1.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 3280
+    },
+    {
+      "name": "digit_visual_52_0",
+      "source_geom": "digit_mesh_52",
+      "body": "torso_base",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_52_0.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 40877
+    },
+    {
+      "name": "digit_visual_53_0",
+      "source_geom": "digit_mesh_53",
+      "body": "torso_base",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_53_0.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 3271
+    },
+    {
+      "name": "digit_visual_54_0",
+      "source_geom": "digit_mesh_54",
+      "body": "torso_base",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_54_0.obj",
+      "material": "digit_mat_c54caf3f53",
+      "triangles": 5680
+    },
+    {
+      "name": "digit_visual_55_0",
+      "source_geom": "digit_mesh_55",
+      "body": "torso_base",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_55_0.obj",
+      "material": "digit_mat_d8632e3d26",
+      "triangles": 18360
+    },
+    {
+      "name": "digit_visual_56_0",
+      "source_geom": "digit_mesh_56",
+      "body": "torso_base",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_56_0.obj",
+      "material": "digit_mat_f2d9fe6883",
+      "triangles": 5374
+    },
+    {
+      "name": "digit_visual_56_1",
+      "source_geom": "digit_mesh_56",
+      "body": "torso_base",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_56_1.obj",
+      "material": "digit_mat_301231a3ec",
+      "triangles": 64
+    },
+    {
+      "name": "digit_visual_57_0",
+      "source_geom": "digit_mesh_57",
+      "body": "forward_pelvis_camera_mount",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_57_0.obj",
+      "material": "digit_mat_03b8daace8",
+      "triangles": 2688
+    },
+    {
+      "name": "digit_visual_58_0",
+      "source_geom": "digit_mesh_58",
+      "body": "forward_pelvis_camera_mount",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_58_0.obj",
+      "material": "digit_mat_85bab53156",
+      "triangles": 220
+    },
+    {
+      "name": "digit_visual_59_0",
+      "source_geom": "digit_mesh_59",
+      "body": "forward_pelvis_camera_mount",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_59_0.obj",
+      "material": "digit_mat_03b8daace8",
+      "triangles": 33322
+    },
+    {
+      "name": "digit_visual_60_0",
+      "source_geom": "digit_mesh_60",
+      "body": "forward_pelvis_camera_mount",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_60_0.obj",
+      "material": "digit_mat_28bfc6d816",
+      "triangles": 5544
+    },
+    {
+      "name": "digit_visual_61_0",
+      "source_geom": "digit_mesh_61",
+      "body": "forward_pelvis_camera_mount",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_61_0.obj",
+      "material": "digit_mat_dc9567ab95",
+      "triangles": 26094
+    },
+    {
+      "name": "digit_visual_62_0",
+      "source_geom": "digit_mesh_62",
+      "body": "forward_pelvis_camera_mount",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_62_0.obj",
+      "material": "digit_mat_0b580bc562",
+      "triangles": 6612
+    },
+    {
+      "name": "digit_visual_63_0",
+      "source_geom": "digit_mesh_63",
+      "body": "forward_pelvis_camera_mount",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_63_0.obj",
+      "material": "digit_mat_207509b0ec",
+      "triangles": 608
+    },
+    {
+      "name": "digit_visual_64_0",
+      "source_geom": "digit_mesh_64",
+      "body": "forward_pelvis_camera_mount",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_64_0.obj",
+      "material": "digit_mat_207509b0ec",
+      "triangles": 1672
+    },
+    {
+      "name": "digit_visual_66_0",
+      "source_geom": "digit_mesh_66",
+      "body": "forward_chest_camera_mount",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_66_0.obj",
+      "material": "digit_mat_03b8daace8",
+      "triangles": 2688
+    },
+    {
+      "name": "digit_visual_67_0",
+      "source_geom": "digit_mesh_67",
+      "body": "forward_chest_camera_mount",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_67_0.obj",
+      "material": "digit_mat_85bab53156",
+      "triangles": 220
+    },
+    {
+      "name": "digit_visual_68_0",
+      "source_geom": "digit_mesh_68",
+      "body": "forward_chest_camera_mount",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_68_0.obj",
+      "material": "digit_mat_03b8daace8",
+      "triangles": 33322
+    },
+    {
+      "name": "digit_visual_69_0",
+      "source_geom": "digit_mesh_69",
+      "body": "forward_chest_camera_mount",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_69_0.obj",
+      "material": "digit_mat_28bfc6d816",
+      "triangles": 5544
+    },
+    {
+      "name": "digit_visual_70_0",
+      "source_geom": "digit_mesh_70",
+      "body": "forward_chest_camera_mount",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_70_0.obj",
+      "material": "digit_mat_dc9567ab95",
+      "triangles": 26094
+    },
+    {
+      "name": "digit_visual_71_0",
+      "source_geom": "digit_mesh_71",
+      "body": "forward_chest_camera_mount",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_71_0.obj",
+      "material": "digit_mat_0b580bc562",
+      "triangles": 6612
+    },
+    {
+      "name": "digit_visual_72_0",
+      "source_geom": "digit_mesh_72",
+      "body": "forward_chest_camera_mount",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_72_0.obj",
+      "material": "digit_mat_207509b0ec",
+      "triangles": 608
+    },
+    {
+      "name": "digit_visual_73_0",
+      "source_geom": "digit_mesh_73",
+      "body": "forward_chest_camera_mount",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_73_0.obj",
+      "material": "digit_mat_207509b0ec",
+      "triangles": 1672
+    },
+    {
+      "name": "digit_visual_75_0",
+      "source_geom": "digit_mesh_75",
+      "body": "backward_pelvis_camera_mount",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_75_0.obj",
+      "material": "digit_mat_03b8daace8",
+      "triangles": 2688
+    },
+    {
+      "name": "digit_visual_76_0",
+      "source_geom": "digit_mesh_76",
+      "body": "backward_pelvis_camera_mount",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_76_0.obj",
+      "material": "digit_mat_85bab53156",
+      "triangles": 220
+    },
+    {
+      "name": "digit_visual_77_0",
+      "source_geom": "digit_mesh_77",
+      "body": "backward_pelvis_camera_mount",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_77_0.obj",
+      "material": "digit_mat_03b8daace8",
+      "triangles": 33322
+    },
+    {
+      "name": "digit_visual_78_0",
+      "source_geom": "digit_mesh_78",
+      "body": "backward_pelvis_camera_mount",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_78_0.obj",
+      "material": "digit_mat_28bfc6d816",
+      "triangles": 5544
+    },
+    {
+      "name": "digit_visual_79_0",
+      "source_geom": "digit_mesh_79",
+      "body": "backward_pelvis_camera_mount",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_79_0.obj",
+      "material": "digit_mat_dc9567ab95",
+      "triangles": 26094
+    },
+    {
+      "name": "digit_visual_80_0",
+      "source_geom": "digit_mesh_80",
+      "body": "backward_pelvis_camera_mount",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_80_0.obj",
+      "material": "digit_mat_0b580bc562",
+      "triangles": 6612
+    },
+    {
+      "name": "digit_visual_81_0",
+      "source_geom": "digit_mesh_81",
+      "body": "backward_pelvis_camera_mount",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_81_0.obj",
+      "material": "digit_mat_207509b0ec",
+      "triangles": 608
+    },
+    {
+      "name": "digit_visual_82_0",
+      "source_geom": "digit_mesh_82",
+      "body": "backward_pelvis_camera_mount",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_82_0.obj",
+      "material": "digit_mat_207509b0ec",
+      "triangles": 1672
+    },
+    {
+      "name": "digit_visual_84_0",
+      "source_geom": "digit_mesh_84",
+      "body": "downward_pelvis_camera_mount",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_84_0.obj",
+      "material": "digit_mat_03b8daace8",
+      "triangles": 2688
+    },
+    {
+      "name": "digit_visual_85_0",
+      "source_geom": "digit_mesh_85",
+      "body": "downward_pelvis_camera_mount",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_85_0.obj",
+      "material": "digit_mat_85bab53156",
+      "triangles": 220
+    },
+    {
+      "name": "digit_visual_86_0",
+      "source_geom": "digit_mesh_86",
+      "body": "downward_pelvis_camera_mount",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_86_0.obj",
+      "material": "digit_mat_03b8daace8",
+      "triangles": 33322
+    },
+    {
+      "name": "digit_visual_87_0",
+      "source_geom": "digit_mesh_87",
+      "body": "downward_pelvis_camera_mount",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_87_0.obj",
+      "material": "digit_mat_28bfc6d816",
+      "triangles": 5544
+    },
+    {
+      "name": "digit_visual_88_0",
+      "source_geom": "digit_mesh_88",
+      "body": "downward_pelvis_camera_mount",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_88_0.obj",
+      "material": "digit_mat_dc9567ab95",
+      "triangles": 26094
+    },
+    {
+      "name": "digit_visual_89_0",
+      "source_geom": "digit_mesh_89",
+      "body": "downward_pelvis_camera_mount",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_89_0.obj",
+      "material": "digit_mat_0b580bc562",
+      "triangles": 6612
+    },
+    {
+      "name": "digit_visual_90_0",
+      "source_geom": "digit_mesh_90",
+      "body": "downward_pelvis_camera_mount",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_90_0.obj",
+      "material": "digit_mat_207509b0ec",
+      "triangles": 608
+    },
+    {
+      "name": "digit_visual_91_0",
+      "source_geom": "digit_mesh_91",
+      "body": "downward_pelvis_camera_mount",
+      "file": "/home/kb/Real2Sim/scene/digit_v4/visual_meshes/digit_visual_91_0.obj",
+      "material": "digit_mat_207509b0ec",
+      "triangles": 1672
+    }
+  ],
+  "omitted_viewport_helpers": [
+    "digit_mesh_65",
+    "digit_mesh_74",
+    "digit_mesh_83",
+    "digit_mesh_92"
+  ],
+  "limitations": [
+    "USD PreviewSurface approximated by native MuJoCo materials",
+    "Glass/LED appearance approximated; no MDL ray tracing"
+  ],
+  "appearance_reference": "White translucent head, teal shells: https://spectrum.ieee.org/agility-robotics-digit; approximate MuJoCo material"
+}

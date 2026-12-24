@@ -1,0 +1,40 @@
+{
+  "trials": 24000,
+  "seed": 202612241000,
+  "plot_x_range_m": [
+    0.02,
+    0.25
+  ],
+  "plot_y_range_m": [
+    -0.15,
+    0.1
+  ],
+  "yaw_range_deg": [
+    0,
+    360
+  ],
+  "sampling": "Same 1000 fixed XY and spawn heights as leaned baseline. Every one of 24 yaw draws tested; no early stopping, retries, replacement or filtering. Fresh simulation states.",
+  "baseline": "outputs/digit_uniform_xy_1000",
+  "torso_forward_lean_deg": 15,
+  "home_right_shift_m": 0.16,
+  "comparison": "Full random-angle characterization; do not compare its per-angle success rate to the previous early-stop recovery rate.",
+  "coordinates": "plot X = 0.1648 - world Y; plot Y = world X - 0.45; tool origin coordinates.",
+  "policy": {
+    "max_extension_ratio": 0.9,
+    "dexterity_constraints_enforced": false,
+    "joint_margin_and_jacobian": "diagnostic_only",
+    "jacobian_length_scale_m": 0.5,
+    "source_clearance_m": 0.03
+  },
+  "ik_iterations": 600,
+  "starts_per_vertical_orientation": 48,
+  "path_waypoint_spacing_m": 0.005,
+  "plot_cell_size_m": 0.005,
+  "interpretation": "24000 trial starts; clearance/planning rejections retained distinctly from physical episodes. Success fraction over 24 random angles estimates orientation robustness at each sampled XY; finite data, not an exact continuous 3D boundary.",
+  "training": "Not started",
+  "locations": 1000,
+  "angles_per_location": 24,
+  "angle_seed": 202612270024,
+  "angles": "24 independent uniform random draws in [0,360) degrees per location; predeclared before screening.",
+  "planner_seed_policy": "Original planner seed held fixed within each XY column to isolate angle changes."
+}

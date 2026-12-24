@@ -1,0 +1,76 @@
+{
+  "asset_id": "globalindustrial_318912gy",
+  "model": "318912GY",
+  "retailer_model": "WB318912GY",
+  "name": "Global Industrial Adjustable Height Birch Workbench 60 x 30 in., Gray",
+  "role": "table",
+  "source_url": "https://www.globalindustrial.com/p/60-w-x-30-d-square-edge-birch-butcher-block-work-bench-adjustable-height-gray",
+  "reference_image": "reference/product.webp",
+  "image_url": "https://images.globalindustrial.com/images/pdp/183168.webp?t=1795082279148",
+  "reference_image_sha256": "bee295342e51f89eba6106b47a5986daa43e6e89543afae686838d096867dcdb",
+  "dimensions": {
+    "width": {
+      "inches": 60,
+      "meters": 1.524
+    },
+    "depth": {
+      "inches": 30,
+      "meters": 0.762
+    },
+    "overall_height_range": {
+      "inches": [
+        30.625,
+        36.75
+      ],
+      "meters": [
+        0.777875,
+        0.93345
+      ]
+    },
+    "top_thickness": {
+      "inches": 1.5,
+      "meters": 0.0381
+    },
+    "leg_height_range": {
+      "inches": [
+        29.125,
+        35.125
+      ],
+      "meters": [
+        0.739775,
+        0.892175
+      ]
+    },
+    "leg_adjustment_increment": {
+      "inches": 1.5,
+      "meters": 0.0381
+    }
+  },
+  "dimension_source_section": "Specifications / Weights & Dimensions; Product Description for adjustment increment",
+  "selected_height_m": null,
+  "scale_reference": "width",
+  "status": "reconstructed_pending_simulation_validation",
+  "mass_kg": null,
+  "friction": null,
+  "inertia": null,
+  "retrieved_date": "2026-12-18",
+  "simulation_assumption": "Static support surface; selected height must be set before scene assembly.",
+  "notes": [
+    "Listed 2000 lb weight capacity is not the bench mass.",
+    "Listing height endpoints and leg-height-plus-top endpoints differ; do not silently reconcile.",
+    "Primary image is the one displayed for the selected product; filename may be shared across variants."
+  ],
+  "sam_input": {
+    "rgb": "sam_input/rgb.png",
+    "mask": "sam_input/mask.png",
+    "mask_method": "white-background connected component with manually specified wrench crops",
+    "mask_status": "draft_pending_review"
+  },
+  "reconstruction": {
+    "gaussian_ply": "reconstruction/gaussians_raw.ply",
+    "mesh_glb": "reconstruction/mesh_raw.glb",
+    "turntable": "reconstruction/splat_turntable.mp4",
+    "multi_view": "reconstruction/splat_views.jpg"
+  },
+  "calibration": "reconstruction/calibration.json"
+}

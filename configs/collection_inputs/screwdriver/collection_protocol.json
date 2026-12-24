@@ -1,0 +1,36 @@
+{
+  "asset_id": "stanley_stht60039",
+  "target_successes": 2000,
+  "source": "/home/kb/Real2Sim/outputs/digit_xy_yaw_24000",
+  "candidates": 1,
+  "seed": 202612206000,
+  "source_successes": 3014,
+  "split_counts": {
+    "train": 2670,
+    "test": 216,
+    "validation": 128
+  },
+  "sampling": "Uniform training XY anchor location, then uniform successful yaw anchor; fresh XY within 2 mm disk and yaw within +/-2 degrees. Reject proposals nearer observed failure than success in periodic scaled XY/yaw metric. Do not cross predeclared 20mm split cells; reserve validation/test cells.",
+  "metric_scales": [
+    0.005,
+    0.005,
+    5.0
+  ],
+  "rgb_status": "pending rendering and dataset export",
+  "action_semantics": "13 desired joint angles recorded at native teacher cadence; first 7 arm and 6 coupled finger coordinates. Actuator controls stored separately. No image or action time compression.",
+  "input_policy": "RGB chin and wrist plus robot proprioception and task text; object pose privileged replay only",
+  "success": "Full pick, transport, release and settled destination containment, unchanged controller criteria; failures retained separately",
+  "training": "not started; JAX pi0.5 LoRA after all 6000 datasets validated and GitHub push",
+  "saved_views": [
+    "chin_rgb",
+    "wrist_fisheye",
+    "side_rgb"
+  ],
+  "policy_views": [
+    "chin_rgb",
+    "wrist_fisheye"
+  ],
+  "rgb_hz": 10,
+  "native_state_actions_hz": 50,
+  "depth_saved": false
+}

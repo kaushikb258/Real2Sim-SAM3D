@@ -1,0 +1,51 @@
+{
+  "asset_id": "stanley_stht60083",
+  "model": "STHT60083",
+  "name": "Stanley 6-in-1 Multi-Bit Screwdriver",
+  "source_url": "https://www.homedepot.com/p/Stanley-6-in-1-Multi-Bit-Screwdriver-STHT60083/311382171",
+  "image_url": "https://images.thdstatic.com/productImages/792fa61c-45bf-4b09-8593-f24a4817c940/svn/stanley-multi-bit-screwdrivers-stht60083-64_600.jpg",
+  "dimensions": {
+    "overall_length": {
+      "inches": 8,
+      "meters": 0.2032,
+      "source_section": "Compare Key Features / Length of Screwdriver",
+      "verification": "Listed in retailer comparison table; confirm against physical measurement before real-world deployment."
+    },
+    "maximum_tip_size": {
+      "inches": 0.25,
+      "meters": 0.00635,
+      "source_section": "Specifications / Maximum tip size",
+      "note": "Does not establish the size of the Phillips tip shown in the source image."
+    },
+    "shaft_length": null,
+    "handle_length": null,
+    "handle_width": null
+  },
+  "scale_reference": "overall_length",
+  "scale_note": "Treat assembled tool as one rigid object for pick-and-place; bit swapping is outside the initial task.",
+  "reference_image": "reference/product.jpg",
+  "image_resolution": [
+    600,
+    600
+  ],
+  "status": "reconstructed_pending_simulation_validation",
+  "mass_kg": null,
+  "friction": null,
+  "inertia": null,
+  "retrieved_date": "2026-12-18",
+  "reference_image_sha256": "d16f725e1b1b05ed7f219ed2866c28ce9a54b29960c7487a24f826c2fa503cb3",
+  "sam_input": {
+    "rgb": "sam_input/rgb.png",
+    "mask": "sam_input/mask.png",
+    "mask_method": "white-background connected component with manually specified wrench crops",
+    "mask_status": "draft_pending_review"
+  },
+  "reconstruction": {
+    "gaussian_ply": "reconstruction/gaussians_raw.ply",
+    "mesh_glb": "reconstruction/mesh_raw.glb",
+    "turntable": "reconstruction/splat_turntable.mp4",
+    "multi_view": "reconstruction/splat_views.jpg",
+    "metric_calibration": "reconstruction/calibration.json"
+  },
+  "calibration": "reconstruction/calibration.json"
+}

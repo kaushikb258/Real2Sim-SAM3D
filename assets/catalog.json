@@ -1,0 +1,64 @@
+{
+  "task": "Unitree humanoid pick-and-place",
+  "assets": [
+    {
+      "id": "dewalt_dwht82821",
+      "manifest": "dewalt_dwht82821/asset.json"
+    },
+    {
+      "id": "klein_11046",
+      "manifest": "klein_11046/asset.json"
+    },
+    {
+      "id": "milwaukee_48_22_6500",
+      "manifest": "milwaukee_48_22_6500/asset.json"
+    },
+    {
+      "id": "milwaukee_48_22_7406",
+      "manifest": "milwaukee_48_22_7406/asset.json"
+    },
+    {
+      "id": "milwaukee_48_22_7410",
+      "manifest": "milwaukee_48_22_7410/asset.json"
+    },
+    {
+      "id": "precision_twist_5999406",
+      "manifest": "precision_twist_5999406/asset.json"
+    },
+    {
+      "id": "stanley_90_947",
+      "manifest": "stanley_90_947/asset.json"
+    },
+    {
+      "id": "stanley_stht60039",
+      "manifest": "stanley_stht60039/asset.json"
+    },
+    {
+      "id": "stanley_stht60083",
+      "manifest": "stanley_stht60083/asset.json"
+    },
+    {
+      "id": "stanley_stht84401",
+      "manifest": "stanley_stht84401/asset.json"
+    }
+  ],
+  "scene_assets": [
+    {
+      "id": "globalindustrial_318912gy",
+      "manifest": "globalindustrial_318912gy/asset.json"
+    },
+    {
+      "id": "uline_s22723blu",
+      "manifest": "uline_s22723blu/asset.json"
+    },
+    {
+      "id": "uline_s22723gr",
+      "manifest": "uline_s22723gr/asset.json"
+    }
+  ],
+  "task_flow": {
+    "source_tote": "uline_s22723blu",
+    "destination_tote": "uline_s22723gr",
+    "action": "pick a tool from the blue tote and place it in the gray tote"
+  }
+}

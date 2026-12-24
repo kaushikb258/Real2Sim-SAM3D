@@ -1,0 +1,10 @@
+{
+  "robot": "Digit V4 Alpha geometry, simulation-assumed limits",
+  "gripper": "GenRobot DAS Controller V3 with flange and assumed finger pads",
+  "builder": "scripts/benchmark_digit.py",
+  "assembly_source": "scene/digit_v4/layout_candidate.xml",
+  "current_evaluation": "outputs/digit_evaluation_100",
+  "policy_cameras": ["chin_rgb", "wrist_fisheye_rgb"],
+  "review_cameras": ["chin_rgb", "wrist_fisheye_rgb", "room_side"],
+  "legacy_g1_scene": "scene/layout.xml"
+}

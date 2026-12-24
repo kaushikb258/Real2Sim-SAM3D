@@ -1,0 +1,167 @@
+{
+  "status": "Candidate assembly used by scripts/benchmark_digit.py with explicitly assumed simulation parameters",
+  "robot": "Digit V4 USD; source metadata V4 Alpha",
+  "gripper": "Official GenRobot DAS Controller V3 with flange",
+  "robot_forward_shift_m": 0.03,
+  "distance_checks": [
+    {
+      "robot_forward_shift_m": 0,
+      "static_table_penetrations": []
+    },
+    {
+      "robot_forward_shift_m": 0.03,
+      "static_table_penetrations": []
+    },
+    {
+      "robot_forward_shift_m": 0.05,
+      "static_table_penetrations": [
+        {
+          "robot_geom": "digit_mesh_18_collision",
+          "table_geom": "table_top",
+          "penetration_m": 0.007047685646616342
+        },
+        {
+          "robot_geom": "digit_mesh_19_collision",
+          "table_geom": "table_top",
+          "penetration_m": 0.016769417845681034
+        },
+        {
+          "robot_geom": "digit_mesh_38_collision",
+          "table_geom": "table_top",
+          "penetration_m": 0.007047686097982814
+        },
+        {
+          "robot_geom": "digit_mesh_39_collision",
+          "table_geom": "table_top",
+          "penetration_m": 0.016769418569151734
+        }
+      ]
+    },
+    {
+      "robot_forward_shift_m": 0.08,
+      "static_table_penetrations": [
+        {
+          "robot_geom": "digit_mesh_5_collision",
+          "table_geom": "table_top",
+          "penetration_m": 0.0010220772858798946
+        },
+        {
+          "robot_geom": "digit_mesh_18_collision",
+          "table_geom": "table_top",
+          "penetration_m": 0.012688119149001042
+        },
+        {
+          "robot_geom": "digit_mesh_19_collision",
+          "table_geom": "table_top",
+          "penetration_m": 0.04676941784568103
+        },
+        {
+          "robot_geom": "digit_mesh_25_collision",
+          "table_geom": "table_top",
+          "penetration_m": 0.001022076708821652
+        },
+        {
+          "robot_geom": "digit_mesh_38_collision",
+          "table_geom": "table_top",
+          "penetration_m": 0.01268809651790311
+        },
+        {
+          "robot_geom": "digit_mesh_39_collision",
+          "table_geom": "table_top",
+          "penetration_m": 0.04676941856915171
+        }
+      ]
+    }
+  ],
+  "camera_observations": [
+    "chin_rgb",
+    "wrist_fisheye_rgb"
+  ],
+  "review_video_columns": [
+    "chin_rgb",
+    "wrist_fisheye_rgb",
+    "room_side"
+  ],
+  "wrist_projection": "equidistant fisheye from six cubemap cameras; provisional 180-degree circular field of view",
+  "camera_calibration": "All camera poses/intrinsics provisional; requested chin mount added because source USD has chest/pelvis cameras only",
+  "mount_calibration": "GenRobot vendor flange aligned to wrist frame; office adapter transform unknown",
+  "limitations": [
+    "Source V4 Alpha USD geometry, assumed finite limits and actuator settings; no real-hardware claim",
+    "Mount and both camera extrinsics assumed",
+    "Native mesh collision envelopes approximate; shoulder socket and connected linkage overlap exclusions",
+    "Initial arm set to planned pregrasp; parked-to-pregrasp path not demonstrated",
+    "No pi0.5 training yet"
+  ],
+  "user_authorized_simulation_assumptions": true,
+  "simulation_assumptions": {
+    "arm_joint_ranges_rad": [
+      -2.8,
+      2.8
+    ],
+    "arm_torque_limits_Nm": [
+      100,
+      100,
+      100,
+      100,
+      25,
+      25,
+      25
+    ],
+    "arm_kp": [
+      2500,
+      2500,
+      2500,
+      2500,
+      700,
+      700,
+      700
+    ],
+    "arm_kv": [
+      100,
+      100,
+      100,
+      100,
+      30,
+      30,
+      30
+    ],
+    "gripper_force_target_N": [
+      12,
+      40
+    ],
+    "gripper_linkage_lever_m": 0.057,
+    "rubber_pad_friction": 1.0,
+    "pad_half_sizes_m": [
+      0.016,
+      0.0025,
+      0.0095
+    ],
+    "camera_fisheye_fov_degrees": 180,
+    "physics_timestep_s": 0.001,
+    "contact_solref": [
+      0.002,
+      1
+    ],
+    "tcp_local_m": [
+      0.133,
+      -3.9e-05,
+      -0.035
+    ]
+  },
+  "current_benchmark": "outputs/digit_evaluation_100",
+  "appearance": "Source USD subset materials, approximate white translucent face and teal shells",
+  "chin_camera": {
+    "position_in_torso": [
+      0.15,
+      0,
+      0.5
+    ],
+    "target_in_torso": [
+      0.6,
+      -0.12,
+      -0.3
+    ],
+    "vertical_fov_degrees": 50,
+    "calibration": "simulation assumption; torso visibility checked in selected episodes"
+  }
+}

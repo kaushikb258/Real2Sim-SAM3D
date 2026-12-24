@@ -1,0 +1,31 @@
+{
+  "asset_id": "stanley_stht84401",
+  "seed": 42,
+  "seconds": 4.310434818267822,
+  "units": "SAM model units; metric calibration pending",
+  "pose": {
+    "scale": [
+      [
+        2.7275009155273438,
+        2.7275009155273438,
+        2.7275009155273438
+      ]
+    ],
+    "translation": [
+      [
+        0.02065582387149334,
+        -0.03141654282808304,
+        2.013056993484497
+      ]
+    ],
+    "rotation": [
+      [
+        0.024662062525749207,
+        0.019726155325770378,
+        0.7326120734214783,
+        0.6799132823944092
+      ]
+    ]
+  },
+  "status": "reconstructed_pending_geometry_and_scale_review"
+}

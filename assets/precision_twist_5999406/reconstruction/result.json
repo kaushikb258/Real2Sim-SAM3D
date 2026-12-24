@@ -1,0 +1,31 @@
+{
+  "asset_id": "precision_twist_5999406",
+  "seed": 42,
+  "seconds": 4.330812454223633,
+  "units": "SAM model units; metric calibration pending",
+  "pose": {
+    "scale": [
+      [
+        2.1375317573547363,
+        2.1375317573547363,
+        2.1375317573547363
+      ]
+    ],
+    "translation": [
+      [
+        0.04098684713244438,
+        0.0024021354038268328,
+        2.327758550643921
+      ]
+    ],
+    "rotation": [
+      [
+        0.42943403124809265,
+        -0.4770737588405609,
+        0.4062442481517792,
+        -0.6503481268882751
+      ]
+    ]
+  },
+  "status": "reconstructed_pending_geometry_and_scale_review"
+}

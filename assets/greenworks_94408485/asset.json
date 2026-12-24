@@ -1,0 +1,43 @@
+{
+  "asset_id": "greenworks_94408485",
+  "model": null,
+  "tcin": "94408485",
+  "upc": "195526227618",
+  "name": "Greenworks 8 in. Adjustable Wrench",
+  "source_url": "https://www.target.com/p/greenworks-8-34-adjustable-wrench/-/A-94408485",
+  "reference_image": "reference/product.jpg",
+  "image_url": "https://target.scene7.com/is/image/Target/GUEST_d458e22b-c16d-4675-bc6d-22ee0af00507?fmt=pjpeg&hei=1200&wid=1200",
+  "dimensions": {
+    "nominal_length": {
+      "inches": 8,
+      "meters": 0.2032,
+      "source_section": "Title and Description"
+    },
+    "listed_overall_hwd_inches": [
+      3.94,
+      9.65,
+      0.79
+    ],
+    "listed_overall_hwd_meters": [
+      0.100076,
+      0.24511,
+      0.020066
+    ]
+  },
+  "listed_weight": {
+    "pounds": 0.74,
+    "kg": 0.3356583538,
+    "source_section": "Specifications",
+    "verification": "Confirm tool-only weight; not yet assigned as simulation mass."
+  },
+  "scale_reference": null,
+  "scale_note": "Unresolved: 8-inch nominal size differs from listed overall dimensions. Do not silently treat listed dimensions as a tool bounding box or as confirmed packaging dimensions.",
+  "simulation_assumption": "Rigid body with jaw fixed in photographed pose.",
+  "status": "excluded_replaced",
+  "retrieved_date": "2026-12-18",
+  "friction": null,
+  "inertia": null,
+  "mass_kg": null,
+  "reference_image_sha256": "d736103d75cf75870c66df61f2eab2c0a03ca9b322e7dfeb88d315c487c4c798",
+  "replaced_by": "dewalt_dwht82821"
+}

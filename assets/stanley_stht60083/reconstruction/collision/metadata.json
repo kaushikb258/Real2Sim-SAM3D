@@ -1,0 +1,13 @@
+{
+  "method": "CoACD",
+  "parts": 16,
+  "seed": 42,
+  "mass_kg": 0.15,
+  "mass_source": "provisional estimate, not product specification",
+  "friction": [
+    0.8,
+    0.01,
+    0.001
+  ],
+  "friction_source": "provisional estimate"
+}

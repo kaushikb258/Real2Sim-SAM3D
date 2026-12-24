@@ -1,0 +1,46 @@
+{
+  "asset_id": "stanley_90_947",
+  "model": "90-947",
+  "name": "Stanley 6 in. MaxSteel Adjustable Wrench",
+  "source_url": "https://www.homedepot.com/p/Stanley-6-in-MaxSteel-Adjustable-Wrench-90-947/203710898",
+  "reference_image": "reference/product.jpg",
+  "image_url": "https://images.thdstatic.com/productImages/dd086db3-c7ef-4cf5-916c-70016f4d4012/svn/stanley-adjustable-wrenches-90-947-64_600.jpg",
+  "dimensions": {
+    "overall_length": {
+      "inches": 6,
+      "meters": 0.1524,
+      "source_section": "Specifications / Wrench length"
+    },
+    "jaw_capacity": {
+      "inches": 0.928,
+      "meters": 0.0235712,
+      "source_section": "Compare Key Features",
+      "verification": "Conflicting Q&A values; not a scale anchor."
+    },
+    "handle_width": null,
+    "thickness": null
+  },
+  "scale_reference": "overall_length",
+  "simulation_assumption": "Rigid body with jaw fixed in photographed pose.",
+  "reference_note": "Listing Q&A reports different pictured/shipped variants. Asset represents the selected primary image, not a verified purchased specimen.",
+  "status": "reconstructed_pending_simulation_validation",
+  "retrieved_date": "2026-12-18",
+  "friction": null,
+  "inertia": null,
+  "mass_kg": null,
+  "reference_image_sha256": "b7b5838b2d1f2f90250ff45d428368c013a0539f81fba8914121261db58e3401",
+  "sam_input": {
+    "rgb": "sam_input/rgb.png",
+    "mask": "sam_input/mask.png",
+    "mask_method": "white-background connected component with manually specified wrench crops",
+    "mask_status": "draft_pending_review"
+  },
+  "reconstruction": {
+    "gaussian_ply": "reconstruction/gaussians_raw.ply",
+    "mesh_glb": "reconstruction/mesh_raw.glb",
+    "turntable": "reconstruction/splat_turntable.mp4",
+    "multi_view": "reconstruction/splat_views.jpg",
+    "metric_calibration": "reconstruction/calibration.json"
+  },
+  "calibration": "reconstruction/calibration.json"
+}

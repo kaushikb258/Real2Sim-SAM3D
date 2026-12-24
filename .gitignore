@@ -1,0 +1,64 @@
+# Reproducible environments, model downloads, and external source trees
+.sam3d-env/
+.sim-env/
+models/
+sam-3d-objects/
+vendor/
+tools/blender-*/
+tools/*.tar.xz
+tools/wheels/
+# Generated caches and large artifacts
+__pycache__/
+*.pyc
+*.ply
+*.glb
+*.obj
+*.mp4
+*.npz
+*.part
+outputs/
+logs/
+
+.runtimes/
+.cache/
+.hf-download-env/
+
+# Keep source checkout small; distribute runtime assets separately.
+tools/downloads/
+novel_views/
+*.tar
+*.tar.gz
+*.tar.xz
+*.zip
+*.usd
+*.usda
+*.usdc
+*.usdz
+*.blend
+*.stl
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+assets/**/*.png
+assets/**/*.jpg
+assets/**/*.jpeg
+assets/**/*.webp
+assets/**/*.exr
+assets/**/*.hdr
+.env
+.env.*
+!.env.example
+
+# Curated SAM 3D assets: metric 3DGS, meshes, collision pieces, and inputs.
+!assets/*/reconstruction/gaussians_metric.ply
+!assets/*/reconstruction/mesh_metric.glb
+!assets/stanley_stht60039/reconstruction/mesh_metric.obj
+!assets/dewalt_dwht82821/reconstruction/mesh_metric.obj
+!assets/stanley_90_947/reconstruction/mesh_metric.obj
+!assets/*/reconstruction/collision/*.obj
+!assets/*/reference/*
+!assets/*/sam_input/*.png
+
+# Approved compact demonstration videos are included in Git.
+!docs/videos/*.mp4

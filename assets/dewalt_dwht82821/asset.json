@@ -1,0 +1,51 @@
+{
+  "asset_id": "dewalt_dwht82821",
+  "model": "DWHT82821",
+  "name": "DeWalt 10 in. Slidelock V-Jaw Tongue and Groove Pliers",
+  "source_url": "https://www.mscdirect.com/product/details/93176592",
+  "reference_image": "reference/product.jpg",
+  "image_url": "https://cdn.mscdirect.com/global/images/ProductImages/9317659-21.jpg",
+  "reference_image_sha256": "d833397fdd2629b0471b187e5c07d4f278e64bcd8f5076dc8d7efde84f993ec8",
+  "dimensions": {
+    "overall_length": {
+      "inches": 10,
+      "meters": 0.254,
+      "source_section": "Specifications / Overall Length (Inch)"
+    },
+    "jaw_length": {
+      "inches": 1.38,
+      "meters": 0.035052
+    },
+    "jaw_width": {
+      "inches": 1.26,
+      "meters": 0.032004
+    },
+    "maximum_capacity": {
+      "inches": 2.25,
+      "meters": 0.05715,
+      "note": "Capacity is not the jaw opening in the photograph."
+    }
+  },
+  "scale_reference": "overall_length",
+  "status": "reconstructed_pending_simulation_validation",
+  "mass_kg": null,
+  "friction": null,
+  "inertia": null,
+  "retrieved_date": "2026-12-18",
+  "simulation_assumption": "Rigid body in photographed jaw pose for initial pick-and-place.",
+  "replaces": "greenworks_94408485",
+  "sam_input": {
+    "rgb": "sam_input/rgb.png",
+    "mask": "sam_input/mask.png",
+    "mask_method": "white-background connected component with manually specified wrench crops",
+    "mask_status": "draft_pending_review"
+  },
+  "reconstruction": {
+    "gaussian_ply": "reconstruction/gaussians_raw.ply",
+    "mesh_glb": "reconstruction/mesh_raw.glb",
+    "turntable": "reconstruction/splat_turntable.mp4",
+    "multi_view": "reconstruction/splat_views.jpg",
+    "metric_calibration": "reconstruction/calibration.json"
+  },
+  "calibration": "reconstruction/calibration.json"
+}

@@ -1,0 +1,31 @@
+{
+  "asset_id": "milwaukee_48_22_7406",
+  "seed": 42,
+  "seconds": 4.466264963150024,
+  "units": "SAM model units; metric calibration pending",
+  "pose": {
+    "scale": [
+      [
+        2.3976526260375977,
+        2.3976526260375977,
+        2.3976526260375977
+      ]
+    ],
+    "translation": [
+      [
+        -0.004164889454841614,
+        -0.004605483263731003,
+        1.5571415424346924
+      ]
+    ],
+    "rotation": [
+      [
+        0.004174059722572565,
+        -0.7034071683883667,
+        -0.7107445597648621,
+        0.0065610213205218315
+      ]
+    ]
+  },
+  "status": "reconstructed_pending_geometry_and_scale_review"
+}

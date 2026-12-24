@@ -1,0 +1,49 @@
+{
+  "asset_id": "stanley_stht60039",
+  "model": "STHT60039",
+  "name": "Stanley 1/4 in. x 4 in. Slotted Screwdriver",
+  "source_url": "https://www.homedepot.com/p/Stanley-1-4-in-x-4-in-Slotted-Screwdriver-STHT60039/311379094",
+  "image_url": "https://images.thdstatic.com/productImages/76359207-93b4-4493-9318-f29edac196de/svn/stanley-slotted-screwdrivers-stht60039-64_600.jpg",
+  "dimensions": {
+    "shaft_length": {
+      "inches": 4,
+      "meters": 0.1016,
+      "source_section": "Specifications / Shaft Length"
+    },
+    "slotted_tip_width": {
+      "inches": 0.25,
+      "meters": 0.00635,
+      "source_section": "Highlights / 1/4 in. slotted drive"
+    },
+    "overall_length": null,
+    "handle_length": null,
+    "handle_width": null
+  },
+  "scale_reference": "shaft_length",
+  "scale_note": "The 4-inch measurement is the shaft length, not the overall tool length. Identify shaft endpoints in the reconstructed asset before scaling.",
+  "reference_image": "reference/product.jpg",
+  "image_resolution": [
+    600,
+    600
+  ],
+  "status": "reconstructed_pending_simulation_validation",
+  "mass_kg": null,
+  "friction": null,
+  "inertia": null,
+  "retrieved_date": "2026-12-18",
+  "reference_image_sha256": "b9d9bd0ccaeee4d13021b1ccfe7dd46124d621c20b3c2abcbb98d401a1406221",
+  "sam_input": {
+    "rgb": "sam_input/rgb.png",
+    "mask": "sam_input/mask.png",
+    "mask_method": "white-background connected component with manually specified wrench crops",
+    "mask_status": "draft_pending_review"
+  },
+  "reconstruction": {
+    "gaussian_ply": "reconstruction/gaussians_raw.ply",
+    "mesh_glb": "reconstruction/mesh_raw.glb",
+    "turntable": "reconstruction/splat_turntable.mp4",
+    "multi_view": "reconstruction/splat_views.jpg",
+    "metric_calibration": "reconstruction/calibration.json"
+  },
+  "calibration": "reconstruction/calibration.json"
+}

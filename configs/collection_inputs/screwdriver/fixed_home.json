@@ -1,0 +1,36 @@
+{
+  "arm_qpos": [
+    1.9190975684733527,
+    1.0622527344408528,
+    -1.4978619632007468,
+    2.194087683248886,
+    -0.09844240841132028,
+    -1.937498572111377,
+    -2.637669779733539
+  ],
+  "tcp_position": [
+    0.24000256347089496,
+    -0.28028914180516007,
+    1.3999910242155698
+  ],
+  "tcp_rotation": [
+    [
+      -0.00016531481989107144,
+      0.9999999862402276,
+      -1.3804181192345055e-05
+    ],
+    [
+      6.872394673645976e-05,
+      -1.3792820261371297e-05,
+      -0.9999999975433889
+    ],
+    [
+      -0.9999999839740148,
+      -0.00016531576816269933,
+      -6.872166563320903e-05
+    ]
+  ],
+  "note": "Fixed chest-height home shifted 16 cm toward robot right for chin-camera visibility. World TCP metadata refers to upright scene; joint home also validated at fixed 15-degree lean. Collision checked and held for 1 second in both scenes. Pickup success from this home not yet measured.",
+  "right_shift_m": 0.16,
+  "validation": "/home/kb/Real2Sim/outputs/digit_right_offset_home/home_hold_validation.json"
+}

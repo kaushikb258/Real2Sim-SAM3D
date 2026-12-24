@@ -1,0 +1,31 @@
+{
+  "asset_id": "globalindustrial_318912gy",
+  "seed": 42,
+  "seconds": 4.759136199951172,
+  "units": "SAM model units; metric calibration pending",
+  "pose": {
+    "scale": [
+      [
+        1.5245226621627808,
+        1.5245226621627808,
+        1.5245226621627808
+      ]
+    ],
+    "translation": [
+      [
+        0.02957012504339218,
+        0.07870806008577347,
+        3.265493392944336
+      ]
+    ],
+    "rotation": [
+      [
+        0.5635833144187927,
+        0.79058438539505,
+        0.19391413033008575,
+        0.1405259519815445
+      ]
+    ]
+  },
+  "status": "reconstructed_pending_geometry_and_scale_review"
+}

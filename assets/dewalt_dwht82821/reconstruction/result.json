@@ -1,0 +1,31 @@
+{
+  "asset_id": "dewalt_dwht82821",
+  "seed": 42,
+  "seconds": 4.323074102401733,
+  "units": "SAM model units; metric calibration pending",
+  "pose": {
+    "scale": [
+      [
+        2.312596321105957,
+        2.312596321105957,
+        2.312596321105957
+      ]
+    ],
+    "translation": [
+      [
+        0.020454850047826767,
+        -0.00982947088778019,
+        1.9159222841262817
+      ]
+    ],
+    "rotation": [
+      [
+        0.08118969947099686,
+        0.07942952960729599,
+        0.6877222657203674,
+        0.7170337438583374
+      ]
+    ]
+  },
+  "status": "reconstructed_pending_geometry_and_scale_review"
+}

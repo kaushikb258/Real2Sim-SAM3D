@@ -1,0 +1,44 @@
+{
+  "asset_id": "stanley_stht84401",
+  "model": "STHT84401",
+  "name": "Stanley 6 in. Slip Joint Pliers",
+  "source_url": "https://www.homedepot.com/p/Stanley-6-in-Slip-Joint-Pliers-STHT84401/311367655",
+  "reference_image": "reference/product.jpg",
+  "image_url": "https://images.thdstatic.com/productImages/4cdda408-f6d8-4d0a-b300-567cce0d28de/svn/stanley-slip-joint-pliers-stht84401-64_600.jpg",
+  "dimensions": {
+    "nominal_length": {
+      "inches": 6,
+      "meters": 0.1524,
+      "source_section": "Title and Description"
+    },
+    "jaw_capacity": {
+      "inches": 2.4,
+      "meters": 0.06096,
+      "source_section": "Specifications / Jaw Capacity",
+      "note": "Capacity is not the opening shown in the photograph."
+    },
+    "thickness": null
+  },
+  "scale_reference": "nominal_length",
+  "simulation_assumption": "Rigid body with slip joint and opening fixed in photographed pose.",
+  "status": "reconstructed_pending_simulation_validation",
+  "retrieved_date": "2026-12-18",
+  "friction": null,
+  "inertia": null,
+  "mass_kg": null,
+  "reference_image_sha256": "3c6ca8d56847f1e96c79e586afb6894d040b1482f0008c2c2c6561cabffd612e",
+  "sam_input": {
+    "rgb": "sam_input/rgb.png",
+    "mask": "sam_input/mask.png",
+    "mask_method": "white-background connected component with manually specified wrench crops",
+    "mask_status": "draft_pending_review"
+  },
+  "reconstruction": {
+    "gaussian_ply": "reconstruction/gaussians_raw.ply",
+    "mesh_glb": "reconstruction/mesh_raw.glb",
+    "turntable": "reconstruction/splat_turntable.mp4",
+    "multi_view": "reconstruction/splat_views.jpg",
+    "metric_calibration": "reconstruction/calibration.json"
+  },
+  "calibration": "reconstruction/calibration.json"
+}

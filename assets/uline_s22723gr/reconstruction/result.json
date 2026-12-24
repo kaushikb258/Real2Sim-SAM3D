@@ -1,0 +1,31 @@
+{
+  "asset_id": "uline_s22723gr",
+  "seed": 42,
+  "seconds": 5.443687200546265,
+  "units": "SAM model units; metric calibration pending",
+  "pose": {
+    "scale": [
+      [
+        1.757158637046814,
+        1.757158637046814,
+        1.757158637046814
+      ]
+    ],
+    "translation": [
+      [
+        -0.1053575649857521,
+        0.13566142320632935,
+        2.8479764461517334
+      ]
+    ],
+    "rotation": [
+      [
+        0.48827865719795227,
+        0.8070847392082214,
+        0.27613723278045654,
+        0.18424560129642487
+      ]
+    ]
+  },
+  "status": "reconstructed_pending_geometry_and_scale_review"
+}

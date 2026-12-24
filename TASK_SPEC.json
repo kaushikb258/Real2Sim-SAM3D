@@ -1,0 +1,16 @@
+{
+  "robot": "Unitree G1 with articulated hand; exact imported model recorded with scene",
+  "active_arm": "right",
+  "active_arm_selection": "default for first preview, consistent with right-half placement",
+  "body_control": "fixed base, legs, waist, and left arm",
+  "source": "uline_s22723blu",
+  "destination": "uline_s22723gr",
+  "episode": {"tool_count": 1, "tool_selection": "uniform over 10 catalog tools", "spawn_region": "right half of blue tote from robot viewpoint", "constraints": ["whole tool inside tote", "wall clearance", "IK reachable", "collision checked", "settle under gravity"]},
+  "teacher": "privileged state, grasp planning, inverse kinematics, collision checked trajectories, physics execution",
+  "policy_inputs": ["head RGB", "right wrist RGB", "robot proprioception", "language instruction"],
+  "auxiliary_recording": ["depth", "camera intrinsics", "camera poses", "timestamps", "simulator state for replay"],
+  "success": "contact-based lift and stable release inside gray tote, no artificial tool attachment",
+  "evaluation": "held-out seeds and placements; compare head-only with head+wrist RGB",
+  "review_gate": "one sample episode for user review before bulk data generation",
+  "inspiration": "LEGS; adapt procedural generation and motion/appearance separation, no whole-body control"
+}

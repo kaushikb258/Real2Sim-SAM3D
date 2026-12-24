@@ -1,0 +1,50 @@
+{
+  "screwdriver": {
+    "programs": [],
+    "streams": [
+      {
+        "width": 1296,
+        "height": 832,
+        "nb_frames": "1363"
+      }
+    ],
+    "format": {
+      "duration": "60.000000",
+      "size": "24887968"
+    },
+    "sha256": "33384a20611c1e51f204bd82218e015c398d8b8e36050c22ada9069d6dce3272",
+    "encoding": "H.264, CRF 20, slow preset; native resolution/frame count"
+  },
+  "pliers": {
+    "programs": [],
+    "streams": [
+      {
+        "width": 1296,
+        "height": 832,
+        "nb_frames": "1352"
+      }
+    ],
+    "format": {
+      "duration": "60.000000",
+      "size": "25743283"
+    },
+    "sha256": "e406e1c34be29f254d79b702a96c2105c24b3e77285375000a867e2ccbe80c3c",
+    "encoding": "H.264, CRF 20, slow preset; native resolution/frame count"
+  },
+  "wrench": {
+    "programs": [],
+    "streams": [
+      {
+        "width": 1296,
+        "height": 832,
+        "nb_frames": "1447"
+      }
+    ],
+    "format": {
+      "duration": "60.000000",
+      "size": "26058201"
+    },
+    "sha256": "fd91cc6f17e8a4b24aacf487708f8d06548528914da56584f38b0881e98568f3",
+    "encoding": "H.264, CRF 20, slow preset; native resolution/frame count"
+  }
+}

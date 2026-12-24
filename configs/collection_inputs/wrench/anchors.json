@@ -1,0 +1,6312 @@
+[
+  {
+    "source_attempt": 18,
+    "source_location": 0,
+    "plot_x": 0.20943571765885183,
+    "plot_y": 0.055218932338658766,
+    "yaw_deg": 8.904467732506705,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.041666666666666664,
+    "split": "train"
+  },
+  {
+    "source_attempt": 49,
+    "source_location": 2,
+    "plot_x": 0.16827119752016242,
+    "plot_y": 0.049432032041401536,
+    "yaw_deg": 322.5847717381724,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 50,
+    "source_location": 2,
+    "plot_x": 0.16827119752016242,
+    "plot_y": 0.049432032041401536,
+    "yaw_deg": 20.757770932441737,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 51,
+    "source_location": 2,
+    "plot_x": 0.16827119752016242,
+    "plot_y": 0.049432032041401536,
+    "yaw_deg": 47.65066335514439,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 52,
+    "source_location": 2,
+    "plot_x": 0.16827119752016242,
+    "plot_y": 0.049432032041401536,
+    "yaw_deg": 54.04566118863027,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 53,
+    "source_location": 2,
+    "plot_x": 0.16827119752016242,
+    "plot_y": 0.049432032041401536,
+    "yaw_deg": 12.606973377322635,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 55,
+    "source_location": 2,
+    "plot_x": 0.16827119752016242,
+    "plot_y": 0.049432032041401536,
+    "yaw_deg": 5.080941179831577,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 56,
+    "source_location": 2,
+    "plot_x": 0.16827119752016242,
+    "plot_y": 0.049432032041401536,
+    "yaw_deg": 148.7616715479231,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 57,
+    "source_location": 2,
+    "plot_x": 0.16827119752016242,
+    "plot_y": 0.049432032041401536,
+    "yaw_deg": 68.13533217670842,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 58,
+    "source_location": 2,
+    "plot_x": 0.16827119752016242,
+    "plot_y": 0.049432032041401536,
+    "yaw_deg": 354.03720144317884,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 60,
+    "source_location": 2,
+    "plot_x": 0.16827119752016242,
+    "plot_y": 0.049432032041401536,
+    "yaw_deg": 325.4121704039794,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 61,
+    "source_location": 2,
+    "plot_x": 0.16827119752016242,
+    "plot_y": 0.049432032041401536,
+    "yaw_deg": 27.45044326229964,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 64,
+    "source_location": 2,
+    "plot_x": 0.16827119752016242,
+    "plot_y": 0.049432032041401536,
+    "yaw_deg": 314.90932820467395,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 65,
+    "source_location": 2,
+    "plot_x": 0.16827119752016242,
+    "plot_y": 0.049432032041401536,
+    "yaw_deg": 55.788904929733675,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 67,
+    "source_location": 2,
+    "plot_x": 0.16827119752016242,
+    "plot_y": 0.049432032041401536,
+    "yaw_deg": 107.86822659774327,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 69,
+    "source_location": 2,
+    "plot_x": 0.16827119752016242,
+    "plot_y": 0.049432032041401536,
+    "yaw_deg": 318.5304028991966,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 70,
+    "source_location": 2,
+    "plot_x": 0.16827119752016242,
+    "plot_y": 0.049432032041401536,
+    "yaw_deg": 103.25104632364572,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 101,
+    "source_location": 4,
+    "plot_x": 0.1762180506898932,
+    "plot_y": -0.0626756446190733,
+    "yaw_deg": 145.28062387043784,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.041666666666666664,
+    "split": "train"
+  },
+  {
+    "source_attempt": 124,
+    "source_location": 5,
+    "plot_x": 0.10506692930878063,
+    "plot_y": 0.017572324472392237,
+    "yaw_deg": 341.68141435023904,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.2916666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 125,
+    "source_location": 5,
+    "plot_x": 0.10506692930878063,
+    "plot_y": 0.017572324472392237,
+    "yaw_deg": 283.3217584416901,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.2916666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 127,
+    "source_location": 5,
+    "plot_x": 0.10506692930878063,
+    "plot_y": 0.017572324472392237,
+    "yaw_deg": 343.6672944845795,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.2916666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 129,
+    "source_location": 5,
+    "plot_x": 0.10506692930878063,
+    "plot_y": 0.017572324472392237,
+    "yaw_deg": 326.4935350275268,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.2916666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 134,
+    "source_location": 5,
+    "plot_x": 0.10506692930878063,
+    "plot_y": 0.017572324472392237,
+    "yaw_deg": 315.4502764308075,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.2916666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 137,
+    "source_location": 5,
+    "plot_x": 0.10506692930878063,
+    "plot_y": 0.017572324472392237,
+    "yaw_deg": 323.05851889949366,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.2916666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 140,
+    "source_location": 5,
+    "plot_x": 0.10506692930878063,
+    "plot_y": 0.017572324472392237,
+    "yaw_deg": 318.3074893870384,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.2916666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 216,
+    "source_location": 9,
+    "plot_x": 0.13289892246580684,
+    "plot_y": -0.01163654595839067,
+    "yaw_deg": 11.297426596785565,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 217,
+    "source_location": 9,
+    "plot_x": 0.13289892246580684,
+    "plot_y": -0.01163654595839067,
+    "yaw_deg": 57.98759745369287,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 219,
+    "source_location": 9,
+    "plot_x": 0.13289892246580684,
+    "plot_y": -0.01163654595839067,
+    "yaw_deg": 77.2897327955876,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 218,
+    "source_location": 9,
+    "plot_x": 0.13289892246580684,
+    "plot_y": -0.01163654595839067,
+    "yaw_deg": 329.4117150271915,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 221,
+    "source_location": 9,
+    "plot_x": 0.13289892246580684,
+    "plot_y": -0.01163654595839067,
+    "yaw_deg": 24.716825152876435,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 222,
+    "source_location": 9,
+    "plot_x": 0.13289892246580684,
+    "plot_y": -0.01163654595839067,
+    "yaw_deg": 46.470845518601735,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 225,
+    "source_location": 9,
+    "plot_x": 0.13289892246580684,
+    "plot_y": -0.01163654595839067,
+    "yaw_deg": 150.0458910605453,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 224,
+    "source_location": 9,
+    "plot_x": 0.13289892246580684,
+    "plot_y": -0.01163654595839067,
+    "yaw_deg": 252.97127631495175,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 228,
+    "source_location": 9,
+    "plot_x": 0.13289892246580684,
+    "plot_y": -0.01163654595839067,
+    "yaw_deg": 287.68904561603,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 231,
+    "source_location": 9,
+    "plot_x": 0.13289892246580684,
+    "plot_y": -0.01163654595839067,
+    "yaw_deg": 84.09179760795342,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 233,
+    "source_location": 9,
+    "plot_x": 0.13289892246580684,
+    "plot_y": -0.01163654595839067,
+    "yaw_deg": 91.87950488265444,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 232,
+    "source_location": 9,
+    "plot_x": 0.13289892246580684,
+    "plot_y": -0.01163654595839067,
+    "yaw_deg": 324.2891373265465,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 235,
+    "source_location": 9,
+    "plot_x": 0.13289892246580684,
+    "plot_y": -0.01163654595839067,
+    "yaw_deg": 275.7083539586348,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 234,
+    "source_location": 9,
+    "plot_x": 0.13289892246580684,
+    "plot_y": -0.01163654595839067,
+    "yaw_deg": 35.8220873187963,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 237,
+    "source_location": 9,
+    "plot_x": 0.13289892246580684,
+    "plot_y": -0.01163654595839067,
+    "yaw_deg": 196.8951249081693,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 239,
+    "source_location": 9,
+    "plot_x": 0.13289892246580684,
+    "plot_y": -0.01163654595839067,
+    "yaw_deg": 269.0458578358669,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 289,
+    "source_location": 12,
+    "plot_x": 0.155150154562504,
+    "plot_y": -0.008427401064667439,
+    "yaw_deg": 76.73324104115689,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 294,
+    "source_location": 12,
+    "plot_x": 0.155150154562504,
+    "plot_y": -0.008427401064667439,
+    "yaw_deg": 182.89369734417633,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 295,
+    "source_location": 12,
+    "plot_x": 0.155150154562504,
+    "plot_y": -0.008427401064667439,
+    "yaw_deg": 239.7497772703379,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 296,
+    "source_location": 12,
+    "plot_x": 0.155150154562504,
+    "plot_y": -0.008427401064667439,
+    "yaw_deg": 251.8012555899336,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 297,
+    "source_location": 12,
+    "plot_x": 0.155150154562504,
+    "plot_y": -0.008427401064667439,
+    "yaw_deg": 6.174677153849033,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 298,
+    "source_location": 12,
+    "plot_x": 0.155150154562504,
+    "plot_y": -0.008427401064667439,
+    "yaw_deg": 263.6833378632669,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 300,
+    "source_location": 12,
+    "plot_x": 0.155150154562504,
+    "plot_y": -0.008427401064667439,
+    "yaw_deg": 84.5562204016625,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 301,
+    "source_location": 12,
+    "plot_x": 0.155150154562504,
+    "plot_y": -0.008427401064667439,
+    "yaw_deg": 8.000422646603166,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 302,
+    "source_location": 12,
+    "plot_x": 0.155150154562504,
+    "plot_y": -0.008427401064667439,
+    "yaw_deg": 29.216995027876248,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 304,
+    "source_location": 12,
+    "plot_x": 0.155150154562504,
+    "plot_y": -0.008427401064667439,
+    "yaw_deg": 125.78400659393661,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 305,
+    "source_location": 12,
+    "plot_x": 0.155150154562504,
+    "plot_y": -0.008427401064667439,
+    "yaw_deg": 76.99892804588026,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 309,
+    "source_location": 12,
+    "plot_x": 0.155150154562504,
+    "plot_y": -0.008427401064667439,
+    "yaw_deg": 196.26105498584445,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 310,
+    "source_location": 12,
+    "plot_x": 0.155150154562504,
+    "plot_y": -0.008427401064667439,
+    "yaw_deg": 276.10613749391405,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 311,
+    "source_location": 12,
+    "plot_x": 0.155150154562504,
+    "plot_y": -0.008427401064667439,
+    "yaw_deg": 263.99910297823425,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 482,
+    "source_location": 20,
+    "plot_x": 0.1908061904644791,
+    "plot_y": -0.00031438043757653356,
+    "yaw_deg": 161.96611326497504,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.375,
+    "split": "train"
+  },
+  {
+    "source_attempt": 484,
+    "source_location": 20,
+    "plot_x": 0.1908061904644791,
+    "plot_y": -0.00031438043757653356,
+    "yaw_deg": 354.2492177412384,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.375,
+    "split": "train"
+  },
+  {
+    "source_attempt": 485,
+    "source_location": 20,
+    "plot_x": 0.1908061904644791,
+    "plot_y": -0.00031438043757653356,
+    "yaw_deg": 182.03525190263966,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.375,
+    "split": "train"
+  },
+  {
+    "source_attempt": 487,
+    "source_location": 20,
+    "plot_x": 0.1908061904644791,
+    "plot_y": -0.00031438043757653356,
+    "yaw_deg": 350.23131463412557,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.375,
+    "split": "train"
+  },
+  {
+    "source_attempt": 489,
+    "source_location": 20,
+    "plot_x": 0.1908061904644791,
+    "plot_y": -0.00031438043757653356,
+    "yaw_deg": 182.82954527286333,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.375,
+    "split": "train"
+  },
+  {
+    "source_attempt": 491,
+    "source_location": 20,
+    "plot_x": 0.1908061904644791,
+    "plot_y": -0.00031438043757653356,
+    "yaw_deg": 353.7410713984242,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.375,
+    "split": "train"
+  },
+  {
+    "source_attempt": 492,
+    "source_location": 20,
+    "plot_x": 0.1908061904644791,
+    "plot_y": -0.00031438043757653356,
+    "yaw_deg": 151.70883506465398,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.375,
+    "split": "train"
+  },
+  {
+    "source_attempt": 494,
+    "source_location": 20,
+    "plot_x": 0.1908061904644791,
+    "plot_y": -0.00031438043757653356,
+    "yaw_deg": 25.558001348673383,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.375,
+    "split": "train"
+  },
+  {
+    "source_attempt": 499,
+    "source_location": 20,
+    "plot_x": 0.1908061904644791,
+    "plot_y": -0.00031438043757653356,
+    "yaw_deg": 142.95991138631072,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.375,
+    "split": "train"
+  },
+  {
+    "source_attempt": 504,
+    "source_location": 21,
+    "plot_x": 0.12885665566704202,
+    "plot_y": 0.022016728436926564,
+    "yaw_deg": 118.04238410617569,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7083333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 506,
+    "source_location": 21,
+    "plot_x": 0.12885665566704202,
+    "plot_y": 0.022016728436926564,
+    "yaw_deg": 97.06235279478817,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7083333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 505,
+    "source_location": 21,
+    "plot_x": 0.12885665566704202,
+    "plot_y": 0.022016728436926564,
+    "yaw_deg": 317.7235180231452,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7083333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 507,
+    "source_location": 21,
+    "plot_x": 0.12885665566704202,
+    "plot_y": 0.022016728436926564,
+    "yaw_deg": 23.793024975077724,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7083333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 508,
+    "source_location": 21,
+    "plot_x": 0.12885665566704202,
+    "plot_y": 0.022016728436926564,
+    "yaw_deg": 69.83490041565499,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7083333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 509,
+    "source_location": 21,
+    "plot_x": 0.12885665566704202,
+    "plot_y": 0.022016728436926564,
+    "yaw_deg": 4.215948614371929,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7083333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 512,
+    "source_location": 21,
+    "plot_x": 0.12885665566704202,
+    "plot_y": 0.022016728436926564,
+    "yaw_deg": 46.05137648244947,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7083333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 514,
+    "source_location": 21,
+    "plot_x": 0.12885665566704202,
+    "plot_y": 0.022016728436926564,
+    "yaw_deg": 106.79241973232203,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7083333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 513,
+    "source_location": 21,
+    "plot_x": 0.12885665566704202,
+    "plot_y": 0.022016728436926564,
+    "yaw_deg": 178.81529596051453,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7083333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 515,
+    "source_location": 21,
+    "plot_x": 0.12885665566704202,
+    "plot_y": 0.022016728436926564,
+    "yaw_deg": 273.7338123336015,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7083333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 516,
+    "source_location": 21,
+    "plot_x": 0.12885665566704202,
+    "plot_y": 0.022016728436926564,
+    "yaw_deg": 349.2377745861788,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7083333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 519,
+    "source_location": 21,
+    "plot_x": 0.12885665566704202,
+    "plot_y": 0.022016728436926564,
+    "yaw_deg": 100.23627409688031,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7083333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 520,
+    "source_location": 21,
+    "plot_x": 0.12885665566704202,
+    "plot_y": 0.022016728436926564,
+    "yaw_deg": 88.41348209271762,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7083333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 521,
+    "source_location": 21,
+    "plot_x": 0.12885665566704202,
+    "plot_y": 0.022016728436926564,
+    "yaw_deg": 23.92914212295573,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7083333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 522,
+    "source_location": 21,
+    "plot_x": 0.12885665566704202,
+    "plot_y": 0.022016728436926564,
+    "yaw_deg": 292.2052353707326,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7083333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 525,
+    "source_location": 21,
+    "plot_x": 0.12885665566704202,
+    "plot_y": 0.022016728436926564,
+    "yaw_deg": 174.47099727080524,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7083333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 527,
+    "source_location": 21,
+    "plot_x": 0.12885665566704202,
+    "plot_y": 0.022016728436926564,
+    "yaw_deg": 255.62592828676097,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7083333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 677,
+    "source_location": 28,
+    "plot_x": 0.17758100649307196,
+    "plot_y": -0.06336804733370086,
+    "yaw_deg": 217.2987077744784,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.16666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 682,
+    "source_location": 28,
+    "plot_x": 0.17758100649307196,
+    "plot_y": -0.06336804733370086,
+    "yaw_deg": 135.78987277691587,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.16666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 689,
+    "source_location": 28,
+    "plot_x": 0.17758100649307196,
+    "plot_y": -0.06336804733370086,
+    "yaw_deg": 138.61513377102972,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.16666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 694,
+    "source_location": 28,
+    "plot_x": 0.17758100649307196,
+    "plot_y": -0.06336804733370086,
+    "yaw_deg": 123.01995550358046,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.16666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 696,
+    "source_location": 29,
+    "plot_x": 0.129134383892643,
+    "plot_y": 0.0400259389258365,
+    "yaw_deg": 299.3907888434385,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 698,
+    "source_location": 29,
+    "plot_x": 0.129134383892643,
+    "plot_y": 0.0400259389258365,
+    "yaw_deg": 246.4163585602622,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 699,
+    "source_location": 29,
+    "plot_x": 0.129134383892643,
+    "plot_y": 0.0400259389258365,
+    "yaw_deg": 274.447818983712,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 700,
+    "source_location": 29,
+    "plot_x": 0.129134383892643,
+    "plot_y": 0.0400259389258365,
+    "yaw_deg": 5.684237215093155,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 702,
+    "source_location": 29,
+    "plot_x": 0.129134383892643,
+    "plot_y": 0.0400259389258365,
+    "yaw_deg": 324.4756541677201,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 703,
+    "source_location": 29,
+    "plot_x": 0.129134383892643,
+    "plot_y": 0.0400259389258365,
+    "yaw_deg": 61.74023775939545,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 705,
+    "source_location": 29,
+    "plot_x": 0.129134383892643,
+    "plot_y": 0.0400259389258365,
+    "yaw_deg": 335.97942063215703,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 708,
+    "source_location": 29,
+    "plot_x": 0.129134383892643,
+    "plot_y": 0.0400259389258365,
+    "yaw_deg": 244.87281936735977,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 709,
+    "source_location": 29,
+    "plot_x": 0.129134383892643,
+    "plot_y": 0.0400259389258365,
+    "yaw_deg": 247.17139645263808,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 710,
+    "source_location": 29,
+    "plot_x": 0.129134383892643,
+    "plot_y": 0.0400259389258365,
+    "yaw_deg": 0.5423987832222377,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 711,
+    "source_location": 29,
+    "plot_x": 0.129134383892643,
+    "plot_y": 0.0400259389258365,
+    "yaw_deg": 22.328563875300844,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 712,
+    "source_location": 29,
+    "plot_x": 0.129134383892643,
+    "plot_y": 0.0400259389258365,
+    "yaw_deg": 34.38452374210608,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 715,
+    "source_location": 29,
+    "plot_x": 0.129134383892643,
+    "plot_y": 0.0400259389258365,
+    "yaw_deg": 106.92837537584171,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 717,
+    "source_location": 29,
+    "plot_x": 0.129134383892643,
+    "plot_y": 0.0400259389258365,
+    "yaw_deg": 93.68648991270729,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 722,
+    "source_location": 30,
+    "plot_x": 0.1557378536049548,
+    "plot_y": -0.01826941928108128,
+    "yaw_deg": 16.99250227897458,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7916666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 723,
+    "source_location": 30,
+    "plot_x": 0.1557378536049548,
+    "plot_y": -0.01826941928108128,
+    "yaw_deg": 88.58884218855644,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7916666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 725,
+    "source_location": 30,
+    "plot_x": 0.1557378536049548,
+    "plot_y": -0.01826941928108128,
+    "yaw_deg": 94.40954488522037,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7916666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 726,
+    "source_location": 30,
+    "plot_x": 0.1557378536049548,
+    "plot_y": -0.01826941928108128,
+    "yaw_deg": 72.01406925404541,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7916666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 727,
+    "source_location": 30,
+    "plot_x": 0.1557378536049548,
+    "plot_y": -0.01826941928108128,
+    "yaw_deg": 23.812022892917643,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7916666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 728,
+    "source_location": 30,
+    "plot_x": 0.1557378536049548,
+    "plot_y": -0.01826941928108128,
+    "yaw_deg": 146.4762993968645,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7916666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 729,
+    "source_location": 30,
+    "plot_x": 0.1557378536049548,
+    "plot_y": -0.01826941928108128,
+    "yaw_deg": 148.77070635260273,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7916666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 730,
+    "source_location": 30,
+    "plot_x": 0.1557378536049548,
+    "plot_y": -0.01826941928108128,
+    "yaw_deg": 78.99332240660301,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7916666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 731,
+    "source_location": 30,
+    "plot_x": 0.1557378536049548,
+    "plot_y": -0.01826941928108128,
+    "yaw_deg": 340.82336740350195,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7916666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 732,
+    "source_location": 30,
+    "plot_x": 0.1557378536049548,
+    "plot_y": -0.01826941928108128,
+    "yaw_deg": 24.826875982576247,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7916666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 733,
+    "source_location": 30,
+    "plot_x": 0.1557378536049548,
+    "plot_y": -0.01826941928108128,
+    "yaw_deg": 129.18014912755064,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7916666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 734,
+    "source_location": 30,
+    "plot_x": 0.1557378536049548,
+    "plot_y": -0.01826941928108128,
+    "yaw_deg": 157.32244784939053,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7916666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 736,
+    "source_location": 30,
+    "plot_x": 0.1557378536049548,
+    "plot_y": -0.01826941928108128,
+    "yaw_deg": 146.0004201546657,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7916666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 738,
+    "source_location": 30,
+    "plot_x": 0.1557378536049548,
+    "plot_y": -0.01826941928108128,
+    "yaw_deg": 262.22678367702105,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7916666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 739,
+    "source_location": 30,
+    "plot_x": 0.1557378536049548,
+    "plot_y": -0.01826941928108128,
+    "yaw_deg": 254.02290754800416,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7916666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 740,
+    "source_location": 30,
+    "plot_x": 0.1557378536049548,
+    "plot_y": -0.01826941928108128,
+    "yaw_deg": 292.46168634068596,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7916666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 742,
+    "source_location": 30,
+    "plot_x": 0.1557378536049548,
+    "plot_y": -0.01826941928108128,
+    "yaw_deg": 105.05493284710491,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7916666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 741,
+    "source_location": 30,
+    "plot_x": 0.1557378536049548,
+    "plot_y": -0.01826941928108128,
+    "yaw_deg": 212.6865810386437,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7916666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 743,
+    "source_location": 30,
+    "plot_x": 0.1557378536049548,
+    "plot_y": -0.01826941928108128,
+    "yaw_deg": 119.02710337095986,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7916666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 768,
+    "source_location": 32,
+    "plot_x": 0.15519596652731688,
+    "plot_y": -0.017880491164036866,
+    "yaw_deg": 123.31443686239899,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 770,
+    "source_location": 32,
+    "plot_x": 0.15519596652731688,
+    "plot_y": -0.017880491164036866,
+    "yaw_deg": 37.76022151898613,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 769,
+    "source_location": 32,
+    "plot_x": 0.15519596652731688,
+    "plot_y": -0.017880491164036866,
+    "yaw_deg": 80.36570273694002,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 772,
+    "source_location": 32,
+    "plot_x": 0.15519596652731688,
+    "plot_y": -0.017880491164036866,
+    "yaw_deg": 5.458256300292215,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 774,
+    "source_location": 32,
+    "plot_x": 0.15519596652731688,
+    "plot_y": -0.017880491164036866,
+    "yaw_deg": 27.148091494233462,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 775,
+    "source_location": 32,
+    "plot_x": 0.15519596652731688,
+    "plot_y": -0.017880491164036866,
+    "yaw_deg": 68.18155181775208,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 777,
+    "source_location": 32,
+    "plot_x": 0.15519596652731688,
+    "plot_y": -0.017880491164036866,
+    "yaw_deg": 282.4773783431695,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 776,
+    "source_location": 32,
+    "plot_x": 0.15519596652731688,
+    "plot_y": -0.017880491164036866,
+    "yaw_deg": 213.16165075803013,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 778,
+    "source_location": 32,
+    "plot_x": 0.15519596652731688,
+    "plot_y": -0.017880491164036866,
+    "yaw_deg": 182.87160075066555,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 779,
+    "source_location": 32,
+    "plot_x": 0.15519596652731688,
+    "plot_y": -0.017880491164036866,
+    "yaw_deg": 258.4447003841452,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 780,
+    "source_location": 32,
+    "plot_x": 0.15519596652731688,
+    "plot_y": -0.017880491164036866,
+    "yaw_deg": 339.53075069323734,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 781,
+    "source_location": 32,
+    "plot_x": 0.15519596652731688,
+    "plot_y": -0.017880491164036866,
+    "yaw_deg": 105.8740875421202,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 782,
+    "source_location": 32,
+    "plot_x": 0.15519596652731688,
+    "plot_y": -0.017880491164036866,
+    "yaw_deg": 337.4329404798806,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 783,
+    "source_location": 32,
+    "plot_x": 0.15519596652731688,
+    "plot_y": -0.017880491164036866,
+    "yaw_deg": 202.1966020270186,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 784,
+    "source_location": 32,
+    "plot_x": 0.15519596652731688,
+    "plot_y": -0.017880491164036866,
+    "yaw_deg": 65.09050764765435,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 785,
+    "source_location": 32,
+    "plot_x": 0.15519596652731688,
+    "plot_y": -0.017880491164036866,
+    "yaw_deg": 1.450422501272195,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 786,
+    "source_location": 32,
+    "plot_x": 0.15519596652731688,
+    "plot_y": -0.017880491164036866,
+    "yaw_deg": 79.04368722313316,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 787,
+    "source_location": 32,
+    "plot_x": 0.15519596652731688,
+    "plot_y": -0.017880491164036866,
+    "yaw_deg": 342.34911958572604,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 788,
+    "source_location": 32,
+    "plot_x": 0.15519596652731688,
+    "plot_y": -0.017880491164036866,
+    "yaw_deg": 194.85492816362748,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 790,
+    "source_location": 32,
+    "plot_x": 0.15519596652731688,
+    "plot_y": -0.017880491164036866,
+    "yaw_deg": 123.8871620929851,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 791,
+    "source_location": 32,
+    "plot_x": 0.15519596652731688,
+    "plot_y": -0.017880491164036866,
+    "yaw_deg": 219.1007963385464,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 824,
+    "source_location": 34,
+    "plot_x": 0.08056273206496006,
+    "plot_y": -0.0534402583015659,
+    "yaw_deg": 176.73727796199807,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.375,
+    "split": "train"
+  },
+  {
+    "source_attempt": 825,
+    "source_location": 34,
+    "plot_x": 0.08056273206496006,
+    "plot_y": -0.0534402583015659,
+    "yaw_deg": 0.6172213088606027,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.375,
+    "split": "train"
+  },
+  {
+    "source_attempt": 826,
+    "source_location": 34,
+    "plot_x": 0.08056273206496006,
+    "plot_y": -0.0534402583015659,
+    "yaw_deg": 163.0379390081404,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.375,
+    "split": "train"
+  },
+  {
+    "source_attempt": 830,
+    "source_location": 34,
+    "plot_x": 0.08056273206496006,
+    "plot_y": -0.0534402583015659,
+    "yaw_deg": 1.9453107688341387,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.375,
+    "split": "train"
+  },
+  {
+    "source_attempt": 834,
+    "source_location": 34,
+    "plot_x": 0.08056273206496006,
+    "plot_y": -0.0534402583015659,
+    "yaw_deg": 20.015050229827366,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.375,
+    "split": "train"
+  },
+  {
+    "source_attempt": 836,
+    "source_location": 34,
+    "plot_x": 0.08056273206496006,
+    "plot_y": -0.0534402583015659,
+    "yaw_deg": 3.7928677728932048,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.375,
+    "split": "train"
+  },
+  {
+    "source_attempt": 838,
+    "source_location": 34,
+    "plot_x": 0.08056273206496006,
+    "plot_y": -0.0534402583015659,
+    "yaw_deg": 180.94289017548465,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.375,
+    "split": "train"
+  },
+  {
+    "source_attempt": 837,
+    "source_location": 34,
+    "plot_x": 0.08056273206496006,
+    "plot_y": -0.0534402583015659,
+    "yaw_deg": 22.75607018499062,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.375,
+    "split": "train"
+  },
+  {
+    "source_attempt": 839,
+    "source_location": 34,
+    "plot_x": 0.08056273206496006,
+    "plot_y": -0.0534402583015659,
+    "yaw_deg": 21.642465783887875,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.375,
+    "split": "train"
+  },
+  {
+    "source_attempt": 847,
+    "source_location": 35,
+    "plot_x": 0.18309535150646175,
+    "plot_y": 0.0037420485161525907,
+    "yaw_deg": 359.07217761228554,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.375,
+    "split": "test"
+  },
+  {
+    "source_attempt": 846,
+    "source_location": 35,
+    "plot_x": 0.18309535150646175,
+    "plot_y": 0.0037420485161525907,
+    "yaw_deg": 201.61926401593158,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.375,
+    "split": "test"
+  },
+  {
+    "source_attempt": 849,
+    "source_location": 35,
+    "plot_x": 0.18309535150646175,
+    "plot_y": 0.0037420485161525907,
+    "yaw_deg": 1.6896857492363493,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.375,
+    "split": "test"
+  },
+  {
+    "source_attempt": 850,
+    "source_location": 35,
+    "plot_x": 0.18309535150646175,
+    "plot_y": 0.0037420485161525907,
+    "yaw_deg": 165.80456220050348,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.375,
+    "split": "test"
+  },
+  {
+    "source_attempt": 851,
+    "source_location": 35,
+    "plot_x": 0.18309535150646175,
+    "plot_y": 0.0037420485161525907,
+    "yaw_deg": 30.475030717686163,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.375,
+    "split": "test"
+  },
+  {
+    "source_attempt": 855,
+    "source_location": 35,
+    "plot_x": 0.18309535150646175,
+    "plot_y": 0.0037420485161525907,
+    "yaw_deg": 221.25314554064042,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.375,
+    "split": "test"
+  },
+  {
+    "source_attempt": 859,
+    "source_location": 35,
+    "plot_x": 0.18309535150646175,
+    "plot_y": 0.0037420485161525907,
+    "yaw_deg": 327.28122715747514,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.375,
+    "split": "test"
+  },
+  {
+    "source_attempt": 860,
+    "source_location": 35,
+    "plot_x": 0.18309535150646175,
+    "plot_y": 0.0037420485161525907,
+    "yaw_deg": 18.560656983471592,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.375,
+    "split": "test"
+  },
+  {
+    "source_attempt": 862,
+    "source_location": 35,
+    "plot_x": 0.18309535150646175,
+    "plot_y": 0.0037420485161525907,
+    "yaw_deg": 11.104431619517609,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.375,
+    "split": "test"
+  },
+  {
+    "source_attempt": 864,
+    "source_location": 36,
+    "plot_x": 0.16503080001456552,
+    "plot_y": -0.004188404118685346,
+    "yaw_deg": 302.126364451554,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.8333333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 867,
+    "source_location": 36,
+    "plot_x": 0.16503080001456552,
+    "plot_y": -0.004188404118685346,
+    "yaw_deg": 74.53148058126872,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.8333333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 866,
+    "source_location": 36,
+    "plot_x": 0.16503080001456552,
+    "plot_y": -0.004188404118685346,
+    "yaw_deg": 330.2205675083122,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.8333333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 869,
+    "source_location": 36,
+    "plot_x": 0.16503080001456552,
+    "plot_y": -0.004188404118685346,
+    "yaw_deg": 207.79294139972527,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.8333333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 868,
+    "source_location": 36,
+    "plot_x": 0.16503080001456552,
+    "plot_y": -0.004188404118685346,
+    "yaw_deg": 271.8638797658947,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.8333333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 871,
+    "source_location": 36,
+    "plot_x": 0.16503080001456552,
+    "plot_y": -0.004188404118685346,
+    "yaw_deg": 178.50097732314023,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.8333333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 874,
+    "source_location": 36,
+    "plot_x": 0.16503080001456552,
+    "plot_y": -0.004188404118685346,
+    "yaw_deg": 65.20235041773635,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.8333333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 873,
+    "source_location": 36,
+    "plot_x": 0.16503080001456552,
+    "plot_y": -0.004188404118685346,
+    "yaw_deg": 250.15791242957215,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.8333333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 875,
+    "source_location": 36,
+    "plot_x": 0.16503080001456552,
+    "plot_y": -0.004188404118685346,
+    "yaw_deg": 286.57296572062427,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.8333333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 876,
+    "source_location": 36,
+    "plot_x": 0.16503080001456552,
+    "plot_y": -0.004188404118685346,
+    "yaw_deg": 318.0856941424203,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.8333333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 877,
+    "source_location": 36,
+    "plot_x": 0.16503080001456552,
+    "plot_y": -0.004188404118685346,
+    "yaw_deg": 148.82378902474142,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.8333333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 878,
+    "source_location": 36,
+    "plot_x": 0.16503080001456552,
+    "plot_y": -0.004188404118685346,
+    "yaw_deg": 30.34156003580682,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.8333333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 879,
+    "source_location": 36,
+    "plot_x": 0.16503080001456552,
+    "plot_y": -0.004188404118685346,
+    "yaw_deg": 100.33466460277141,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.8333333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 880,
+    "source_location": 36,
+    "plot_x": 0.16503080001456552,
+    "plot_y": -0.004188404118685346,
+    "yaw_deg": 15.644799993974313,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.8333333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 881,
+    "source_location": 36,
+    "plot_x": 0.16503080001456552,
+    "plot_y": -0.004188404118685346,
+    "yaw_deg": 230.5532134791737,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.8333333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 882,
+    "source_location": 36,
+    "plot_x": 0.16503080001456552,
+    "plot_y": -0.004188404118685346,
+    "yaw_deg": 187.32036252100812,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.8333333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 883,
+    "source_location": 36,
+    "plot_x": 0.16503080001456552,
+    "plot_y": -0.004188404118685346,
+    "yaw_deg": 178.58458484741107,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.8333333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 884,
+    "source_location": 36,
+    "plot_x": 0.16503080001456552,
+    "plot_y": -0.004188404118685346,
+    "yaw_deg": 63.21966300243157,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.8333333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 885,
+    "source_location": 36,
+    "plot_x": 0.16503080001456552,
+    "plot_y": -0.004188404118685346,
+    "yaw_deg": 344.26790768916544,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.8333333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 887,
+    "source_location": 36,
+    "plot_x": 0.16503080001456552,
+    "plot_y": -0.004188404118685346,
+    "yaw_deg": 242.0031577973356,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.8333333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 942,
+    "source_location": 39,
+    "plot_x": 0.19879006040227254,
+    "plot_y": 0.0309789299406516,
+    "yaw_deg": 27.241350081795037,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.20833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 943,
+    "source_location": 39,
+    "plot_x": 0.19879006040227254,
+    "plot_y": 0.0309789299406516,
+    "yaw_deg": 358.54319504558646,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.20833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 950,
+    "source_location": 39,
+    "plot_x": 0.19879006040227254,
+    "plot_y": 0.0309789299406516,
+    "yaw_deg": 19.53115429991438,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.20833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 952,
+    "source_location": 39,
+    "plot_x": 0.19879006040227254,
+    "plot_y": 0.0309789299406516,
+    "yaw_deg": 351.9831938176823,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.20833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 957,
+    "source_location": 39,
+    "plot_x": 0.19879006040227254,
+    "plot_y": 0.0309789299406516,
+    "yaw_deg": 2.4564765186827753,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.20833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 984,
+    "source_location": 41,
+    "plot_x": 0.128475337066154,
+    "plot_y": 0.058849909687863244,
+    "yaw_deg": 316.0100540199269,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 985,
+    "source_location": 41,
+    "plot_x": 0.128475337066154,
+    "plot_y": 0.058849909687863244,
+    "yaw_deg": 278.75519990942246,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 987,
+    "source_location": 41,
+    "plot_x": 0.128475337066154,
+    "plot_y": 0.058849909687863244,
+    "yaw_deg": 335.37007045058067,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 988,
+    "source_location": 41,
+    "plot_x": 0.128475337066154,
+    "plot_y": 0.058849909687863244,
+    "yaw_deg": 114.62349254894463,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 991,
+    "source_location": 41,
+    "plot_x": 0.128475337066154,
+    "plot_y": 0.058849909687863244,
+    "yaw_deg": 89.49006990325576,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 995,
+    "source_location": 41,
+    "plot_x": 0.128475337066154,
+    "plot_y": 0.058849909687863244,
+    "yaw_deg": 41.7573758305784,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 996,
+    "source_location": 41,
+    "plot_x": 0.128475337066154,
+    "plot_y": 0.058849909687863244,
+    "yaw_deg": 113.87397034495216,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 999,
+    "source_location": 41,
+    "plot_x": 0.128475337066154,
+    "plot_y": 0.058849909687863244,
+    "yaw_deg": 69.16874887417977,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1003,
+    "source_location": 41,
+    "plot_x": 0.128475337066154,
+    "plot_y": 0.058849909687863244,
+    "yaw_deg": 323.2067391531183,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1001,
+    "source_location": 41,
+    "plot_x": 0.128475337066154,
+    "plot_y": 0.058849909687863244,
+    "yaw_deg": 281.16559255552437,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1007,
+    "source_location": 41,
+    "plot_x": 0.128475337066154,
+    "plot_y": 0.058849909687863244,
+    "yaw_deg": 38.57294657721742,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1019,
+    "source_location": 42,
+    "plot_x": 0.16264743913093904,
+    "plot_y": -0.07925309130965127,
+    "yaw_deg": 272.7208718258546,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.08333333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1025,
+    "source_location": 42,
+    "plot_x": 0.16264743913093904,
+    "plot_y": -0.07925309130965127,
+    "yaw_deg": 289.3642034054571,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.08333333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1176,
+    "source_location": 49,
+    "plot_x": 0.12565213484953203,
+    "plot_y": 0.08492189526122373,
+    "yaw_deg": 82.41410606978721,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.125,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1181,
+    "source_location": 49,
+    "plot_x": 0.12565213484953203,
+    "plot_y": 0.08492189526122373,
+    "yaw_deg": 86.13744123703103,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.125,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1188,
+    "source_location": 49,
+    "plot_x": 0.12565213484953203,
+    "plot_y": 0.08492189526122373,
+    "yaw_deg": 72.87160202051477,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.125,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1201,
+    "source_location": 50,
+    "plot_x": 0.07560030236173966,
+    "plot_y": -0.008621985088674206,
+    "yaw_deg": 166.15433622338855,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.20833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1216,
+    "source_location": 50,
+    "plot_x": 0.07560030236173966,
+    "plot_y": -0.008621985088674206,
+    "yaw_deg": 163.0032863746043,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.20833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1220,
+    "source_location": 50,
+    "plot_x": 0.07560030236173966,
+    "plot_y": -0.008621985088674206,
+    "yaw_deg": 343.4717514089261,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.20833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1221,
+    "source_location": 50,
+    "plot_x": 0.07560030236173966,
+    "plot_y": -0.008621985088674206,
+    "yaw_deg": 24.632132729767235,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.20833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1223,
+    "source_location": 50,
+    "plot_x": 0.07560030236173966,
+    "plot_y": -0.008621985088674206,
+    "yaw_deg": 342.08419546390473,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.20833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1298,
+    "source_location": 54,
+    "plot_x": 0.15325775937284908,
+    "plot_y": 0.06969785791243902,
+    "yaw_deg": 49.2651512107992,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.25,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1297,
+    "source_location": 54,
+    "plot_x": 0.15325775937284908,
+    "plot_y": 0.06969785791243902,
+    "yaw_deg": 263.4565318701394,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.25,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1304,
+    "source_location": 54,
+    "plot_x": 0.15325775937284908,
+    "plot_y": 0.06969785791243902,
+    "yaw_deg": 309.9745518406138,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.25,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1314,
+    "source_location": 54,
+    "plot_x": 0.15325775937284908,
+    "plot_y": 0.06969785791243902,
+    "yaw_deg": 263.02833272784034,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.25,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1316,
+    "source_location": 54,
+    "plot_x": 0.15325775937284908,
+    "plot_y": 0.06969785791243902,
+    "yaw_deg": 300.61474243312426,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.25,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1317,
+    "source_location": 54,
+    "plot_x": 0.15325775937284908,
+    "plot_y": 0.06969785791243902,
+    "yaw_deg": 262.8912682322204,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.25,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1322,
+    "source_location": 55,
+    "plot_x": 0.14563927668730803,
+    "plot_y": -0.014501500811917811,
+    "yaw_deg": 70.18385631112639,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1323,
+    "source_location": 55,
+    "plot_x": 0.14563927668730803,
+    "plot_y": -0.014501500811917811,
+    "yaw_deg": 24.304926359116124,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1325,
+    "source_location": 55,
+    "plot_x": 0.14563927668730803,
+    "plot_y": -0.014501500811917811,
+    "yaw_deg": 267.7331966711915,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1327,
+    "source_location": 55,
+    "plot_x": 0.14563927668730803,
+    "plot_y": -0.014501500811917811,
+    "yaw_deg": 60.846101119247066,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1328,
+    "source_location": 55,
+    "plot_x": 0.14563927668730803,
+    "plot_y": -0.014501500811917811,
+    "yaw_deg": 18.079060256823904,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1332,
+    "source_location": 55,
+    "plot_x": 0.14563927668730803,
+    "plot_y": -0.014501500811917811,
+    "yaw_deg": 354.70227357314485,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1333,
+    "source_location": 55,
+    "plot_x": 0.14563927668730803,
+    "plot_y": -0.014501500811917811,
+    "yaw_deg": 26.329227308379064,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1334,
+    "source_location": 55,
+    "plot_x": 0.14563927668730803,
+    "plot_y": -0.014501500811917811,
+    "yaw_deg": 162.27632594010447,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1336,
+    "source_location": 55,
+    "plot_x": 0.14563927668730803,
+    "plot_y": -0.014501500811917811,
+    "yaw_deg": 27.315338754528756,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1337,
+    "source_location": 55,
+    "plot_x": 0.14563927668730803,
+    "plot_y": -0.014501500811917811,
+    "yaw_deg": 266.0321595656879,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1338,
+    "source_location": 55,
+    "plot_x": 0.14563927668730803,
+    "plot_y": -0.014501500811917811,
+    "yaw_deg": 39.493003592701626,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1339,
+    "source_location": 55,
+    "plot_x": 0.14563927668730803,
+    "plot_y": -0.014501500811917811,
+    "yaw_deg": 178.63668969665497,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1340,
+    "source_location": 55,
+    "plot_x": 0.14563927668730803,
+    "plot_y": -0.014501500811917811,
+    "yaw_deg": 57.30744736917635,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1342,
+    "source_location": 55,
+    "plot_x": 0.14563927668730803,
+    "plot_y": -0.014501500811917811,
+    "yaw_deg": 176.9725992071984,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1343,
+    "source_location": 55,
+    "plot_x": 0.14563927668730803,
+    "plot_y": -0.014501500811917811,
+    "yaw_deg": 40.65365895757069,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1351,
+    "source_location": 56,
+    "plot_x": 0.07786748509240918,
+    "plot_y": 0.007974616215767366,
+    "yaw_deg": 158.99672672621634,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.041666666666666664,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1470,
+    "source_location": 61,
+    "plot_x": 0.19900707451416894,
+    "plot_y": -0.03535280590692061,
+    "yaw_deg": 187.60874917029625,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.16666666666666666,
+    "split": "test"
+  },
+  {
+    "source_attempt": 1473,
+    "source_location": 61,
+    "plot_x": 0.19900707451416894,
+    "plot_y": -0.03535280590692061,
+    "yaw_deg": 24.76804657674437,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.16666666666666666,
+    "split": "test"
+  },
+  {
+    "source_attempt": 1476,
+    "source_location": 61,
+    "plot_x": 0.19900707451416894,
+    "plot_y": -0.03535280590692061,
+    "yaw_deg": 194.77144082783323,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.16666666666666666,
+    "split": "test"
+  },
+  {
+    "source_attempt": 1481,
+    "source_location": 61,
+    "plot_x": 0.19900707451416894,
+    "plot_y": -0.03535280590692061,
+    "yaw_deg": 190.41087963900478,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.16666666666666666,
+    "split": "test"
+  },
+  {
+    "source_attempt": 1560,
+    "source_location": 65,
+    "plot_x": 0.12456071515921398,
+    "plot_y": -0.02852636343682466,
+    "yaw_deg": 207.5052687280516,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1562,
+    "source_location": 65,
+    "plot_x": 0.12456071515921398,
+    "plot_y": -0.02852636343682466,
+    "yaw_deg": 69.61683293619421,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1561,
+    "source_location": 65,
+    "plot_x": 0.12456071515921398,
+    "plot_y": -0.02852636343682466,
+    "yaw_deg": 260.126073384497,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1563,
+    "source_location": 65,
+    "plot_x": 0.12456071515921398,
+    "plot_y": -0.02852636343682466,
+    "yaw_deg": 150.92418998692676,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1566,
+    "source_location": 65,
+    "plot_x": 0.12456071515921398,
+    "plot_y": -0.02852636343682466,
+    "yaw_deg": 197.12315437126475,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1569,
+    "source_location": 65,
+    "plot_x": 0.12456071515921398,
+    "plot_y": -0.02852636343682466,
+    "yaw_deg": 201.9719154382295,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1570,
+    "source_location": 65,
+    "plot_x": 0.12456071515921398,
+    "plot_y": -0.02852636343682466,
+    "yaw_deg": 12.20644364924301,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1577,
+    "source_location": 65,
+    "plot_x": 0.12456071515921398,
+    "plot_y": -0.02852636343682466,
+    "yaw_deg": 271.64014343828904,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1580,
+    "source_location": 65,
+    "plot_x": 0.12456071515921398,
+    "plot_y": -0.02852636343682466,
+    "yaw_deg": 150.68718701057983,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1581,
+    "source_location": 65,
+    "plot_x": 0.12456071515921398,
+    "plot_y": -0.02852636343682466,
+    "yaw_deg": 324.5293140563087,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1583,
+    "source_location": 65,
+    "plot_x": 0.12456071515921398,
+    "plot_y": -0.02852636343682466,
+    "yaw_deg": 73.85134599292155,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1611,
+    "source_location": 67,
+    "plot_x": 0.1532081284336915,
+    "plot_y": -0.07923313388396022,
+    "yaw_deg": 282.84711865394667,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.20833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1613,
+    "source_location": 67,
+    "plot_x": 0.1532081284336915,
+    "plot_y": -0.07923313388396022,
+    "yaw_deg": 276.35726220783823,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.20833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1620,
+    "source_location": 67,
+    "plot_x": 0.1532081284336915,
+    "plot_y": -0.07923313388396022,
+    "yaw_deg": 271.2914584879186,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.20833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1624,
+    "source_location": 67,
+    "plot_x": 0.1532081284336915,
+    "plot_y": -0.07923313388396022,
+    "yaw_deg": 291.4472688319309,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.20833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1630,
+    "source_location": 67,
+    "plot_x": 0.1532081284336915,
+    "plot_y": -0.07923313388396022,
+    "yaw_deg": 75.5511189951291,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.20833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1633,
+    "source_location": 68,
+    "plot_x": 0.13689320990554885,
+    "plot_y": 0.04623639259837331,
+    "yaw_deg": 256.1872398889801,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1634,
+    "source_location": 68,
+    "plot_x": 0.13689320990554885,
+    "plot_y": 0.04623639259837331,
+    "yaw_deg": 288.63757921586955,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1635,
+    "source_location": 68,
+    "plot_x": 0.13689320990554885,
+    "plot_y": 0.04623639259837331,
+    "yaw_deg": 74.79340240940994,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1636,
+    "source_location": 68,
+    "plot_x": 0.13689320990554885,
+    "plot_y": 0.04623639259837331,
+    "yaw_deg": 298.0815186388305,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1638,
+    "source_location": 68,
+    "plot_x": 0.13689320990554885,
+    "plot_y": 0.04623639259837331,
+    "yaw_deg": 357.9822953842236,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1639,
+    "source_location": 68,
+    "plot_x": 0.13689320990554885,
+    "plot_y": 0.04623639259837331,
+    "yaw_deg": 286.40528864132506,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1642,
+    "source_location": 68,
+    "plot_x": 0.13689320990554885,
+    "plot_y": 0.04623639259837331,
+    "yaw_deg": 284.12972347945026,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1649,
+    "source_location": 68,
+    "plot_x": 0.13689320990554885,
+    "plot_y": 0.04623639259837331,
+    "yaw_deg": 10.680761280910293,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1650,
+    "source_location": 68,
+    "plot_x": 0.13689320990554885,
+    "plot_y": 0.04623639259837331,
+    "yaw_deg": 90.0746431731474,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1652,
+    "source_location": 68,
+    "plot_x": 0.13689320990554885,
+    "plot_y": 0.04623639259837331,
+    "yaw_deg": 32.729537481905126,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1651,
+    "source_location": 68,
+    "plot_x": 0.13689320990554885,
+    "plot_y": 0.04623639259837331,
+    "yaw_deg": 321.3660200172206,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1653,
+    "source_location": 68,
+    "plot_x": 0.13689320990554885,
+    "plot_y": 0.04623639259837331,
+    "yaw_deg": 121.32587473717827,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1654,
+    "source_location": 68,
+    "plot_x": 0.13689320990554885,
+    "plot_y": 0.04623639259837331,
+    "yaw_deg": 349.9577413782814,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1660,
+    "source_location": 69,
+    "plot_x": 0.1879832236610866,
+    "plot_y": -0.04168926014919705,
+    "yaw_deg": 34.56097265477863,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.25,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1655,
+    "source_location": 68,
+    "plot_x": 0.13689320990554885,
+    "plot_y": 0.04623639259837331,
+    "yaw_deg": 305.2119290562705,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1662,
+    "source_location": 69,
+    "plot_x": 0.1879832236610866,
+    "plot_y": -0.04168926014919705,
+    "yaw_deg": 211.3737908044123,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.25,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1668,
+    "source_location": 69,
+    "plot_x": 0.1879832236610866,
+    "plot_y": -0.04168926014919705,
+    "yaw_deg": 138.65031995789167,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.25,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1669,
+    "source_location": 69,
+    "plot_x": 0.1879832236610866,
+    "plot_y": -0.04168926014919705,
+    "yaw_deg": 149.12496979099492,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.25,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1670,
+    "source_location": 69,
+    "plot_x": 0.1879832236610866,
+    "plot_y": -0.04168926014919705,
+    "yaw_deg": 141.0681702633526,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.25,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1677,
+    "source_location": 69,
+    "plot_x": 0.1879832236610866,
+    "plot_y": -0.04168926014919705,
+    "yaw_deg": 141.50001066208483,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.25,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1729,
+    "source_location": 72,
+    "plot_x": 0.14007237444915763,
+    "plot_y": -0.08113215714446415,
+    "yaw_deg": 265.9403951242909,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.2916666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1730,
+    "source_location": 72,
+    "plot_x": 0.14007237444915763,
+    "plot_y": -0.08113215714446415,
+    "yaw_deg": 277.27454442691163,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.2916666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1734,
+    "source_location": 72,
+    "plot_x": 0.14007237444915763,
+    "plot_y": -0.08113215714446415,
+    "yaw_deg": 253.83616610900145,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.2916666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1742,
+    "source_location": 72,
+    "plot_x": 0.14007237444915763,
+    "plot_y": -0.08113215714446415,
+    "yaw_deg": 248.4031245391365,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.2916666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1740,
+    "source_location": 72,
+    "plot_x": 0.14007237444915763,
+    "plot_y": -0.08113215714446415,
+    "yaw_deg": 282.5911971701848,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.2916666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1743,
+    "source_location": 72,
+    "plot_x": 0.14007237444915763,
+    "plot_y": -0.08113215714446415,
+    "yaw_deg": 267.4149500866015,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.2916666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1749,
+    "source_location": 72,
+    "plot_x": 0.14007237444915763,
+    "plot_y": -0.08113215714446415,
+    "yaw_deg": 260.2729204116753,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.2916666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1756,
+    "source_location": 73,
+    "plot_x": 0.09326963425718839,
+    "plot_y": -0.0564422298154407,
+    "yaw_deg": 16.299853699941004,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.125,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1772,
+    "source_location": 73,
+    "plot_x": 0.09326963425718839,
+    "plot_y": -0.0564422298154407,
+    "yaw_deg": 176.95084378836341,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.125,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1774,
+    "source_location": 73,
+    "plot_x": 0.09326963425718839,
+    "plot_y": -0.0564422298154407,
+    "yaw_deg": 232.7415173235382,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.125,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1802,
+    "source_location": 75,
+    "plot_x": 0.0978454624319906,
+    "plot_y": -0.044505450848374845,
+    "yaw_deg": 43.62592104935989,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.3333333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1804,
+    "source_location": 75,
+    "plot_x": 0.0978454624319906,
+    "plot_y": -0.044505450848374845,
+    "yaw_deg": 188.39426569518534,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.3333333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1806,
+    "source_location": 75,
+    "plot_x": 0.0978454624319906,
+    "plot_y": -0.044505450848374845,
+    "yaw_deg": 27.98651097343797,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.3333333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1809,
+    "source_location": 75,
+    "plot_x": 0.0978454624319906,
+    "plot_y": -0.044505450848374845,
+    "yaw_deg": 143.20396354066975,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.3333333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1810,
+    "source_location": 75,
+    "plot_x": 0.0978454624319906,
+    "plot_y": -0.044505450848374845,
+    "yaw_deg": 16.29239451273374,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.3333333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1813,
+    "source_location": 75,
+    "plot_x": 0.0978454624319906,
+    "plot_y": -0.044505450848374845,
+    "yaw_deg": 145.95410301431465,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.3333333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1818,
+    "source_location": 75,
+    "plot_x": 0.0978454624319906,
+    "plot_y": -0.044505450848374845,
+    "yaw_deg": 6.866225126419043,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.3333333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1819,
+    "source_location": 75,
+    "plot_x": 0.0978454624319906,
+    "plot_y": -0.044505450848374845,
+    "yaw_deg": 179.35875814170456,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.3333333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1827,
+    "source_location": 76,
+    "plot_x": 0.07544462923123003,
+    "plot_y": 0.012590875606736857,
+    "yaw_deg": 328.2075318295828,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.041666666666666664,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1873,
+    "source_location": 78,
+    "plot_x": 0.11734123539765987,
+    "plot_y": -0.026980297305434664,
+    "yaw_deg": 100.40148606761363,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "test"
+  },
+  {
+    "source_attempt": 1874,
+    "source_location": 78,
+    "plot_x": 0.11734123539765987,
+    "plot_y": -0.026980297305434664,
+    "yaw_deg": 73.17167675549942,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "test"
+  },
+  {
+    "source_attempt": 1875,
+    "source_location": 78,
+    "plot_x": 0.11734123539765987,
+    "plot_y": -0.026980297305434664,
+    "yaw_deg": 14.836499494549514,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "test"
+  },
+  {
+    "source_attempt": 1876,
+    "source_location": 78,
+    "plot_x": 0.11734123539765987,
+    "plot_y": -0.026980297305434664,
+    "yaw_deg": 139.13516827223637,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "test"
+  },
+  {
+    "source_attempt": 1877,
+    "source_location": 78,
+    "plot_x": 0.11734123539765987,
+    "plot_y": -0.026980297305434664,
+    "yaw_deg": 71.21763127501279,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "test"
+  },
+  {
+    "source_attempt": 1878,
+    "source_location": 78,
+    "plot_x": 0.11734123539765987,
+    "plot_y": -0.026980297305434664,
+    "yaw_deg": 127.12318966386229,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "test"
+  },
+  {
+    "source_attempt": 1879,
+    "source_location": 78,
+    "plot_x": 0.11734123539765987,
+    "plot_y": -0.026980297305434664,
+    "yaw_deg": 27.95341551649772,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "test"
+  },
+  {
+    "source_attempt": 1880,
+    "source_location": 78,
+    "plot_x": 0.11734123539765987,
+    "plot_y": -0.026980297305434664,
+    "yaw_deg": 90.2242840917886,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "test"
+  },
+  {
+    "source_attempt": 1881,
+    "source_location": 78,
+    "plot_x": 0.11734123539765987,
+    "plot_y": -0.026980297305434664,
+    "yaw_deg": 20.916644612305827,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "test"
+  },
+  {
+    "source_attempt": 1883,
+    "source_location": 78,
+    "plot_x": 0.11734123539765987,
+    "plot_y": -0.026980297305434664,
+    "yaw_deg": 84.61933832781176,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "test"
+  },
+  {
+    "source_attempt": 1882,
+    "source_location": 78,
+    "plot_x": 0.11734123539765987,
+    "plot_y": -0.026980297305434664,
+    "yaw_deg": 292.8385475182058,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "test"
+  },
+  {
+    "source_attempt": 1885,
+    "source_location": 78,
+    "plot_x": 0.11734123539765987,
+    "plot_y": -0.026980297305434664,
+    "yaw_deg": 164.2883124793767,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "test"
+  },
+  {
+    "source_attempt": 1884,
+    "source_location": 78,
+    "plot_x": 0.11734123539765987,
+    "plot_y": -0.026980297305434664,
+    "yaw_deg": 84.5201541453958,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "test"
+  },
+  {
+    "source_attempt": 1886,
+    "source_location": 78,
+    "plot_x": 0.11734123539765987,
+    "plot_y": -0.026980297305434664,
+    "yaw_deg": 64.95953452730556,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "test"
+  },
+  {
+    "source_attempt": 1887,
+    "source_location": 78,
+    "plot_x": 0.11734123539765987,
+    "plot_y": -0.026980297305434664,
+    "yaw_deg": 88.21716414379603,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "test"
+  },
+  {
+    "source_attempt": 1888,
+    "source_location": 78,
+    "plot_x": 0.11734123539765987,
+    "plot_y": -0.026980297305434664,
+    "yaw_deg": 160.8691865101784,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "test"
+  },
+  {
+    "source_attempt": 1889,
+    "source_location": 78,
+    "plot_x": 0.11734123539765987,
+    "plot_y": -0.026980297305434664,
+    "yaw_deg": 128.7890725256083,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "test"
+  },
+  {
+    "source_attempt": 1891,
+    "source_location": 78,
+    "plot_x": 0.11734123539765987,
+    "plot_y": -0.026980297305434664,
+    "yaw_deg": 3.6568600467116985,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "test"
+  },
+  {
+    "source_attempt": 1890,
+    "source_location": 78,
+    "plot_x": 0.11734123539765987,
+    "plot_y": -0.026980297305434664,
+    "yaw_deg": 308.4105427186819,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "test"
+  },
+  {
+    "source_attempt": 1892,
+    "source_location": 78,
+    "plot_x": 0.11734123539765987,
+    "plot_y": -0.026980297305434664,
+    "yaw_deg": 13.130012868214461,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "test"
+  },
+  {
+    "source_attempt": 1893,
+    "source_location": 78,
+    "plot_x": 0.11734123539765987,
+    "plot_y": -0.026980297305434664,
+    "yaw_deg": 41.52771520360365,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "test"
+  },
+  {
+    "source_attempt": 1895,
+    "source_location": 78,
+    "plot_x": 0.11734123539765987,
+    "plot_y": -0.026980297305434664,
+    "yaw_deg": 285.9803265233867,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "test"
+  },
+  {
+    "source_attempt": 1897,
+    "source_location": 79,
+    "plot_x": 0.19823347245977896,
+    "plot_y": -0.041934444449866964,
+    "yaw_deg": 185.5357807466366,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.16666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1899,
+    "source_location": 79,
+    "plot_x": 0.19823347245977896,
+    "plot_y": -0.041934444449866964,
+    "yaw_deg": 182.14845888573316,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.16666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1911,
+    "source_location": 79,
+    "plot_x": 0.19823347245977896,
+    "plot_y": -0.041934444449866964,
+    "yaw_deg": 186.36563202626553,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.16666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1915,
+    "source_location": 79,
+    "plot_x": 0.19823347245977896,
+    "plot_y": -0.041934444449866964,
+    "yaw_deg": 154.94264545315974,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.16666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1921,
+    "source_location": 80,
+    "plot_x": 0.12330106049969838,
+    "plot_y": -0.025971938236895947,
+    "yaw_deg": 31.849664192490703,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5416666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1922,
+    "source_location": 80,
+    "plot_x": 0.12330106049969838,
+    "plot_y": -0.025971938236895947,
+    "yaw_deg": 272.92124291986784,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5416666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1923,
+    "source_location": 80,
+    "plot_x": 0.12330106049969838,
+    "plot_y": -0.025971938236895947,
+    "yaw_deg": 280.61250033655676,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5416666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1924,
+    "source_location": 80,
+    "plot_x": 0.12330106049969838,
+    "plot_y": -0.025971938236895947,
+    "yaw_deg": 313.314881682216,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5416666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1926,
+    "source_location": 80,
+    "plot_x": 0.12330106049969838,
+    "plot_y": -0.025971938236895947,
+    "yaw_deg": 4.212658532210978,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5416666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1927,
+    "source_location": 80,
+    "plot_x": 0.12330106049969838,
+    "plot_y": -0.025971938236895947,
+    "yaw_deg": 303.3311505239082,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5416666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1931,
+    "source_location": 80,
+    "plot_x": 0.12330106049969838,
+    "plot_y": -0.025971938236895947,
+    "yaw_deg": 193.8535628616778,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5416666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1934,
+    "source_location": 80,
+    "plot_x": 0.12330106049969838,
+    "plot_y": -0.025971938236895947,
+    "yaw_deg": 325.69470680796695,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5416666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1935,
+    "source_location": 80,
+    "plot_x": 0.12330106049969838,
+    "plot_y": -0.025971938236895947,
+    "yaw_deg": 317.5860122944827,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5416666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1937,
+    "source_location": 80,
+    "plot_x": 0.12330106049969838,
+    "plot_y": -0.025971938236895947,
+    "yaw_deg": 359.22708665222444,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5416666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1938,
+    "source_location": 80,
+    "plot_x": 0.12330106049969838,
+    "plot_y": -0.025971938236895947,
+    "yaw_deg": 243.31395592408506,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5416666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1940,
+    "source_location": 80,
+    "plot_x": 0.12330106049969838,
+    "plot_y": -0.025971938236895947,
+    "yaw_deg": 58.483276485786504,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5416666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 1941,
+    "source_location": 80,
+    "plot_x": 0.12330106049969838,
+    "plot_y": -0.025971938236895947,
+    "yaw_deg": 295.07559792720696,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5416666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2088,
+    "source_location": 87,
+    "plot_x": 0.20312737140048615,
+    "plot_y": 0.002186597402791063,
+    "yaw_deg": 192.596847689326,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.2916666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2093,
+    "source_location": 87,
+    "plot_x": 0.20312737140048615,
+    "plot_y": 0.002186597402791063,
+    "yaw_deg": 190.1263629853916,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.2916666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2104,
+    "source_location": 87,
+    "plot_x": 0.20312737140048615,
+    "plot_y": 0.002186597402791063,
+    "yaw_deg": 168.81176212255863,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.2916666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2103,
+    "source_location": 87,
+    "plot_x": 0.20312737140048615,
+    "plot_y": 0.002186597402791063,
+    "yaw_deg": 345.39248365616703,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.2916666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2106,
+    "source_location": 87,
+    "plot_x": 0.20312737140048615,
+    "plot_y": 0.002186597402791063,
+    "yaw_deg": 1.560004792183638,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.2916666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2109,
+    "source_location": 87,
+    "plot_x": 0.20312737140048615,
+    "plot_y": 0.002186597402791063,
+    "yaw_deg": 152.74165673849873,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.2916666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2110,
+    "source_location": 87,
+    "plot_x": 0.20312737140048615,
+    "plot_y": 0.002186597402791063,
+    "yaw_deg": 10.043866743793824,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.2916666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2113,
+    "source_location": 88,
+    "plot_x": 0.1476217861657661,
+    "plot_y": 0.03471035651681875,
+    "yaw_deg": 233.85593218933377,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5416666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2114,
+    "source_location": 88,
+    "plot_x": 0.1476217861657661,
+    "plot_y": 0.03471035651681875,
+    "yaw_deg": 96.56057728606412,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5416666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2119,
+    "source_location": 88,
+    "plot_x": 0.1476217861657661,
+    "plot_y": 0.03471035651681875,
+    "yaw_deg": 291.55577707127327,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5416666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2120,
+    "source_location": 88,
+    "plot_x": 0.1476217861657661,
+    "plot_y": 0.03471035651681875,
+    "yaw_deg": 37.10180054595646,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5416666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2121,
+    "source_location": 88,
+    "plot_x": 0.1476217861657661,
+    "plot_y": 0.03471035651681875,
+    "yaw_deg": 88.95868084698776,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5416666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2123,
+    "source_location": 88,
+    "plot_x": 0.1476217861657661,
+    "plot_y": 0.03471035651681875,
+    "yaw_deg": 95.77673930462679,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5416666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2124,
+    "source_location": 88,
+    "plot_x": 0.1476217861657661,
+    "plot_y": 0.03471035651681875,
+    "yaw_deg": 53.11376685840401,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5416666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2125,
+    "source_location": 88,
+    "plot_x": 0.1476217861657661,
+    "plot_y": 0.03471035651681875,
+    "yaw_deg": 292.5670982805537,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5416666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2128,
+    "source_location": 88,
+    "plot_x": 0.1476217861657661,
+    "plot_y": 0.03471035651681875,
+    "yaw_deg": 18.89430651251265,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5416666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2130,
+    "source_location": 88,
+    "plot_x": 0.1476217861657661,
+    "plot_y": 0.03471035651681875,
+    "yaw_deg": 276.1019440539748,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5416666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2129,
+    "source_location": 88,
+    "plot_x": 0.1476217861657661,
+    "plot_y": 0.03471035651681875,
+    "yaw_deg": 266.36620216252766,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5416666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2131,
+    "source_location": 88,
+    "plot_x": 0.1476217861657661,
+    "plot_y": 0.03471035651681875,
+    "yaw_deg": 148.43473578802795,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5416666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2134,
+    "source_location": 88,
+    "plot_x": 0.1476217861657661,
+    "plot_y": 0.03471035651681875,
+    "yaw_deg": 246.79635238309413,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5416666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2377,
+    "source_location": 99,
+    "plot_x": 0.17655342657601814,
+    "plot_y": 0.018708007628099016,
+    "yaw_deg": 173.65693680636957,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2379,
+    "source_location": 99,
+    "plot_x": 0.17655342657601814,
+    "plot_y": 0.018708007628099016,
+    "yaw_deg": 46.34246435072675,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2382,
+    "source_location": 99,
+    "plot_x": 0.17655342657601814,
+    "plot_y": 0.018708007628099016,
+    "yaw_deg": 184.446604233931,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2381,
+    "source_location": 99,
+    "plot_x": 0.17655342657601814,
+    "plot_y": 0.018708007628099016,
+    "yaw_deg": 208.1719274266213,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2383,
+    "source_location": 99,
+    "plot_x": 0.17655342657601814,
+    "plot_y": 0.018708007628099016,
+    "yaw_deg": 352.8237296431104,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2386,
+    "source_location": 99,
+    "plot_x": 0.17655342657601814,
+    "plot_y": 0.018708007628099016,
+    "yaw_deg": 166.40162115581006,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2388,
+    "source_location": 99,
+    "plot_x": 0.17655342657601814,
+    "plot_y": 0.018708007628099016,
+    "yaw_deg": 340.03220462587416,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2390,
+    "source_location": 99,
+    "plot_x": 0.17655342657601814,
+    "plot_y": 0.018708007628099016,
+    "yaw_deg": 4.927025593087353,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2393,
+    "source_location": 99,
+    "plot_x": 0.17655342657601814,
+    "plot_y": 0.018708007628099016,
+    "yaw_deg": 12.453219352148853,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2394,
+    "source_location": 99,
+    "plot_x": 0.17655342657601814,
+    "plot_y": 0.018708007628099016,
+    "yaw_deg": 46.05790571287711,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2395,
+    "source_location": 99,
+    "plot_x": 0.17655342657601814,
+    "plot_y": 0.018708007628099016,
+    "yaw_deg": 142.37943346569108,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2400,
+    "source_location": 100,
+    "plot_x": 0.08758420053527183,
+    "plot_y": -0.030328592710638203,
+    "yaw_deg": 11.621545783312058,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2396,
+    "source_location": 99,
+    "plot_x": 0.17655342657601814,
+    "plot_y": 0.018708007628099016,
+    "yaw_deg": 174.51375135517387,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2404,
+    "source_location": 100,
+    "plot_x": 0.08758420053527183,
+    "plot_y": -0.030328592710638203,
+    "yaw_deg": 30.432968248472683,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2406,
+    "source_location": 100,
+    "plot_x": 0.08758420053527183,
+    "plot_y": -0.030328592710638203,
+    "yaw_deg": 24.78961042559788,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2407,
+    "source_location": 100,
+    "plot_x": 0.08758420053527183,
+    "plot_y": -0.030328592710638203,
+    "yaw_deg": 172.89171813093492,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2412,
+    "source_location": 100,
+    "plot_x": 0.08758420053527183,
+    "plot_y": -0.030328592710638203,
+    "yaw_deg": 1.202450413966245,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2416,
+    "source_location": 100,
+    "plot_x": 0.08758420053527183,
+    "plot_y": -0.030328592710638203,
+    "yaw_deg": 348.52830886329247,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2413,
+    "source_location": 100,
+    "plot_x": 0.08758420053527183,
+    "plot_y": -0.030328592710638203,
+    "yaw_deg": 196.66997656125656,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2419,
+    "source_location": 100,
+    "plot_x": 0.08758420053527183,
+    "plot_y": -0.030328592710638203,
+    "yaw_deg": 156.68617291710694,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2417,
+    "source_location": 100,
+    "plot_x": 0.08758420053527183,
+    "plot_y": -0.030328592710638203,
+    "yaw_deg": 9.49736244355979,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2421,
+    "source_location": 100,
+    "plot_x": 0.08758420053527183,
+    "plot_y": -0.030328592710638203,
+    "yaw_deg": 32.366735493974886,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2422,
+    "source_location": 100,
+    "plot_x": 0.08758420053527183,
+    "plot_y": -0.030328592710638203,
+    "yaw_deg": 25.57059395795411,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2668,
+    "source_location": 111,
+    "plot_x": 0.11782789982508717,
+    "plot_y": -0.03505450244933114,
+    "yaw_deg": 291.08075875190366,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.3333333333333333,
+    "split": "test"
+  },
+  {
+    "source_attempt": 2669,
+    "source_location": 111,
+    "plot_x": 0.11782789982508717,
+    "plot_y": -0.03505450244933114,
+    "yaw_deg": 157.42650841539057,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.3333333333333333,
+    "split": "test"
+  },
+  {
+    "source_attempt": 2673,
+    "source_location": 111,
+    "plot_x": 0.11782789982508717,
+    "plot_y": -0.03505450244933114,
+    "yaw_deg": 180.33038855764661,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.3333333333333333,
+    "split": "test"
+  },
+  {
+    "source_attempt": 2674,
+    "source_location": 111,
+    "plot_x": 0.11782789982508717,
+    "plot_y": -0.03505450244933114,
+    "yaw_deg": 184.08312126796176,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.3333333333333333,
+    "split": "test"
+  },
+  {
+    "source_attempt": 2676,
+    "source_location": 111,
+    "plot_x": 0.11782789982508717,
+    "plot_y": -0.03505450244933114,
+    "yaw_deg": 53.23108359823402,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.3333333333333333,
+    "split": "test"
+  },
+  {
+    "source_attempt": 2679,
+    "source_location": 111,
+    "plot_x": 0.11782789982508717,
+    "plot_y": -0.03505450244933114,
+    "yaw_deg": 263.9962782393782,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.3333333333333333,
+    "split": "test"
+  },
+  {
+    "source_attempt": 2682,
+    "source_location": 111,
+    "plot_x": 0.11782789982508717,
+    "plot_y": -0.03505450244933114,
+    "yaw_deg": 317.8672952722844,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.3333333333333333,
+    "split": "test"
+  },
+  {
+    "source_attempt": 2684,
+    "source_location": 111,
+    "plot_x": 0.11782789982508717,
+    "plot_y": -0.03505450244933114,
+    "yaw_deg": 296.8454925985194,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.3333333333333333,
+    "split": "test"
+  },
+  {
+    "source_attempt": 2713,
+    "source_location": 113,
+    "plot_x": 0.0904274971226785,
+    "plot_y": -0.03984395446979827,
+    "yaw_deg": 154.7535296160436,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.2916666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2719,
+    "source_location": 113,
+    "plot_x": 0.0904274971226785,
+    "plot_y": -0.03984395446979827,
+    "yaw_deg": 12.36696735793679,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.2916666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2722,
+    "source_location": 113,
+    "plot_x": 0.0904274971226785,
+    "plot_y": -0.03984395446979827,
+    "yaw_deg": 172.9161960598442,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.2916666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2723,
+    "source_location": 113,
+    "plot_x": 0.0904274971226785,
+    "plot_y": -0.03984395446979827,
+    "yaw_deg": 147.86128294810862,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.2916666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2724,
+    "source_location": 113,
+    "plot_x": 0.0904274971226785,
+    "plot_y": -0.03984395446979827,
+    "yaw_deg": 28.719694818178006,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.2916666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2726,
+    "source_location": 113,
+    "plot_x": 0.0904274971226785,
+    "plot_y": -0.03984395446979827,
+    "yaw_deg": 9.2490279314918,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.2916666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2727,
+    "source_location": 113,
+    "plot_x": 0.0904274971226785,
+    "plot_y": -0.03984395446979827,
+    "yaw_deg": 1.6713158265776062,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.2916666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2784,
+    "source_location": 116,
+    "plot_x": 0.12998637808109795,
+    "plot_y": -0.020101624240118077,
+    "yaw_deg": 203.41236590214504,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2786,
+    "source_location": 116,
+    "plot_x": 0.12998637808109795,
+    "plot_y": -0.020101624240118077,
+    "yaw_deg": 56.46775941361845,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2785,
+    "source_location": 116,
+    "plot_x": 0.12998637808109795,
+    "plot_y": -0.020101624240118077,
+    "yaw_deg": 218.8732935361341,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2787,
+    "source_location": 116,
+    "plot_x": 0.12998637808109795,
+    "plot_y": -0.020101624240118077,
+    "yaw_deg": 351.5605390955817,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2788,
+    "source_location": 116,
+    "plot_x": 0.12998637808109795,
+    "plot_y": -0.020101624240118077,
+    "yaw_deg": 112.31732736589639,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2789,
+    "source_location": 116,
+    "plot_x": 0.12998637808109795,
+    "plot_y": -0.020101624240118077,
+    "yaw_deg": 44.043397465307834,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2791,
+    "source_location": 116,
+    "plot_x": 0.12998637808109795,
+    "plot_y": -0.020101624240118077,
+    "yaw_deg": 139.35967246633436,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2792,
+    "source_location": 116,
+    "plot_x": 0.12998637808109795,
+    "plot_y": -0.020101624240118077,
+    "yaw_deg": 59.11952077155393,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2793,
+    "source_location": 116,
+    "plot_x": 0.12998637808109795,
+    "plot_y": -0.020101624240118077,
+    "yaw_deg": 44.47800862587723,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2794,
+    "source_location": 116,
+    "plot_x": 0.12998637808109795,
+    "plot_y": -0.020101624240118077,
+    "yaw_deg": 19.037090380100658,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2795,
+    "source_location": 116,
+    "plot_x": 0.12998637808109795,
+    "plot_y": -0.020101624240118077,
+    "yaw_deg": 65.94449099909086,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2797,
+    "source_location": 116,
+    "plot_x": 0.12998637808109795,
+    "plot_y": -0.020101624240118077,
+    "yaw_deg": 75.5406676081267,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2798,
+    "source_location": 116,
+    "plot_x": 0.12998637808109795,
+    "plot_y": -0.020101624240118077,
+    "yaw_deg": 41.47517821914397,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2799,
+    "source_location": 116,
+    "plot_x": 0.12998637808109795,
+    "plot_y": -0.020101624240118077,
+    "yaw_deg": 98.5063160364073,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2800,
+    "source_location": 116,
+    "plot_x": 0.12998637808109795,
+    "plot_y": -0.020101624240118077,
+    "yaw_deg": 95.11772868769225,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2801,
+    "source_location": 116,
+    "plot_x": 0.12998637808109795,
+    "plot_y": -0.020101624240118077,
+    "yaw_deg": 25.75066112634326,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2803,
+    "source_location": 116,
+    "plot_x": 0.12998637808109795,
+    "plot_y": -0.020101624240118077,
+    "yaw_deg": 130.09335490135138,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2804,
+    "source_location": 116,
+    "plot_x": 0.12998637808109795,
+    "plot_y": -0.020101624240118077,
+    "yaw_deg": 152.9039452654317,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2802,
+    "source_location": 116,
+    "plot_x": 0.12998637808109795,
+    "plot_y": -0.020101624240118077,
+    "yaw_deg": 280.3648488062273,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2805,
+    "source_location": 116,
+    "plot_x": 0.12998637808109795,
+    "plot_y": -0.020101624240118077,
+    "yaw_deg": 92.7860749522091,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2807,
+    "source_location": 116,
+    "plot_x": 0.12998637808109795,
+    "plot_y": -0.020101624240118077,
+    "yaw_deg": 98.58264489318177,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2812,
+    "source_location": 117,
+    "plot_x": 0.19893046863836464,
+    "plot_y": 0.028651536645827813,
+    "yaw_deg": 26.783122900694664,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.20833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2810,
+    "source_location": 117,
+    "plot_x": 0.19893046863836464,
+    "plot_y": 0.028651536645827813,
+    "yaw_deg": 348.86887048884364,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.20833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2815,
+    "source_location": 117,
+    "plot_x": 0.19893046863836464,
+    "plot_y": 0.028651536645827813,
+    "yaw_deg": 352.9648864665642,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.20833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2817,
+    "source_location": 117,
+    "plot_x": 0.19893046863836464,
+    "plot_y": 0.028651536645827813,
+    "yaw_deg": 1.357182320640442,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.20833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2822,
+    "source_location": 117,
+    "plot_x": 0.19893046863836464,
+    "plot_y": 0.028651536645827813,
+    "yaw_deg": 350.13496392056163,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.20833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2834,
+    "source_location": 118,
+    "plot_x": 0.13535884321467523,
+    "plot_y": 0.06807307579057617,
+    "yaw_deg": 299.8324435501112,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.375,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2839,
+    "source_location": 118,
+    "plot_x": 0.13535884321467523,
+    "plot_y": 0.06807307579057617,
+    "yaw_deg": 87.55808345112604,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.375,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2837,
+    "source_location": 118,
+    "plot_x": 0.13535884321467523,
+    "plot_y": 0.06807307579057617,
+    "yaw_deg": 109.63576772363908,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.375,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2840,
+    "source_location": 118,
+    "plot_x": 0.13535884321467523,
+    "plot_y": 0.06807307579057617,
+    "yaw_deg": 103.7633309134028,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.375,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2841,
+    "source_location": 118,
+    "plot_x": 0.13535884321467523,
+    "plot_y": 0.06807307579057617,
+    "yaw_deg": 116.15960399106459,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.375,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2842,
+    "source_location": 118,
+    "plot_x": 0.13535884321467523,
+    "plot_y": 0.06807307579057617,
+    "yaw_deg": 85.31962361425138,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.375,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2850,
+    "source_location": 118,
+    "plot_x": 0.13535884321467523,
+    "plot_y": 0.06807307579057617,
+    "yaw_deg": 314.337032163157,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.375,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2852,
+    "source_location": 118,
+    "plot_x": 0.13535884321467523,
+    "plot_y": 0.06807307579057617,
+    "yaw_deg": 72.8928120804948,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.375,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2855,
+    "source_location": 118,
+    "plot_x": 0.13535884321467523,
+    "plot_y": 0.06807307579057617,
+    "yaw_deg": 107.67978439248448,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.375,
+    "split": "train"
+  },
+  {
+    "source_attempt": 2999,
+    "source_location": 124,
+    "plot_x": 0.20922521554843554,
+    "plot_y": 0.027123795465974543,
+    "yaw_deg": 187.411876037163,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.041666666666666664,
+    "split": "test"
+  },
+  {
+    "source_attempt": 3003,
+    "source_location": 125,
+    "plot_x": 0.19117743180141453,
+    "plot_y": 0.05016578706971303,
+    "yaw_deg": 17.20801315140351,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.16666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3006,
+    "source_location": 125,
+    "plot_x": 0.19117743180141453,
+    "plot_y": 0.05016578706971303,
+    "yaw_deg": 166.41019003112342,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.16666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3013,
+    "source_location": 125,
+    "plot_x": 0.19117743180141453,
+    "plot_y": 0.05016578706971303,
+    "yaw_deg": 4.107058391082057,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.16666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3022,
+    "source_location": 125,
+    "plot_x": 0.19117743180141453,
+    "plot_y": 0.05016578706971303,
+    "yaw_deg": 38.07213226140261,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.16666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3032,
+    "source_location": 126,
+    "plot_x": 0.15935939702867388,
+    "plot_y": 0.08999313911340132,
+    "yaw_deg": 113.92536529506582,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.16666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3037,
+    "source_location": 126,
+    "plot_x": 0.15935939702867388,
+    "plot_y": 0.08999313911340132,
+    "yaw_deg": 90.40223347112686,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.16666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3040,
+    "source_location": 126,
+    "plot_x": 0.15935939702867388,
+    "plot_y": 0.08999313911340132,
+    "yaw_deg": 72.23655117328431,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.16666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3043,
+    "source_location": 126,
+    "plot_x": 0.15935939702867388,
+    "plot_y": 0.08999313911340132,
+    "yaw_deg": 76.32113174968148,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.16666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3072,
+    "source_location": 128,
+    "plot_x": 0.12435117710203995,
+    "plot_y": 0.057086230008648375,
+    "yaw_deg": 15.038630489865792,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3075,
+    "source_location": 128,
+    "plot_x": 0.12435117710203995,
+    "plot_y": 0.057086230008648375,
+    "yaw_deg": 313.93201029459715,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3076,
+    "source_location": 128,
+    "plot_x": 0.12435117710203995,
+    "plot_y": 0.057086230008648375,
+    "yaw_deg": 321.5809101045473,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3084,
+    "source_location": 128,
+    "plot_x": 0.12435117710203995,
+    "plot_y": 0.057086230008648375,
+    "yaw_deg": 311.61034547835516,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3085,
+    "source_location": 128,
+    "plot_x": 0.12435117710203995,
+    "plot_y": 0.057086230008648375,
+    "yaw_deg": 53.765031563073585,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3087,
+    "source_location": 128,
+    "plot_x": 0.12435117710203995,
+    "plot_y": 0.057086230008648375,
+    "yaw_deg": 327.1040094141235,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3089,
+    "source_location": 128,
+    "plot_x": 0.12435117710203995,
+    "plot_y": 0.057086230008648375,
+    "yaw_deg": 283.3286571851223,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3090,
+    "source_location": 128,
+    "plot_x": 0.12435117710203995,
+    "plot_y": 0.057086230008648375,
+    "yaw_deg": 286.2758502301187,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3091,
+    "source_location": 128,
+    "plot_x": 0.12435117710203995,
+    "plot_y": 0.057086230008648375,
+    "yaw_deg": 68.78796526353702,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3094,
+    "source_location": 128,
+    "plot_x": 0.12435117710203995,
+    "plot_y": 0.057086230008648375,
+    "yaw_deg": 29.49625430701012,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3095,
+    "source_location": 128,
+    "plot_x": 0.12435117710203995,
+    "plot_y": 0.057086230008648375,
+    "yaw_deg": 122.39048488038868,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4583333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3124,
+    "source_location": 130,
+    "plot_x": 0.2063804786189135,
+    "plot_y": -0.04358914388996729,
+    "yaw_deg": 187.39355849212527,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.16666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3125,
+    "source_location": 130,
+    "plot_x": 0.2063804786189135,
+    "plot_y": -0.04358914388996729,
+    "yaw_deg": 168.9790312603511,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.16666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3132,
+    "source_location": 130,
+    "plot_x": 0.2063804786189135,
+    "plot_y": -0.04358914388996729,
+    "yaw_deg": 191.3108280050643,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.16666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3133,
+    "source_location": 130,
+    "plot_x": 0.2063804786189135,
+    "plot_y": -0.04358914388996729,
+    "yaw_deg": 179.56946442232692,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.16666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3144,
+    "source_location": 131,
+    "plot_x": 0.16303071069282565,
+    "plot_y": -0.015937664606172575,
+    "yaw_deg": 59.12925358205163,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3146,
+    "source_location": 131,
+    "plot_x": 0.16303071069282565,
+    "plot_y": -0.015937664606172575,
+    "yaw_deg": 70.73083811149394,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3145,
+    "source_location": 131,
+    "plot_x": 0.16303071069282565,
+    "plot_y": -0.015937664606172575,
+    "yaw_deg": 222.64843823138025,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3147,
+    "source_location": 131,
+    "plot_x": 0.16303071069282565,
+    "plot_y": -0.015937664606172575,
+    "yaw_deg": 23.829743413460985,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3150,
+    "source_location": 131,
+    "plot_x": 0.16303071069282565,
+    "plot_y": -0.015937664606172575,
+    "yaw_deg": 25.293956885538037,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3151,
+    "source_location": 131,
+    "plot_x": 0.16303071069282565,
+    "plot_y": -0.015937664606172575,
+    "yaw_deg": 174.2393130237605,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3152,
+    "source_location": 131,
+    "plot_x": 0.16303071069282565,
+    "plot_y": -0.015937664606172575,
+    "yaw_deg": 30.03290149561542,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3154,
+    "source_location": 131,
+    "plot_x": 0.16303071069282565,
+    "plot_y": -0.015937664606172575,
+    "yaw_deg": 35.67717278896113,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3153,
+    "source_location": 131,
+    "plot_x": 0.16303071069282565,
+    "plot_y": -0.015937664606172575,
+    "yaw_deg": 209.3647517862486,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3155,
+    "source_location": 131,
+    "plot_x": 0.16303071069282565,
+    "plot_y": -0.015937664606172575,
+    "yaw_deg": 219.4329689675707,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3156,
+    "source_location": 131,
+    "plot_x": 0.16303071069282565,
+    "plot_y": -0.015937664606172575,
+    "yaw_deg": 220.98629230136555,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3157,
+    "source_location": 131,
+    "plot_x": 0.16303071069282565,
+    "plot_y": -0.015937664606172575,
+    "yaw_deg": 99.42368220872618,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3158,
+    "source_location": 131,
+    "plot_x": 0.16303071069282565,
+    "plot_y": -0.015937664606172575,
+    "yaw_deg": 17.77478306144658,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3160,
+    "source_location": 131,
+    "plot_x": 0.16303071069282565,
+    "plot_y": -0.015937664606172575,
+    "yaw_deg": 123.79581847160587,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3159,
+    "source_location": 131,
+    "plot_x": 0.16303071069282565,
+    "plot_y": -0.015937664606172575,
+    "yaw_deg": 203.13018265210277,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3161,
+    "source_location": 131,
+    "plot_x": 0.16303071069282565,
+    "plot_y": -0.015937664606172575,
+    "yaw_deg": 304.3904492047764,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3163,
+    "source_location": 131,
+    "plot_x": 0.16303071069282565,
+    "plot_y": -0.015937664606172575,
+    "yaw_deg": 322.97350874586704,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3164,
+    "source_location": 131,
+    "plot_x": 0.16303071069282565,
+    "plot_y": -0.015937664606172575,
+    "yaw_deg": 318.98531290816805,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3165,
+    "source_location": 131,
+    "plot_x": 0.16303071069282565,
+    "plot_y": -0.015937664606172575,
+    "yaw_deg": 303.5082017419025,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3166,
+    "source_location": 131,
+    "plot_x": 0.16303071069282565,
+    "plot_y": -0.015937664606172575,
+    "yaw_deg": 318.5721016558081,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3167,
+    "source_location": 131,
+    "plot_x": 0.16303071069282565,
+    "plot_y": -0.015937664606172575,
+    "yaw_deg": 114.26637030053786,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.875,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3169,
+    "source_location": 132,
+    "plot_x": 0.11754360469695163,
+    "plot_y": 0.0667316380713747,
+    "yaw_deg": 75.7494388214364,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.125,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3171,
+    "source_location": 132,
+    "plot_x": 0.11754360469695163,
+    "plot_y": 0.0667316380713747,
+    "yaw_deg": 116.70095007611411,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.125,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3186,
+    "source_location": 132,
+    "plot_x": 0.11754360469695163,
+    "plot_y": 0.0667316380713747,
+    "yaw_deg": 116.28893907643669,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.125,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3216,
+    "source_location": 134,
+    "plot_x": 0.12781064521068203,
+    "plot_y": 0.04254505318455079,
+    "yaw_deg": 6.499813509897696,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3217,
+    "source_location": 134,
+    "plot_x": 0.12781064521068203,
+    "plot_y": 0.04254505318455079,
+    "yaw_deg": 69.02362312492728,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3220,
+    "source_location": 134,
+    "plot_x": 0.12781064521068203,
+    "plot_y": 0.04254505318455079,
+    "yaw_deg": 267.70874906647515,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3222,
+    "source_location": 134,
+    "plot_x": 0.12781064521068203,
+    "plot_y": 0.04254505318455079,
+    "yaw_deg": 33.70689429230616,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3223,
+    "source_location": 134,
+    "plot_x": 0.12781064521068203,
+    "plot_y": 0.04254505318455079,
+    "yaw_deg": 347.9066082232232,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3226,
+    "source_location": 134,
+    "plot_x": 0.12781064521068203,
+    "plot_y": 0.04254505318455079,
+    "yaw_deg": 267.93885250901604,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3228,
+    "source_location": 134,
+    "plot_x": 0.12781064521068203,
+    "plot_y": 0.04254505318455079,
+    "yaw_deg": 123.36174478711624,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3229,
+    "source_location": 134,
+    "plot_x": 0.12781064521068203,
+    "plot_y": 0.04254505318455079,
+    "yaw_deg": 126.79493418447885,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3231,
+    "source_location": 134,
+    "plot_x": 0.12781064521068203,
+    "plot_y": 0.04254505318455079,
+    "yaw_deg": 89.53489029373388,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3230,
+    "source_location": 134,
+    "plot_x": 0.12781064521068203,
+    "plot_y": 0.04254505318455079,
+    "yaw_deg": 296.54139860674724,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3232,
+    "source_location": 134,
+    "plot_x": 0.12781064521068203,
+    "plot_y": 0.04254505318455079,
+    "yaw_deg": 102.20325360238431,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3233,
+    "source_location": 134,
+    "plot_x": 0.12781064521068203,
+    "plot_y": 0.04254505318455079,
+    "yaw_deg": 90.8542469363315,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3234,
+    "source_location": 134,
+    "plot_x": 0.12781064521068203,
+    "plot_y": 0.04254505318455079,
+    "yaw_deg": 57.81107332323324,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3235,
+    "source_location": 134,
+    "plot_x": 0.12781064521068203,
+    "plot_y": 0.04254505318455079,
+    "yaw_deg": 91.05877245578371,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3236,
+    "source_location": 134,
+    "plot_x": 0.12781064521068203,
+    "plot_y": 0.04254505318455079,
+    "yaw_deg": 106.42337923842761,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3294,
+    "source_location": 137,
+    "plot_x": 0.2093564561934485,
+    "plot_y": 0.04884542610302356,
+    "yaw_deg": 170.93297837714897,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.08333333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3308,
+    "source_location": 137,
+    "plot_x": 0.2093564561934485,
+    "plot_y": 0.04884542610302356,
+    "yaw_deg": 160.69093876513128,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.08333333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3384,
+    "source_location": 141,
+    "plot_x": 0.15557837559604665,
+    "plot_y": -0.03993604342959567,
+    "yaw_deg": 240.83447795400295,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3385,
+    "source_location": 141,
+    "plot_x": 0.15557837559604665,
+    "plot_y": -0.03993604342959567,
+    "yaw_deg": 257.40662372028595,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3387,
+    "source_location": 141,
+    "plot_x": 0.15557837559604665,
+    "plot_y": -0.03993604342959567,
+    "yaw_deg": 86.0257795846835,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3388,
+    "source_location": 141,
+    "plot_x": 0.15557837559604665,
+    "plot_y": -0.03993604342959567,
+    "yaw_deg": 61.2018853240158,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3390,
+    "source_location": 141,
+    "plot_x": 0.15557837559604665,
+    "plot_y": -0.03993604342959567,
+    "yaw_deg": 60.139868098541626,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3391,
+    "source_location": 141,
+    "plot_x": 0.15557837559604665,
+    "plot_y": -0.03993604342959567,
+    "yaw_deg": 125.13908348958743,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3396,
+    "source_location": 141,
+    "plot_x": 0.15557837559604665,
+    "plot_y": -0.03993604342959567,
+    "yaw_deg": 125.40983390267199,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3398,
+    "source_location": 141,
+    "plot_x": 0.15557837559604665,
+    "plot_y": -0.03993604342959567,
+    "yaw_deg": 132.6034885688153,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3399,
+    "source_location": 141,
+    "plot_x": 0.15557837559604665,
+    "plot_y": -0.03993604342959567,
+    "yaw_deg": 130.63818059306823,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3400,
+    "source_location": 141,
+    "plot_x": 0.15557837559604665,
+    "plot_y": -0.03993604342959567,
+    "yaw_deg": 156.46169708612018,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3401,
+    "source_location": 141,
+    "plot_x": 0.15557837559604665,
+    "plot_y": -0.03993604342959567,
+    "yaw_deg": 227.44366675218888,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3403,
+    "source_location": 141,
+    "plot_x": 0.15557837559604665,
+    "plot_y": -0.03993604342959567,
+    "yaw_deg": 195.65904058233843,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3406,
+    "source_location": 141,
+    "plot_x": 0.15557837559604665,
+    "plot_y": -0.03993604342959567,
+    "yaw_deg": 219.39381199114575,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3432,
+    "source_location": 143,
+    "plot_x": 0.20165974581458118,
+    "plot_y": 0.03848888284736526,
+    "yaw_deg": 19.786199194660014,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.125,
+    "split": "test"
+  },
+  {
+    "source_attempt": 3407,
+    "source_location": 141,
+    "plot_x": 0.15557837559604665,
+    "plot_y": -0.03993604342959567,
+    "yaw_deg": 249.9915863655309,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.5833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3445,
+    "source_location": 143,
+    "plot_x": 0.20165974581458118,
+    "plot_y": 0.03848888284736526,
+    "yaw_deg": 152.20606028793094,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.125,
+    "split": "test"
+  },
+  {
+    "source_attempt": 3446,
+    "source_location": 143,
+    "plot_x": 0.20165974581458118,
+    "plot_y": 0.03848888284736526,
+    "yaw_deg": 357.02498882927904,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.125,
+    "split": "test"
+  },
+  {
+    "source_attempt": 3556,
+    "source_location": 148,
+    "plot_x": 0.11093309261457224,
+    "plot_y": -0.03317045189769727,
+    "yaw_deg": 64.62393334554763,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.25,
+    "split": "test"
+  },
+  {
+    "source_attempt": 3560,
+    "source_location": 148,
+    "plot_x": 0.11093309261457224,
+    "plot_y": -0.03317045189769727,
+    "yaw_deg": 263.4295993820686,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.25,
+    "split": "test"
+  },
+  {
+    "source_attempt": 3562,
+    "source_location": 148,
+    "plot_x": 0.11093309261457224,
+    "plot_y": -0.03317045189769727,
+    "yaw_deg": 295.75873608978833,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.25,
+    "split": "test"
+  },
+  {
+    "source_attempt": 3570,
+    "source_location": 148,
+    "plot_x": 0.11093309261457224,
+    "plot_y": -0.03317045189769727,
+    "yaw_deg": 256.8805225969909,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.25,
+    "split": "test"
+  },
+  {
+    "source_attempt": 3573,
+    "source_location": 148,
+    "plot_x": 0.11093309261457224,
+    "plot_y": -0.03317045189769727,
+    "yaw_deg": 51.89940699803099,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.25,
+    "split": "test"
+  },
+  {
+    "source_attempt": 3574,
+    "source_location": 148,
+    "plot_x": 0.11093309261457224,
+    "plot_y": -0.03317045189769727,
+    "yaw_deg": 292.6137470584993,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.25,
+    "split": "test"
+  },
+  {
+    "source_attempt": 3649,
+    "source_location": 152,
+    "plot_x": 0.14771482579157819,
+    "plot_y": 0.004804659957528823,
+    "yaw_deg": 4.659859965459949,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3650,
+    "source_location": 152,
+    "plot_x": 0.14771482579157819,
+    "plot_y": 0.004804659957528823,
+    "yaw_deg": 167.07217695441955,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3652,
+    "source_location": 152,
+    "plot_x": 0.14771482579157819,
+    "plot_y": 0.004804659957528823,
+    "yaw_deg": 276.7657467069297,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3651,
+    "source_location": 152,
+    "plot_x": 0.14771482579157819,
+    "plot_y": 0.004804659957528823,
+    "yaw_deg": 327.8514221423729,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3653,
+    "source_location": 152,
+    "plot_x": 0.14771482579157819,
+    "plot_y": 0.004804659957528823,
+    "yaw_deg": 338.27071959871904,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3654,
+    "source_location": 152,
+    "plot_x": 0.14771482579157819,
+    "plot_y": 0.004804659957528823,
+    "yaw_deg": 269.6348509267753,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3656,
+    "source_location": 152,
+    "plot_x": 0.14771482579157819,
+    "plot_y": 0.004804659957528823,
+    "yaw_deg": 208.75358721831066,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3657,
+    "source_location": 152,
+    "plot_x": 0.14771482579157819,
+    "plot_y": 0.004804659957528823,
+    "yaw_deg": 311.1031679038538,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3658,
+    "source_location": 152,
+    "plot_x": 0.14771482579157819,
+    "plot_y": 0.004804659957528823,
+    "yaw_deg": 8.652612610657489,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3659,
+    "source_location": 152,
+    "plot_x": 0.14771482579157819,
+    "plot_y": 0.004804659957528823,
+    "yaw_deg": 67.93917659761134,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3660,
+    "source_location": 152,
+    "plot_x": 0.14771482579157819,
+    "plot_y": 0.004804659957528823,
+    "yaw_deg": 342.72163062175423,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3664,
+    "source_location": 152,
+    "plot_x": 0.14771482579157819,
+    "plot_y": 0.004804659957528823,
+    "yaw_deg": 5.708779513612003,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3667,
+    "source_location": 152,
+    "plot_x": 0.14771482579157819,
+    "plot_y": 0.004804659957528823,
+    "yaw_deg": 183.07152852336748,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3668,
+    "source_location": 152,
+    "plot_x": 0.14771482579157819,
+    "plot_y": 0.004804659957528823,
+    "yaw_deg": 42.13628060286976,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3670,
+    "source_location": 152,
+    "plot_x": 0.14771482579157819,
+    "plot_y": 0.004804659957528823,
+    "yaw_deg": 168.40786058218268,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3669,
+    "source_location": 152,
+    "plot_x": 0.14771482579157819,
+    "plot_y": 0.004804659957528823,
+    "yaw_deg": 193.5834445481937,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3675,
+    "source_location": 153,
+    "plot_x": 0.1539635836581184,
+    "plot_y": -0.06482664924161893,
+    "yaw_deg": 295.0408584602827,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.25,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3676,
+    "source_location": 153,
+    "plot_x": 0.1539635836581184,
+    "plot_y": -0.06482664924161893,
+    "yaw_deg": 138.15164828872437,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.25,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3677,
+    "source_location": 153,
+    "plot_x": 0.1539635836581184,
+    "plot_y": -0.06482664924161893,
+    "yaw_deg": 231.35733450108518,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.25,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3693,
+    "source_location": 153,
+    "plot_x": 0.1539635836581184,
+    "plot_y": -0.06482664924161893,
+    "yaw_deg": 277.2981028623971,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.25,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3692,
+    "source_location": 153,
+    "plot_x": 0.1539635836581184,
+    "plot_y": -0.06482664924161893,
+    "yaw_deg": 262.4271784734901,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.25,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3694,
+    "source_location": 153,
+    "plot_x": 0.1539635836581184,
+    "plot_y": -0.06482664924161893,
+    "yaw_deg": 266.4565125193761,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.25,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3698,
+    "source_location": 154,
+    "plot_x": 0.16385473246195534,
+    "plot_y": -0.06865683703369921,
+    "yaw_deg": 127.17784670119771,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.25,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3705,
+    "source_location": 154,
+    "plot_x": 0.16385473246195534,
+    "plot_y": -0.06865683703369921,
+    "yaw_deg": 230.34444148569733,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.25,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3715,
+    "source_location": 154,
+    "plot_x": 0.16385473246195534,
+    "plot_y": -0.06865683703369921,
+    "yaw_deg": 282.91865652333695,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.25,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3717,
+    "source_location": 154,
+    "plot_x": 0.16385473246195534,
+    "plot_y": -0.06865683703369921,
+    "yaw_deg": 273.4151917807311,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.25,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3718,
+    "source_location": 154,
+    "plot_x": 0.16385473246195534,
+    "plot_y": -0.06865683703369921,
+    "yaw_deg": 246.98677701042092,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.25,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3719,
+    "source_location": 154,
+    "plot_x": 0.16385473246195534,
+    "plot_y": -0.06865683703369921,
+    "yaw_deg": 297.1311668024129,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.25,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3792,
+    "source_location": 158,
+    "plot_x": 0.1936719164157484,
+    "plot_y": -0.0235411266482497,
+    "yaw_deg": 204.18582048878187,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.20833333333333334,
+    "split": "test"
+  },
+  {
+    "source_attempt": 3796,
+    "source_location": 158,
+    "plot_x": 0.1936719164157484,
+    "plot_y": -0.0235411266482497,
+    "yaw_deg": 189.51203918951057,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.20833333333333334,
+    "split": "test"
+  },
+  {
+    "source_attempt": 3798,
+    "source_location": 158,
+    "plot_x": 0.1936719164157484,
+    "plot_y": -0.0235411266482497,
+    "yaw_deg": 176.2747186672918,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.20833333333333334,
+    "split": "test"
+  },
+  {
+    "source_attempt": 3803,
+    "source_location": 158,
+    "plot_x": 0.1936719164157484,
+    "plot_y": -0.0235411266482497,
+    "yaw_deg": 184.46907187005314,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.20833333333333334,
+    "split": "test"
+  },
+  {
+    "source_attempt": 3813,
+    "source_location": 158,
+    "plot_x": 0.1936719164157484,
+    "plot_y": -0.0235411266482497,
+    "yaw_deg": 162.9818360821038,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.20833333333333334,
+    "split": "test"
+  },
+  {
+    "source_attempt": 3938,
+    "source_location": 164,
+    "plot_x": 0.12903667824375392,
+    "plot_y": -0.03287381432174416,
+    "yaw_deg": 55.22546652725119,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3939,
+    "source_location": 164,
+    "plot_x": 0.12903667824375392,
+    "plot_y": -0.03287381432174416,
+    "yaw_deg": 307.08710149577365,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3940,
+    "source_location": 164,
+    "plot_x": 0.12903667824375392,
+    "plot_y": -0.03287381432174416,
+    "yaw_deg": 147.67563700604822,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3942,
+    "source_location": 164,
+    "plot_x": 0.12903667824375392,
+    "plot_y": -0.03287381432174416,
+    "yaw_deg": 11.93890135518556,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3946,
+    "source_location": 164,
+    "plot_x": 0.12903667824375392,
+    "plot_y": -0.03287381432174416,
+    "yaw_deg": 184.14786624498527,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3947,
+    "source_location": 164,
+    "plot_x": 0.12903667824375392,
+    "plot_y": -0.03287381432174416,
+    "yaw_deg": 159.67715272656994,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3945,
+    "source_location": 164,
+    "plot_x": 0.12903667824375392,
+    "plot_y": -0.03287381432174416,
+    "yaw_deg": 253.4107459626516,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3949,
+    "source_location": 164,
+    "plot_x": 0.12903667824375392,
+    "plot_y": -0.03287381432174416,
+    "yaw_deg": 265.05761195565157,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3951,
+    "source_location": 164,
+    "plot_x": 0.12903667824375392,
+    "plot_y": -0.03287381432174416,
+    "yaw_deg": 21.34903642596526,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3950,
+    "source_location": 164,
+    "plot_x": 0.12903667824375392,
+    "plot_y": -0.03287381432174416,
+    "yaw_deg": 264.4679124749154,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3952,
+    "source_location": 164,
+    "plot_x": 0.12903667824375392,
+    "plot_y": -0.03287381432174416,
+    "yaw_deg": 116.36880937382688,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3953,
+    "source_location": 164,
+    "plot_x": 0.12903667824375392,
+    "plot_y": -0.03287381432174416,
+    "yaw_deg": 265.69925871355343,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3955,
+    "source_location": 164,
+    "plot_x": 0.12903667824375392,
+    "plot_y": -0.03287381432174416,
+    "yaw_deg": 19.9958317747154,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3956,
+    "source_location": 164,
+    "plot_x": 0.12903667824375392,
+    "plot_y": -0.03287381432174416,
+    "yaw_deg": 266.0204110832964,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3957,
+    "source_location": 164,
+    "plot_x": 0.12903667824375392,
+    "plot_y": -0.03287381432174416,
+    "yaw_deg": 283.7629959449152,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3959,
+    "source_location": 164,
+    "plot_x": 0.12903667824375392,
+    "plot_y": -0.03287381432174416,
+    "yaw_deg": 87.79255656118626,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.6666666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3984,
+    "source_location": 166,
+    "plot_x": 0.14398563556842478,
+    "plot_y": -0.06077460507785257,
+    "yaw_deg": 252.6049645979298,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.2916666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3986,
+    "source_location": 166,
+    "plot_x": 0.14398563556842478,
+    "plot_y": -0.06077460507785257,
+    "yaw_deg": 24.355857218949147,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.2916666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3987,
+    "source_location": 166,
+    "plot_x": 0.14398563556842478,
+    "plot_y": -0.06077460507785257,
+    "yaw_deg": 276.68477537152,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.2916666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3992,
+    "source_location": 166,
+    "plot_x": 0.14398563556842478,
+    "plot_y": -0.06077460507785257,
+    "yaw_deg": 274.93196393053495,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.2916666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 3994,
+    "source_location": 166,
+    "plot_x": 0.14398563556842478,
+    "plot_y": -0.06077460507785257,
+    "yaw_deg": 212.87293363830508,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.2916666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4002,
+    "source_location": 166,
+    "plot_x": 0.14398563556842478,
+    "plot_y": -0.06077460507785257,
+    "yaw_deg": 42.80863235445191,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.2916666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4004,
+    "source_location": 166,
+    "plot_x": 0.14398563556842478,
+    "plot_y": -0.06077460507785257,
+    "yaw_deg": 282.0996468133712,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.2916666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4041,
+    "source_location": 168,
+    "plot_x": 0.15586798870042548,
+    "plot_y": 0.07461400361158593,
+    "yaw_deg": 56.414183634969426,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.20833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4040,
+    "source_location": 168,
+    "plot_x": 0.15586798870042548,
+    "plot_y": 0.07461400361158593,
+    "yaw_deg": 267.6228126788354,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.20833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4043,
+    "source_location": 168,
+    "plot_x": 0.15586798870042548,
+    "plot_y": 0.07461400361158593,
+    "yaw_deg": 286.39145728363053,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.20833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4046,
+    "source_location": 168,
+    "plot_x": 0.15586798870042548,
+    "plot_y": 0.07461400361158593,
+    "yaw_deg": 289.74202809486076,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.20833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4053,
+    "source_location": 168,
+    "plot_x": 0.15586798870042548,
+    "plot_y": 0.07461400361158593,
+    "yaw_deg": 283.0000819518151,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.20833333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4080,
+    "source_location": 170,
+    "plot_x": 0.16728374931023443,
+    "plot_y": -0.08749213669462688,
+    "yaw_deg": 107.33287583838721,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.08333333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4102,
+    "source_location": 170,
+    "plot_x": 0.16728374931023443,
+    "plot_y": -0.08749213669462688,
+    "yaw_deg": 99.6341311787057,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.08333333333333333,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4272,
+    "source_location": 178,
+    "plot_x": 0.1502176302251906,
+    "plot_y": -0.01099563139193338,
+    "yaw_deg": 307.71007696095535,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4273,
+    "source_location": 178,
+    "plot_x": 0.1502176302251906,
+    "plot_y": -0.01099563139193338,
+    "yaw_deg": 184.06079491551856,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4274,
+    "source_location": 178,
+    "plot_x": 0.1502176302251906,
+    "plot_y": -0.01099563139193338,
+    "yaw_deg": 48.70293933367232,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4276,
+    "source_location": 178,
+    "plot_x": 0.1502176302251906,
+    "plot_y": -0.01099563139193338,
+    "yaw_deg": 323.212446067437,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4275,
+    "source_location": 178,
+    "plot_x": 0.1502176302251906,
+    "plot_y": -0.01099563139193338,
+    "yaw_deg": 213.0465653796314,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4277,
+    "source_location": 178,
+    "plot_x": 0.1502176302251906,
+    "plot_y": -0.01099563139193338,
+    "yaw_deg": 204.40748502542797,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4278,
+    "source_location": 178,
+    "plot_x": 0.1502176302251906,
+    "plot_y": -0.01099563139193338,
+    "yaw_deg": 282.87307828221776,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4279,
+    "source_location": 178,
+    "plot_x": 0.1502176302251906,
+    "plot_y": -0.01099563139193338,
+    "yaw_deg": 319.41070932721317,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4280,
+    "source_location": 178,
+    "plot_x": 0.1502176302251906,
+    "plot_y": -0.01099563139193338,
+    "yaw_deg": 188.01753099279622,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4281,
+    "source_location": 178,
+    "plot_x": 0.1502176302251906,
+    "plot_y": -0.01099563139193338,
+    "yaw_deg": 165.7509364949926,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4282,
+    "source_location": 178,
+    "plot_x": 0.1502176302251906,
+    "plot_y": -0.01099563139193338,
+    "yaw_deg": 355.7757667908249,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4283,
+    "source_location": 178,
+    "plot_x": 0.1502176302251906,
+    "plot_y": -0.01099563139193338,
+    "yaw_deg": 336.40728780421506,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4285,
+    "source_location": 178,
+    "plot_x": 0.1502176302251906,
+    "plot_y": -0.01099563139193338,
+    "yaw_deg": 120.01128514014702,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4284,
+    "source_location": 178,
+    "plot_x": 0.1502176302251906,
+    "plot_y": -0.01099563139193338,
+    "yaw_deg": 302.8142604307291,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4287,
+    "source_location": 178,
+    "plot_x": 0.1502176302251906,
+    "plot_y": -0.01099563139193338,
+    "yaw_deg": 152.17692889738066,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4286,
+    "source_location": 178,
+    "plot_x": 0.1502176302251906,
+    "plot_y": -0.01099563139193338,
+    "yaw_deg": 145.08570288739176,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4288,
+    "source_location": 178,
+    "plot_x": 0.1502176302251906,
+    "plot_y": -0.01099563139193338,
+    "yaw_deg": 169.37172101401225,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4289,
+    "source_location": 178,
+    "plot_x": 0.1502176302251906,
+    "plot_y": -0.01099563139193338,
+    "yaw_deg": 278.17842051998224,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4290,
+    "source_location": 178,
+    "plot_x": 0.1502176302251906,
+    "plot_y": -0.01099563139193338,
+    "yaw_deg": 10.31688176906644,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4291,
+    "source_location": 178,
+    "plot_x": 0.1502176302251906,
+    "plot_y": -0.01099563139193338,
+    "yaw_deg": 187.7281714609733,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4294,
+    "source_location": 178,
+    "plot_x": 0.1502176302251906,
+    "plot_y": -0.01099563139193338,
+    "yaw_deg": 98.71948187599551,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4293,
+    "source_location": 178,
+    "plot_x": 0.1502176302251906,
+    "plot_y": -0.01099563139193338,
+    "yaw_deg": 276.9461372455554,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.9166666666666666,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4320,
+    "source_location": 180,
+    "plot_x": 0.15406193513692823,
+    "plot_y": 0.023147600471732144,
+    "yaw_deg": 209.45503320589197,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4321,
+    "source_location": 180,
+    "plot_x": 0.15406193513692823,
+    "plot_y": 0.023147600471732144,
+    "yaw_deg": 23.936953354538886,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4323,
+    "source_location": 180,
+    "plot_x": 0.15406193513692823,
+    "plot_y": 0.023147600471732144,
+    "yaw_deg": 20.621174863763628,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4324,
+    "source_location": 180,
+    "plot_x": 0.15406193513692823,
+    "plot_y": 0.023147600471732144,
+    "yaw_deg": 258.96715794664766,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4326,
+    "source_location": 180,
+    "plot_x": 0.15406193513692823,
+    "plot_y": 0.023147600471732144,
+    "yaw_deg": 242.97262419821755,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4328,
+    "source_location": 180,
+    "plot_x": 0.15406193513692823,
+    "plot_y": 0.023147600471732144,
+    "yaw_deg": 4.894590562820054,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4329,
+    "source_location": 180,
+    "plot_x": 0.15406193513692823,
+    "plot_y": 0.023147600471732144,
+    "yaw_deg": 290.62077623124486,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4330,
+    "source_location": 180,
+    "plot_x": 0.15406193513692823,
+    "plot_y": 0.023147600471732144,
+    "yaw_deg": 339.87498865662167,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4331,
+    "source_location": 180,
+    "plot_x": 0.15406193513692823,
+    "plot_y": 0.023147600471732144,
+    "yaw_deg": 27.436330244582763,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4334,
+    "source_location": 180,
+    "plot_x": 0.15406193513692823,
+    "plot_y": 0.023147600471732144,
+    "yaw_deg": 34.3412524954011,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4336,
+    "source_location": 180,
+    "plot_x": 0.15406193513692823,
+    "plot_y": 0.023147600471732144,
+    "yaw_deg": 310.31816027598677,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4335,
+    "source_location": 180,
+    "plot_x": 0.15406193513692823,
+    "plot_y": 0.023147600471732144,
+    "yaw_deg": 244.8791984399776,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4338,
+    "source_location": 180,
+    "plot_x": 0.15406193513692823,
+    "plot_y": 0.023147600471732144,
+    "yaw_deg": 244.21713900744084,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4341,
+    "source_location": 180,
+    "plot_x": 0.15406193513692823,
+    "plot_y": 0.023147600471732144,
+    "yaw_deg": 238.39658118669306,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4342,
+    "source_location": 180,
+    "plot_x": 0.15406193513692823,
+    "plot_y": 0.023147600471732144,
+    "yaw_deg": 354.24396457141546,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.625,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4370,
+    "source_location": 182,
+    "plot_x": 0.10676618746167935,
+    "plot_y": -0.004612778846405985,
+    "yaw_deg": 143.24579508904822,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7083333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4372,
+    "source_location": 182,
+    "plot_x": 0.10676618746167935,
+    "plot_y": -0.004612778846405985,
+    "yaw_deg": 33.73707230563288,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7083333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4373,
+    "source_location": 182,
+    "plot_x": 0.10676618746167935,
+    "plot_y": -0.004612778846405985,
+    "yaw_deg": 320.4721551708044,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7083333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4376,
+    "source_location": 182,
+    "plot_x": 0.10676618746167935,
+    "plot_y": -0.004612778846405985,
+    "yaw_deg": 202.94349228978297,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7083333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4377,
+    "source_location": 182,
+    "plot_x": 0.10676618746167935,
+    "plot_y": -0.004612778846405985,
+    "yaw_deg": 315.6731211687134,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7083333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4378,
+    "source_location": 182,
+    "plot_x": 0.10676618746167935,
+    "plot_y": -0.004612778846405985,
+    "yaw_deg": 278.068255652353,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7083333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4380,
+    "source_location": 182,
+    "plot_x": 0.10676618746167935,
+    "plot_y": -0.004612778846405985,
+    "yaw_deg": 43.28979895872796,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7083333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4379,
+    "source_location": 182,
+    "plot_x": 0.10676618746167935,
+    "plot_y": -0.004612778846405985,
+    "yaw_deg": 316.42706985754256,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7083333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4381,
+    "source_location": 182,
+    "plot_x": 0.10676618746167935,
+    "plot_y": -0.004612778846405985,
+    "yaw_deg": 73.96714931182886,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7083333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4383,
+    "source_location": 182,
+    "plot_x": 0.10676618746167935,
+    "plot_y": -0.004612778846405985,
+    "yaw_deg": 270.4285811725067,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7083333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4384,
+    "source_location": 182,
+    "plot_x": 0.10676618746167935,
+    "plot_y": -0.004612778846405985,
+    "yaw_deg": 69.24758203957087,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7083333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4385,
+    "source_location": 182,
+    "plot_x": 0.10676618746167935,
+    "plot_y": -0.004612778846405985,
+    "yaw_deg": 37.97694887639429,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7083333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4386,
+    "source_location": 182,
+    "plot_x": 0.10676618746167935,
+    "plot_y": -0.004612778846405985,
+    "yaw_deg": 301.15784094974174,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7083333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4387,
+    "source_location": 182,
+    "plot_x": 0.10676618746167935,
+    "plot_y": -0.004612778846405985,
+    "yaw_deg": 44.88224328877364,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7083333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4388,
+    "source_location": 182,
+    "plot_x": 0.10676618746167935,
+    "plot_y": -0.004612778846405985,
+    "yaw_deg": 195.14625510320755,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7083333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4389,
+    "source_location": 182,
+    "plot_x": 0.10676618746167935,
+    "plot_y": -0.004612778846405985,
+    "yaw_deg": 256.9075544375538,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7083333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4391,
+    "source_location": 182,
+    "plot_x": 0.10676618746167935,
+    "plot_y": -0.004612778846405985,
+    "yaw_deg": 258.0163680563753,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.7083333333333334,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4416,
+    "source_location": 184,
+    "plot_x": 0.16587635809228732,
+    "plot_y": 0.0644897436324838,
+    "yaw_deg": 91.34690471127404,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4166666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4417,
+    "source_location": 184,
+    "plot_x": 0.16587635809228732,
+    "plot_y": 0.0644897436324838,
+    "yaw_deg": 115.09366207588731,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4166666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4418,
+    "source_location": 184,
+    "plot_x": 0.16587635809228732,
+    "plot_y": 0.0644897436324838,
+    "yaw_deg": 106.56045127422529,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4166666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4422,
+    "source_location": 184,
+    "plot_x": 0.16587635809228732,
+    "plot_y": 0.0644897436324838,
+    "yaw_deg": 49.97797831180196,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4166666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4427,
+    "source_location": 184,
+    "plot_x": 0.16587635809228732,
+    "plot_y": 0.0644897436324838,
+    "yaw_deg": 246.82259713156134,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4166666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4431,
+    "source_location": 184,
+    "plot_x": 0.16587635809228732,
+    "plot_y": 0.0644897436324838,
+    "yaw_deg": 50.32124935948695,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4166666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4432,
+    "source_location": 184,
+    "plot_x": 0.16587635809228732,
+    "plot_y": 0.0644897436324838,
+    "yaw_deg": 316.83276511847606,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4166666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4436,
+    "source_location": 184,
+    "plot_x": 0.16587635809228732,
+    "plot_y": 0.0644897436324838,
+    "yaw_deg": 327.37542438145204,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4166666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4435,
+    "source_location": 184,
+    "plot_x": 0.16587635809228732,
+    "plot_y": 0.0644897436324838,
+    "yaw_deg": 251.23575422120143,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4166666666666667,
+    "split": "train"
+  },
+  {
+    "source_attempt": 4437,
+    "source_location": 184,
+    "plot_x": 0.16587635809228732,
+    "plot_y": 0.0644897436324838,
+    "yaw_deg": 102.63781101300086,
+    "z": 0.803981877349317,
+    "empirical_xy_fraction": 0.4166666666666667,
+    "split": "train"
+  }
+]

@@ -1,0 +1,439 @@
+<mujoco model="digit_v4_fixed_body_preview">
+  <compiler angle="radian" meshdir="/home/kb/Real2Sim/scene/digit_v4/meshes" />
+  <option timestep=".002" gravity="0 0 -9.81" integrator="implicitfast" />
+  <asset>
+    <mesh name="digit_mesh_0" file="digit_mesh_0.obj" />
+    <mesh name="digit_mesh_1" file="digit_mesh_1.obj" />
+    <mesh name="digit_mesh_2" file="digit_mesh_2.obj" />
+    <mesh name="digit_mesh_3" file="digit_mesh_3.obj" />
+    <mesh name="digit_mesh_4" file="digit_mesh_4.obj" />
+    <mesh name="digit_mesh_5" file="digit_mesh_5.obj" />
+    <mesh name="digit_mesh_6" file="digit_mesh_6.obj" />
+    <mesh name="digit_mesh_7" file="digit_mesh_7.obj" />
+    <mesh name="digit_mesh_8" file="digit_mesh_8.obj" />
+    <mesh name="digit_mesh_9" file="digit_mesh_9.obj" />
+    <mesh name="digit_mesh_10" file="digit_mesh_10.obj" />
+    <mesh name="digit_mesh_11" file="digit_mesh_11.obj" />
+    <mesh name="digit_mesh_12" file="digit_mesh_12.obj" />
+    <mesh name="digit_mesh_13" file="digit_mesh_13.obj" />
+    <mesh name="digit_mesh_14" file="digit_mesh_14.obj" />
+    <mesh name="digit_mesh_15" file="digit_mesh_15.obj" />
+    <mesh name="digit_mesh_16" file="digit_mesh_16.obj" />
+    <mesh name="digit_mesh_17" file="digit_mesh_17.obj" />
+    <mesh name="digit_mesh_18" file="digit_mesh_18.obj" />
+    <mesh name="digit_mesh_19" file="digit_mesh_19.obj" />
+    <mesh name="digit_mesh_20" file="digit_mesh_20.obj" />
+    <mesh name="digit_mesh_21" file="digit_mesh_21.obj" />
+    <mesh name="digit_mesh_22" file="digit_mesh_22.obj" />
+    <mesh name="digit_mesh_23" file="digit_mesh_23.obj" />
+    <mesh name="digit_mesh_24" file="digit_mesh_24.obj" />
+    <mesh name="digit_mesh_25" file="digit_mesh_25.obj" />
+    <mesh name="digit_mesh_26" file="digit_mesh_26.obj" />
+    <mesh name="digit_mesh_27" file="digit_mesh_27.obj" />
+    <mesh name="digit_mesh_28" file="digit_mesh_28.obj" />
+    <mesh name="digit_mesh_29" file="digit_mesh_29.obj" />
+    <mesh name="digit_mesh_30" file="digit_mesh_30.obj" />
+    <mesh name="digit_mesh_31" file="digit_mesh_31.obj" />
+    <mesh name="digit_mesh_32" file="digit_mesh_32.obj" />
+    <mesh name="digit_mesh_33" file="digit_mesh_33.obj" />
+    <mesh name="digit_mesh_34" file="digit_mesh_34.obj" />
+    <mesh name="digit_mesh_35" file="digit_mesh_35.obj" />
+    <mesh name="digit_mesh_36" file="digit_mesh_36.obj" />
+    <mesh name="digit_mesh_37" file="digit_mesh_37.obj" />
+    <mesh name="digit_mesh_38" file="digit_mesh_38.obj" />
+    <mesh name="digit_mesh_39" file="digit_mesh_39.obj" />
+    <mesh name="digit_mesh_40" file="digit_mesh_40.obj" />
+    <mesh name="digit_mesh_41" file="digit_mesh_41.obj" />
+    <mesh name="digit_mesh_42" file="digit_mesh_42.obj" />
+    <mesh name="digit_mesh_43" file="digit_mesh_43.obj" />
+    <mesh name="digit_mesh_44" file="digit_mesh_44.obj" />
+    <mesh name="digit_mesh_45" file="digit_mesh_45.obj" />
+    <mesh name="digit_mesh_46" file="digit_mesh_46.obj" />
+    <mesh name="digit_mesh_47" file="digit_mesh_47.obj" />
+    <mesh name="digit_mesh_48" file="digit_mesh_48.obj" />
+    <mesh name="digit_mesh_49" file="digit_mesh_49.obj" />
+    <mesh name="digit_mesh_50" file="digit_mesh_50.obj" />
+    <mesh name="digit_mesh_51" file="digit_mesh_51.obj" />
+    <mesh name="digit_mesh_52" file="digit_mesh_52.obj" />
+    <mesh name="digit_mesh_53" file="digit_mesh_53.obj" />
+    <mesh name="digit_mesh_54" file="digit_mesh_54.obj" />
+    <mesh name="digit_mesh_55" file="digit_mesh_55.obj" />
+    <mesh name="digit_mesh_56" file="digit_mesh_56.obj" />
+    <mesh name="digit_mesh_57" file="digit_mesh_57.obj" />
+    <mesh name="digit_mesh_58" file="digit_mesh_58.obj" />
+    <mesh name="digit_mesh_59" file="digit_mesh_59.obj" />
+    <mesh name="digit_mesh_60" file="digit_mesh_60.obj" />
+    <mesh name="digit_mesh_61" file="digit_mesh_61.obj" />
+    <mesh name="digit_mesh_62" file="digit_mesh_62.obj" />
+    <mesh name="digit_mesh_63" file="digit_mesh_63.obj" />
+    <mesh name="digit_mesh_64" file="digit_mesh_64.obj" />
+    <mesh name="digit_mesh_65" file="digit_mesh_65.obj" />
+    <mesh name="digit_mesh_66" file="digit_mesh_66.obj" />
+    <mesh name="digit_mesh_67" file="digit_mesh_67.obj" />
+    <mesh name="digit_mesh_68" file="digit_mesh_68.obj" />
+    <mesh name="digit_mesh_69" file="digit_mesh_69.obj" />
+    <mesh name="digit_mesh_70" file="digit_mesh_70.obj" />
+    <mesh name="digit_mesh_71" file="digit_mesh_71.obj" />
+    <mesh name="digit_mesh_72" file="digit_mesh_72.obj" />
+    <mesh name="digit_mesh_73" file="digit_mesh_73.obj" />
+    <mesh name="digit_mesh_74" file="digit_mesh_74.obj" />
+    <mesh name="digit_mesh_75" file="digit_mesh_75.obj" />
+    <mesh name="digit_mesh_76" file="digit_mesh_76.obj" />
+    <mesh name="digit_mesh_77" file="digit_mesh_77.obj" />
+    <mesh name="digit_mesh_78" file="digit_mesh_78.obj" />
+    <mesh name="digit_mesh_79" file="digit_mesh_79.obj" />
+    <mesh name="digit_mesh_80" file="digit_mesh_80.obj" />
+    <mesh name="digit_mesh_81" file="digit_mesh_81.obj" />
+    <mesh name="digit_mesh_82" file="digit_mesh_82.obj" />
+    <mesh name="digit_mesh_83" file="digit_mesh_83.obj" />
+    <mesh name="digit_mesh_84" file="digit_mesh_84.obj" />
+    <mesh name="digit_mesh_85" file="digit_mesh_85.obj" />
+    <mesh name="digit_mesh_86" file="digit_mesh_86.obj" />
+    <mesh name="digit_mesh_87" file="digit_mesh_87.obj" />
+    <mesh name="digit_mesh_88" file="digit_mesh_88.obj" />
+    <mesh name="digit_mesh_89" file="digit_mesh_89.obj" />
+    <mesh name="digit_mesh_90" file="digit_mesh_90.obj" />
+    <mesh name="digit_mesh_91" file="digit_mesh_91.obj" />
+    <mesh name="digit_mesh_92" file="digit_mesh_92.obj" />
+  </asset>
+  <worldbody>
+    <body name="digit_base" pos="0 0 0">
+      <body name="left_leg_hip_roll" pos="0.0540000014007 0.0909999981523 1.13413446874" quat="0.5 0.5 0.5 0.5">
+        <inertial mass="2.3204801082611084" pos="1.29999998535e-05 -0.0210289992392 -0.0792770013213" diaginertia="0.014572000131 0.0129762999713 0.00428465008736" quat="1 0 0 0" />
+        <geom name="digit_mesh_0" type="mesh" mesh="digit_mesh_0" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_0_collision" type="mesh" mesh="digit_mesh_0" rgba="0 0 0 0" group="3" mass="0" />
+      </body>
+      <body name="left_leg_hip_yaw" pos="-0.0659999847412 0.0909999981523 1.05213446647" quat="0 0 1 0">
+        <inertial mass="0.5362520217895508" pos="-6.7000000854e-05 -0.0032919999212 0.0353889986873" diaginertia="0.00185245997272 0.00179400003981 0.00061053497484" quat="1 0 0 0" />
+        <geom name="digit_mesh_1" type="mesh" mesh="digit_mesh_1" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_1_collision" type="mesh" mesh="digit_mesh_1" rgba="0 0 0 0" group="3" mass="0" />
+      </body>
+      <body name="left_leg_hip_pitch" pos="-0.0659999847412 0.0759999975562 0.984134462776" quat="-0.0730539815473 -0.0730539894002 -0.703322909627 0.703322909627">
+        <inertial mass="5.618790149688721" pos="0.000413000001572 0.110913001001 -0.0526840016246" diaginertia="0.0806147009134 0.0773065984249 0.0648315995932" quat="1 0 0 0" />
+        <geom name="digit_mesh_2" type="mesh" mesh="digit_mesh_2" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_2_collision" type="mesh" mesh="digit_mesh_2" rgba="0 0 0 0" group="3" mass="0" />
+      </body>
+      <body name="left_leg_achilles_rod" pos="-0.130248785019 0.148999989033 1.00716966123" quat="-0.299167134977 0.269066670237 0.680681055894 0.612189065946">
+        <inertial mass="0.19861699640750885" pos="0 -0.200597003102 2.09999998333e-05" diaginertia="0.0113760000095 0.0113730002195 6.99991005604e-06" quat="1 0 0 0" />
+        <geom name="digit_mesh_3" type="mesh" mesh="digit_mesh_3" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_3_collision" type="mesh" mesh="digit_mesh_3" rgba="0 0 0 0" group="3" mass="0" />
+      </body>
+      <body name="left_leg_knee" pos="-0.0405152328312 0.0750000029802 0.862781551781" quat="0.284513013729 0.284513064715 -0.647342514063 0.647342514063">
+        <inertial mass="2.6353600025177" pos="-0.0154379997402 0.154963001609 -0.0198260005563" diaginertia="0.164204999804 0.160261005163 0.00780142983422" quat="1 0 0 0" />
+        <geom name="digit_mesh_4" type="mesh" mesh="digit_mesh_4" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_4_collision" type="mesh" mesh="digit_mesh_4" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_5" type="mesh" mesh="digit_mesh_5" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_5_collision" type="mesh" mesh="digit_mesh_5" rgba="0 0 0 0" group="3" mass="0" />
+      </body>
+      <body name="left_leg_tarsus" pos="-0.335199117661 0.0910000652075 0.592297789755" quat="-0.679952007819 0.679952082216 0.194075285589 0.194075285589">
+        <inertial mass="2.712130069732666" pos="-0.0488490015268 0.121685996652 -0.00144400005229" diaginertia="0.0734355971217 0.0700644999743 0.00669590011239" quat="1 0 0 0" />
+        <geom name="digit_mesh_6" type="mesh" mesh="digit_mesh_6" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_6_collision" type="mesh" mesh="digit_mesh_6" rgba="0 0 0 0" group="3" mass="0" />
+      </body>
+      <body name="left_leg_toe_a" pos="-0.366288453341 0.134500071406 0.494283435049" quat="-0.338290390196 0.338290435493 0.620934454333 0.620934454333">
+        <inertial mass="0.1903890073299408" pos="6.00000021223e-06 0.0107370000333 -0.009282999672" diaginertia="0.000213000006624 0.000174234999577 0.000135765003506" quat="1 0 0 0" />
+        <geom name="digit_mesh_7" type="mesh" mesh="digit_mesh_7" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_7_collision" type="mesh" mesh="digit_mesh_7" rgba="0 0 0 0" group="3" mass="0" />
+      </body>
+      <body name="left_leg_toe_a_rod" pos="-0.315874963999 0.131000086665 0.52681773633" quat="0.686397092911 0.68639713407 -0.169879376594 0.169879376594">
+        <inertial mass="0.178957998752594" pos="0 -0.217890992761 0" diaginertia="0.0124530000612 0.0124519998208 3.9999999899e-06" quat="1 0 0 0" />
+        <geom name="digit_mesh_8" type="mesh" mesh="digit_mesh_8" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_8_collision" type="mesh" mesh="digit_mesh_8" rgba="0 0 0 0" group="3" mass="0" />
+      </body>
+      <body name="left_leg_toe_b" pos="-0.31290346384 0.0475000813603 0.434701976481" quat="0.612446735596 0.612446885463 0.3534245383 -0.3534245383">
+        <inertial mass="0.1903890073299408" pos="6.00000021223e-06 0.0107370000333 -0.009282999672" diaginertia="0.000213000006624 0.000174234999577 0.000135765003506" quat="1 0 0 0" />
+        <geom name="digit_mesh_9" type="mesh" mesh="digit_mesh_9" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_9_collision" type="mesh" mesh="digit_mesh_9" rgba="0 0 0 0" group="3" mass="0" />
+      </body>
+      <body name="left_leg_toe_b_rod" pos="-0.260954558849 0.0510000996292 0.46472388238" quat="0.150841042514 -0.150841072698 0.690830641576 0.690830641576">
+        <inertial mass="0.1536259949207306" pos="0 -0.17782099545 0" diaginertia="0.00720399990678 0.00720300013199 3.00000010611e-06" quat="1 0 0 0" />
+        <geom name="digit_mesh_10" type="mesh" mesh="digit_mesh_10" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_10_collision" type="mesh" mesh="digit_mesh_10" rgba="0 0 0 0" group="3" mass="0" />
+      </body>
+      <body name="left_leg_toe_pitch" pos="-0.0659968554974 0.0910001248121 0.159134802523" quat="0.499999403953 0.499999403953 -0.500000596046 0.500000596046">
+        <inertial mass="0.18443599343299866" pos="-0.00709800003096 0 -0.00102199998219" diaginertia="0.000153122993652 0.000144877005368 0.000134000001708" quat="1 0 0 0" />
+        <geom name="digit_mesh_11" type="mesh" mesh="digit_mesh_11" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_11_collision" type="mesh" mesh="digit_mesh_11" rgba="0 0 0 0" group="3" mass="0" />
+      </body>
+      <body name="left_leg_toe_roll" pos="-0.0659968107939 0.0910001248121 0.142033812704" quat="-0.500000596046 0.499999403953 -0.499999403953 0.500000596046">
+        <inertial mass="0.6889560222625732" pos="4.09999993281e-05 0.0178280007094 -0.00295499991626" diaginertia="0.00245034997351 0.00243865000084 0.000588999013416" quat="1 0 0 0" />
+        <geom name="digit_mesh_12" type="mesh" mesh="digit_mesh_12" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_12_collision" type="mesh" mesh="digit_mesh_12" rgba="0 0 0 0" group="3" mass="0" />
+      </body>
+      <body name="left_arm_shoulder_pitch" pos="-0.00800000037998 0.090499997139 1.5341344747" quat="0.707106781187 0.707106781187 0 0">
+        <inertial mass="2.68681001663208" pos="-0.00494799995795 -0.00101000000723 -0.0828099995852" diaginertia="0.017707599327 0.016289299354 0.0047371299006" quat="1 0 0 0" />
+        <geom name="digit_mesh_13" type="mesh" mesh="digit_mesh_13" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_13_collision" type="mesh" mesh="digit_mesh_13" rgba="0 0 0 0" group="3" mass="0" />
+      </body>
+      <body name="left_arm_shoulder_roll" pos="-0.0630000159144 0.210500001907 1.5341344747" quat="-0.499999910593 -0.500000029802 0.500000029802 0.500000029802">
+        <inertial mass="0.46715500950813293" pos="-1.4000000192e-05 -0.0639349967241 -0.0319910012186" diaginertia="0.00280820997432 0.00272800005041 0.000364790001186" quat="1 0 0 0" />
+        <geom name="digit_mesh_14" type="mesh" mesh="digit_mesh_14" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_14_collision" type="mesh" mesh="digit_mesh_14" rgba="0 0 0 0" group="3" mass="0" />
+      </body>
+      <body name="left_arm_shoulder_yaw" pos="-0.00800000876188 0.210499987006 1.44413444132" quat="1 0 0 0">
+        <inertial mass="2.8079400062561035" pos="-0.000699000025634 0.00374000007287 -0.145820006728" diaginertia="0.0531372986734 0.0526156015694 0.0037561499048" quat="1 0 0 0" />
+        <geom name="digit_mesh_15" type="mesh" mesh="digit_mesh_15" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_15_collision" type="mesh" mesh="digit_mesh_15" rgba="0 0 0 0" group="3" mass="0" />
+      </body>
+      <body name="left_arm_elbow" pos="-0.00800000876188 0.250499993563 1.18413433165" quat="0 0 0.707106781187 0.707106781187">
+        <inertial mass="0.3286530077457428" pos="0.00847100000829 -0.0763199999928 -0.0205179993063" diaginertia="0.00236662011594 0.0022884500213 0.000220921006985" quat="1 0 0 0" />
+        <geom name="digit_mesh_16" type="mesh" mesh="digit_mesh_16" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_16_collision" type="mesh" mesh="digit_mesh_16" rgba="0 0 0 0" group="3" mass="0" />
+      </body>
+      <body name="left_arm_wrist_roll" pos="-0.0219510085881 0.218499958515 1.06864729256" quat="0.000916409764176 -0.034891491336 0.0261579706928 0.99904829943">
+        <inertial mass="1.8721200227737427" pos="0.000169000006281 0.000211000005947 -0.121328003705" diaginertia="0.0261810999364 0.0258686002344 0.00180731003638" quat="1 0 0 0" />
+        <geom name="digit_mesh_17" type="mesh" mesh="digit_mesh_17" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_17_collision" type="mesh" mesh="digit_mesh_17" rgba="0 0 0 0" group="3" mass="0" />
+      </body>
+      <body name="left_arm_wrist_pitch" pos="-0.00799831841141 0.181501239538 0.869134542647" quat="0.706674068151 0.706677794292 -0.0246824789735 0.0246785674187">
+        <inertial mass="0.781715989112854" pos="2.99999992421e-05 -0.0605939999223 -0.014027999714" diaginertia="0.00332262995653 0.00221444992349 0.00212692003697" quat="1 0 0 0" />
+        <geom name="digit_mesh_18" type="mesh" mesh="digit_mesh_18" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_18_collision" type="mesh" mesh="digit_mesh_18" rgba="0 0 0 0" group="3" mass="0" />
+      </body>
+      <body name="left_arm_wrist_yaw" pos="0.0376354791224 0.200501337647 0.797142800989" quat="0.517147091766 0.482246251444 0.482241036038 0.517147001931">
+        <inertial mass="0.15393100678920746" pos="0.00342099997215 -0.0290939994156 -0.0404909998178" diaginertia="0.000685748003889 0.00056819897145 0.000148053004523" quat="1 0 0 0" />
+        <geom name="digit_mesh_19" type="mesh" mesh="digit_mesh_19" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_19_collision" type="mesh" mesh="digit_mesh_19" rgba="0 0 0 0" group="3" mass="0" />
+      </body>
+      <body name="right_leg_hip_roll" pos="0.0540000014007 -0.0909999981523 1.13413446874" quat="-0.5 0.5 -0.5 0.5">
+        <inertial mass="2.3204801082611084" pos="1.29999998535e-05 0.0210289992392 -0.0792770013213" diaginertia="0.014572000131 0.0129762999713 0.00428465008736" quat="1 0 0 0" />
+        <geom name="digit_mesh_20" type="mesh" mesh="digit_mesh_20" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_20_collision" type="mesh" mesh="digit_mesh_20" rgba="0 0 0 0" group="3" mass="0" />
+      </body>
+      <body name="right_leg_hip_yaw" pos="-0.0659999847412 -0.0909999981523 1.05213446647" quat="0 0 1 0">
+        <inertial mass="0.5362520217895508" pos="-6.7000000854e-05 0.0032919999212 0.0353889986873" diaginertia="0.00185245997272 0.00179400003981 0.00061053497484" quat="1 0 0 0" />
+        <geom name="digit_mesh_21" type="mesh" mesh="digit_mesh_21" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_21_collision" type="mesh" mesh="digit_mesh_21" rgba="0 0 0 0" group="3" mass="0" />
+      </body>
+      <body name="right_leg_hip_pitch" pos="-0.0659999847412 -0.0759999975562 0.984134462776" quat="0.0730539815473 -0.0730539894002 0.703322909627 0.703322909627">
+        <inertial mass="5.618790149688721" pos="0.000413000001572 -0.110913001001 -0.0526840016246" diaginertia="0.0806147009134 0.0773065984249 0.0648315995932" quat="1 0 0 0" />
+        <geom name="digit_mesh_22" type="mesh" mesh="digit_mesh_22" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_22_collision" type="mesh" mesh="digit_mesh_22" rgba="0 0 0 0" group="3" mass="0" />
+      </body>
+      <body name="right_leg_achilles_rod" pos="-0.130248785019 -0.148999989033 1.00716966123" quat="-0.299167134977 -0.269066670237 0.680681055894 -0.612189065946">
+        <inertial mass="0.19861699640750885" pos="0 0.200597003102 2.09999998333e-05" diaginertia="0.0113760000095 0.0113730002195 6.99991005604e-06" quat="1 0 0 0" />
+        <geom name="digit_mesh_23" type="mesh" mesh="digit_mesh_23" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_23_collision" type="mesh" mesh="digit_mesh_23" rgba="0 0 0 0" group="3" mass="0" />
+      </body>
+      <body name="right_leg_knee" pos="-0.0405152328312 -0.0750000029802 0.862781551781" quat="-0.284513013729 0.284513064715 0.647342514063 0.647342514063">
+        <inertial mass="2.6353600025177" pos="-0.0154379997402 -0.154963001609 -0.0198260005563" diaginertia="0.164204999804 0.160261005163 0.00780142983422" quat="1 0 0 0" />
+        <geom name="digit_mesh_24" type="mesh" mesh="digit_mesh_24" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_24_collision" type="mesh" mesh="digit_mesh_24" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_25" type="mesh" mesh="digit_mesh_25" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_25_collision" type="mesh" mesh="digit_mesh_25" rgba="0 0 0 0" group="3" mass="0" />
+      </body>
+      <body name="right_leg_tarsus" pos="-0.335199117661 -0.0910000652075 0.592297789755" quat="0.679952007819 0.679952082216 -0.194075285589 0.194075285589">
+        <inertial mass="2.712130069732666" pos="-0.0488490015268 -0.121685996652 -0.00144400005229" diaginertia="0.0734355971217 0.0700644999743 0.00669590011239" quat="1 0 0 0" />
+        <geom name="digit_mesh_26" type="mesh" mesh="digit_mesh_26" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_26_collision" type="mesh" mesh="digit_mesh_26" rgba="0 0 0 0" group="3" mass="0" />
+      </body>
+      <body name="right_leg_toe_a" pos="-0.366288453341 -0.134500071406 0.494283435049" quat="-0.338290390196 -0.338290435493 0.620934454333 -0.620934454333">
+        <inertial mass="0.1903890073299408" pos="6.00000021223e-06 -0.0107370000333 -0.009282999672" diaginertia="0.000213000006624 0.000174234999577 0.000135765003506" quat="1 0 0 0" />
+        <geom name="digit_mesh_27" type="mesh" mesh="digit_mesh_27" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_27_collision" type="mesh" mesh="digit_mesh_27" rgba="0 0 0 0" group="3" mass="0" />
+      </body>
+      <body name="right_leg_toe_a_rod" pos="-0.315874963999 -0.131000086665 0.52681773633" quat="-0.686397092911 0.68639713407 0.169879376594 0.169879376594">
+        <inertial mass="0.178957998752594" pos="0 0.217890992761 0" diaginertia="0.0124530000612 0.0124519998208 3.9999999899e-06" quat="1 0 0 0" />
+        <geom name="digit_mesh_28" type="mesh" mesh="digit_mesh_28" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_28_collision" type="mesh" mesh="digit_mesh_28" rgba="0 0 0 0" group="3" mass="0" />
+      </body>
+      <body name="right_leg_toe_b" pos="-0.31290346384 -0.0475000813603 0.434701976481" quat="-0.612446735596 0.612446885463 -0.3534245383 -0.3534245383">
+        <inertial mass="0.1903890073299408" pos="6.00000021223e-06 -0.0107370000333 -0.009282999672" diaginertia="0.000213000006624 0.000174234999577 0.000135765003506" quat="1 0 0 0" />
+        <geom name="digit_mesh_29" type="mesh" mesh="digit_mesh_29" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_29_collision" type="mesh" mesh="digit_mesh_29" rgba="0 0 0 0" group="3" mass="0" />
+      </body>
+      <body name="right_leg_toe_b_rod" pos="-0.260954558849 -0.0510000996292 0.46472388238" quat="0.150841042514 0.150841072698 0.690830641576 -0.690830641576">
+        <inertial mass="0.1536259949207306" pos="0 0.17782099545 0" diaginertia="0.00720399990678 0.00720300013199 3.00000010611e-06" quat="1 0 0 0" />
+        <geom name="digit_mesh_30" type="mesh" mesh="digit_mesh_30" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_30_collision" type="mesh" mesh="digit_mesh_30" rgba="0 0 0 0" group="3" mass="0" />
+      </body>
+      <body name="right_leg_toe_pitch" pos="-0.0659968554974 -0.0910001248121 0.159134802523" quat="-0.499999403953 0.499999403953 0.500000596046 0.500000596046">
+        <inertial mass="0.18443599343299866" pos="-0.00709800003096 0 -0.00102199998219" diaginertia="0.000153122993652 0.000144877005368 0.000134000001708" quat="1 0 0 0" />
+        <geom name="digit_mesh_31" type="mesh" mesh="digit_mesh_31" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_31_collision" type="mesh" mesh="digit_mesh_31" rgba="0 0 0 0" group="3" mass="0" />
+      </body>
+      <body name="right_leg_toe_roll" pos="-0.0659968107939 -0.0910001248121 0.142033812704" quat="0.500000596046 0.499999403953 0.499999403953 0.500000596046">
+        <inertial mass="0.6889560222625732" pos="4.09999993281e-05 -0.0178280007094 -0.00295499991626" diaginertia="0.00245034997351 0.00243865000084 0.000588999013416" quat="1 0 0 0" />
+        <geom name="digit_mesh_32" type="mesh" mesh="digit_mesh_32" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_32_collision" type="mesh" mesh="digit_mesh_32" rgba="0 0 0 0" group="3" mass="0" />
+      </body>
+      <body name="torso_base" pos="0 0 1.13413446874" quat="1 0 0 0">
+        <inertial mass="19.465599060058594" pos="-0.0170398000628 0 0.276407986879" diaginertia="1.03200995922 1.00380003452 0.169085994363" quat="1 0 0 0" />
+        <body name="right_arm_shoulder_pitch" pos="-0.00800000037998 -0.090499997139 0.40000000596" quat="-0.707106781187 0.707106781187 0 0">
+          <inertial mass="2.68681001663208" pos="-0.00494799995795 0.00101000000723 -0.0828099995852" diaginertia="0.017707599327 0.016289299354 0.0047371299006" quat="1 0 0 0" />
+          <joint name="right_arm_shoulder_pitch" type="hinge" pos="0 0 0" axis="0 0 -1" limited="false" damping="2" armature="0.34415099024772644" />
+          <body name="right_arm_shoulder_roll" pos="-0.0550000155345 1.612305911e-08 -0.119999988645" quat="-0.70710673904 3.67906491246e-08 0.707106823333 4.75030228522e-08">
+            <inertial mass="0.46715500950813293" pos="-1.4000000192e-05 0.0639349967241 -0.0319910012186" diaginertia="0.00280820997432 0.00272800005041 0.000364790001186" quat="1 0 0 0" />
+            <joint name="right_arm_shoulder_roll" type="hinge" pos="0 0 0" axis="0 0 1" limited="false" damping="2" armature="0.34415099024772644" />
+            <body name="right_arm_shoulder_yaw" pos="3.63588318897e-08 0.0900000250339 -0.0549999940395" quat="-0.499999910593 -0.500000029802 -0.500000029802 0.500000029802">
+              <inertial mass="2.8079400062561035" pos="-0.000699000025634 -0.00374000007287 -0.145820006728" diaginertia="0.0531372986734 0.0526156015694 0.0037561499048" quat="1 0 0 0" />
+              <joint name="right_arm_shoulder_yaw" type="hinge" pos="0 0 0" axis="0 0 -1" limited="false" damping="2" armature="0.34415099024772644" />
+              <body name="right_arm_elbow" pos="0 -0.0400000065565 -0.260000109673" quat="0 0 0.707106781187 -0.707106781187">
+                <inertial mass="0.3286530077457428" pos="0.00847100000829 0.0763199999928 -0.0205179993063" diaginertia="0.00236662011594 0.0022884500213 0.000220921006985" quat="1 0 0 0" />
+                <joint name="right_arm_elbow" type="hinge" pos="0 0 0" axis="0 0 1" limited="false" damping="2" armature="0.34415099024772644" />
+                <body name="right_arm_wrist_roll" pos="0.0139509913734 0.115487013797 -0.0320000603396" quat="0.724930305719 0.687937348801 0.0240240105708 0.025320009688">
+                  <inertial mass="1.8721200227737427" pos="0.000169000006281 -0.000211000005947 -0.121328003705" diaginertia="0.0261810999364 0.0258686002344 0.00180731003638" quat="1 0 0 0" />
+                  <joint name="right_arm_wrist_roll" type="hinge" pos="0 0 0" axis="-8.42936593304e-08 0 -1" limited="false" damping="2" armature="0.05228009819984436" />
+                  <body name="right_arm_wrist_pitch" pos="9.70943959261e-09 -0.0264819806426 -0.201662151607" quat="1.87036021419e-09 -1.13303809998e-08 0.725374099483 -0.688354861826">
+                    <inertial mass="0.781715989112854" pos="2.99999992421e-05 0.0605939999223 -0.014027999714" diaginertia="0.00332262995653 0.00221444992349 0.00212692003697" quat="1 0 0 0" />
+                    <joint name="right_arm_wrist_pitch" type="hinge" pos="0 0 0" axis="-8.42936607737e-08 -8.29765694579e-08 1" limited="false" damping="2" armature="0.05228009819984436" />
+                    <body name="right_arm_wrist_yaw" pos="0.0405000325754 0.0750000215077 -0.0189999411567" quat="0.707106699367 -4.21459288273e-08 0.707106863006 1.38308640383e-07">
+                      <inertial mass="0.15393100678920746" pos="0.00342099997215 0.0290939994156 -0.0404909998178" diaginertia="0.000685748003889 0.00056819897145 0.000148053004523" quat="1 0 0 0" />
+                      <joint name="right_arm_wrist_yaw" type="hinge" pos="0 0 0" axis="-8.42936456191e-08 -9.21961349959e-09 -1" limited="false" damping="2" armature="0.018217500299215317" />
+                      <geom name="digit_mesh_39" type="mesh" mesh="digit_mesh_39" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+                      <geom name="digit_mesh_39_collision" type="mesh" mesh="digit_mesh_39" rgba="0 0 0 0" group="3" mass="0" />
+                    </body>
+                    <geom name="digit_mesh_38" type="mesh" mesh="digit_mesh_38" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+                    <geom name="digit_mesh_38_collision" type="mesh" mesh="digit_mesh_38" rgba="0 0 0 0" group="3" mass="0" />
+                  </body>
+                  <geom name="digit_mesh_37" type="mesh" mesh="digit_mesh_37" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+                  <geom name="digit_mesh_37_collision" type="mesh" mesh="digit_mesh_37" rgba="0 0 0 0" group="3" mass="0" />
+                </body>
+                <geom name="digit_mesh_36" type="mesh" mesh="digit_mesh_36" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+                <geom name="digit_mesh_36_collision" type="mesh" mesh="digit_mesh_36" rgba="0 0 0 0" group="3" mass="0" />
+              </body>
+              <geom name="digit_mesh_35" type="mesh" mesh="digit_mesh_35" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+              <geom name="digit_mesh_35_collision" type="mesh" mesh="digit_mesh_35" rgba="0 0 0 0" group="3" mass="0" />
+            </body>
+            <geom name="digit_mesh_34" type="mesh" mesh="digit_mesh_34" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+            <geom name="digit_mesh_34_collision" type="mesh" mesh="digit_mesh_34" rgba="0 0 0 0" group="3" mass="0" />
+          </body>
+          <geom name="digit_mesh_33" type="mesh" mesh="digit_mesh_33" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+          <geom name="digit_mesh_33_collision" type="mesh" mesh="digit_mesh_33" rgba="0 0 0 0" group="3" mass="0" />
+        </body>
+        <geom name="digit_mesh_40" type="mesh" mesh="digit_mesh_40" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_40_collision" type="mesh" mesh="digit_mesh_40" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_41" type="mesh" mesh="digit_mesh_41" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_41_collision" type="mesh" mesh="digit_mesh_41" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_42" type="mesh" mesh="digit_mesh_42" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_42_collision" type="mesh" mesh="digit_mesh_42" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_43" type="mesh" mesh="digit_mesh_43" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_43_collision" type="mesh" mesh="digit_mesh_43" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_44" type="mesh" mesh="digit_mesh_44" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_44_collision" type="mesh" mesh="digit_mesh_44" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_45" type="mesh" mesh="digit_mesh_45" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_45_collision" type="mesh" mesh="digit_mesh_45" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_46" type="mesh" mesh="digit_mesh_46" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_46_collision" type="mesh" mesh="digit_mesh_46" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_47" type="mesh" mesh="digit_mesh_47" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_47_collision" type="mesh" mesh="digit_mesh_47" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_48" type="mesh" mesh="digit_mesh_48" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_48_collision" type="mesh" mesh="digit_mesh_48" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_49" type="mesh" mesh="digit_mesh_49" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_49_collision" type="mesh" mesh="digit_mesh_49" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_50" type="mesh" mesh="digit_mesh_50" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_50_collision" type="mesh" mesh="digit_mesh_50" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_51" type="mesh" mesh="digit_mesh_51" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_51_collision" type="mesh" mesh="digit_mesh_51" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_52" type="mesh" mesh="digit_mesh_52" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_52_collision" type="mesh" mesh="digit_mesh_52" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_53" type="mesh" mesh="digit_mesh_53" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_53_collision" type="mesh" mesh="digit_mesh_53" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_54" type="mesh" mesh="digit_mesh_54" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_54_collision" type="mesh" mesh="digit_mesh_54" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_55" type="mesh" mesh="digit_mesh_55" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_55_collision" type="mesh" mesh="digit_mesh_55" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_56" type="mesh" mesh="digit_mesh_56" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_56_collision" type="mesh" mesh="digit_mesh_56" rgba="0 0 0 0" group="3" mass="0" />
+      </body>
+      <body name="forward_pelvis_camera_mount" pos="0.0605187007642 -0.000962735255203 1.06915515584" quat="-6.12323399574e-17 0.417645070903 -2.55733849631e-17 0.908610254592">
+        <geom name="digit_mesh_57" type="mesh" mesh="digit_mesh_57" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_57_collision" type="mesh" mesh="digit_mesh_57" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_58" type="mesh" mesh="digit_mesh_58" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_58_collision" type="mesh" mesh="digit_mesh_58" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_59" type="mesh" mesh="digit_mesh_59" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_59_collision" type="mesh" mesh="digit_mesh_59" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_60" type="mesh" mesh="digit_mesh_60" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_60_collision" type="mesh" mesh="digit_mesh_60" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_61" type="mesh" mesh="digit_mesh_61" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_61_collision" type="mesh" mesh="digit_mesh_61" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_62" type="mesh" mesh="digit_mesh_62" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_62_collision" type="mesh" mesh="digit_mesh_62" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_63" type="mesh" mesh="digit_mesh_63" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_63_collision" type="mesh" mesh="digit_mesh_63" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_64" type="mesh" mesh="digit_mesh_64" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_64_collision" type="mesh" mesh="digit_mesh_64" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_65" type="mesh" mesh="digit_mesh_65" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_65_collision" type="mesh" mesh="digit_mesh_65" rgba="0 0 0 0" group="3" mass="0" />
+      </body>
+      <body name="forward_chest_camera_mount" pos="0.0892606275498 0.00170866667126 1.56479216884" quat="-6.12323399574e-17 0 0 1">
+        <geom name="digit_mesh_66" type="mesh" mesh="digit_mesh_66" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_66_collision" type="mesh" mesh="digit_mesh_66" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_67" type="mesh" mesh="digit_mesh_67" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_67_collision" type="mesh" mesh="digit_mesh_67" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_68" type="mesh" mesh="digit_mesh_68" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_68_collision" type="mesh" mesh="digit_mesh_68" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_69" type="mesh" mesh="digit_mesh_69" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_69_collision" type="mesh" mesh="digit_mesh_69" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_70" type="mesh" mesh="digit_mesh_70" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_70_collision" type="mesh" mesh="digit_mesh_70" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_71" type="mesh" mesh="digit_mesh_71" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_71_collision" type="mesh" mesh="digit_mesh_71" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_72" type="mesh" mesh="digit_mesh_72" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_72_collision" type="mesh" mesh="digit_mesh_72" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_73" type="mesh" mesh="digit_mesh_73" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_73_collision" type="mesh" mesh="digit_mesh_73" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_74" type="mesh" mesh="digit_mesh_74" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_74_collision" type="mesh" mesh="digit_mesh_74" rgba="0 0 0 0" group="3" mass="0" />
+      </body>
+      <body name="backward_pelvis_camera_mount" pos="-0.100800421148 -0.00480451743222 1.56827171603" quat="0.999215605877 0.000163248076136 0.0393826198103 0.00414192925941">
+        <geom name="digit_mesh_75" type="mesh" mesh="digit_mesh_75" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_75_collision" type="mesh" mesh="digit_mesh_75" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_76" type="mesh" mesh="digit_mesh_76" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_76_collision" type="mesh" mesh="digit_mesh_76" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_77" type="mesh" mesh="digit_mesh_77" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_77_collision" type="mesh" mesh="digit_mesh_77" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_78" type="mesh" mesh="digit_mesh_78" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_78_collision" type="mesh" mesh="digit_mesh_78" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_79" type="mesh" mesh="digit_mesh_79" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_79_collision" type="mesh" mesh="digit_mesh_79" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_80" type="mesh" mesh="digit_mesh_80" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_80_collision" type="mesh" mesh="digit_mesh_80" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_81" type="mesh" mesh="digit_mesh_81" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_81_collision" type="mesh" mesh="digit_mesh_81" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_82" type="mesh" mesh="digit_mesh_82" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_82_collision" type="mesh" mesh="digit_mesh_82" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_83" type="mesh" mesh="digit_mesh_83" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_83_collision" type="mesh" mesh="digit_mesh_83" rgba="0 0 0 0" group="3" mass="0" />
+      </body>
+      <body name="downward_pelvis_camera_mount" pos="-0.105275450839 0.000385090364915 1.19778276478" quat="0.912019925852 0 -0.410145894591 0">
+        <geom name="digit_mesh_84" type="mesh" mesh="digit_mesh_84" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_84_collision" type="mesh" mesh="digit_mesh_84" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_85" type="mesh" mesh="digit_mesh_85" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_85_collision" type="mesh" mesh="digit_mesh_85" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_86" type="mesh" mesh="digit_mesh_86" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_86_collision" type="mesh" mesh="digit_mesh_86" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_87" type="mesh" mesh="digit_mesh_87" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_87_collision" type="mesh" mesh="digit_mesh_87" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_88" type="mesh" mesh="digit_mesh_88" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_88_collision" type="mesh" mesh="digit_mesh_88" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_89" type="mesh" mesh="digit_mesh_89" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_89_collision" type="mesh" mesh="digit_mesh_89" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_90" type="mesh" mesh="digit_mesh_90" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_90_collision" type="mesh" mesh="digit_mesh_90" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_91" type="mesh" mesh="digit_mesh_91" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_91_collision" type="mesh" mesh="digit_mesh_91" rgba="0 0 0 0" group="3" mass="0" />
+        <geom name="digit_mesh_92" type="mesh" mesh="digit_mesh_92" rgba=".20 .36 .39 1" group="2" contype="0" conaffinity="0" mass="0" />
+        <geom name="digit_mesh_92_collision" type="mesh" mesh="digit_mesh_92" rgba="0 0 0 0" group="3" mass="0" />
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <position name="right_arm_shoulder_pitch" joint="right_arm_shoulder_pitch" kp="120" kv="12" />
+    <position name="right_arm_shoulder_roll" joint="right_arm_shoulder_roll" kp="120" kv="12" />
+    <position name="right_arm_shoulder_yaw" joint="right_arm_shoulder_yaw" kp="120" kv="12" />
+    <position name="right_arm_elbow" joint="right_arm_elbow" kp="120" kv="12" />
+    <position name="right_arm_wrist_roll" joint="right_arm_wrist_roll" kp="120" kv="12" />
+    <position name="right_arm_wrist_pitch" joint="right_arm_wrist_pitch" kp="120" kv="12" />
+    <position name="right_arm_wrist_yaw" joint="right_arm_wrist_yaw" kp="120" kv="12" />
+  </actuator>
+  <contact>
+    <exclude body1="torso_base" body2="right_arm_shoulder_pitch" />
+    <exclude body1="right_arm_shoulder_pitch" body2="right_arm_shoulder_roll" />
+    <exclude body1="right_arm_shoulder_roll" body2="right_arm_shoulder_yaw" />
+    <exclude body1="right_arm_shoulder_yaw" body2="right_arm_elbow" />
+    <exclude body1="right_arm_elbow" body2="right_arm_wrist_roll" />
+    <exclude body1="right_arm_wrist_roll" body2="right_arm_wrist_pitch" />
+    <exclude body1="right_arm_wrist_pitch" body2="right_arm_wrist_yaw" />
+  </contact>
+</mujoco>

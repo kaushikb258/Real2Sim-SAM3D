@@ -1,0 +1,44 @@
+{
+  "asset_id": "klein_11046",
+  "model": "11046",
+  "name": "Klein Tools Wire Stripper",
+  "source_url": "https://www.mscdirect.com/product/details/01831783",
+  "reference_image": "reference/product.jpg",
+  "image_url": "https://cdn.mscdirect.com/global/images/ProductImages/0183178-24.jpg",
+  "dimensions": {
+    "overall_length": {
+      "inches": 6.25,
+      "meters": 0.15875,
+      "source_section": "Specifications / Overall Length"
+    }
+  },
+  "scale_reference": "overall_length",
+  "status": "reconstructed_pending_simulation_validation",
+  "mass_kg": 0.122,
+  "friction": null,
+  "inertia": null,
+  "retrieved_date": "2026-12-18",
+  "simulation_assumption": "Rigid body in photographed pose for initial pick-and-place.",
+  "reference_image_sha256": "510ac922f4cf550ddb5c9880eb6228e991b80dedb8880469110ac11858c64bc4",
+  "sam_input": {
+    "rgb": "sam_input/rgb.png",
+    "mask": "sam_input/mask.png",
+    "mask_method": "white-background connected component with manually specified wrench crops",
+    "mask_status": "draft_pending_review"
+  },
+  "reconstruction": {
+    "gaussian_ply": "reconstruction/gaussians_raw.ply",
+    "mesh_glb": "reconstruction/mesh_raw.glb",
+    "turntable": "reconstruction/splat_turntable.mp4",
+    "multi_view": "reconstruction/splat_views.jpg",
+    "metric_calibration": "reconstruction/calibration.json"
+  },
+  "calibration": "reconstruction/calibration.json",
+  "mass_source": {
+    "type": "manufacturer_specification",
+    "url": "https://www.kleintools.com/catalog/combination-cutting-tools/wire-strippercutter-16-26-awg-stranded",
+    "field": "Weight (g)",
+    "value": 122,
+    "verified_date": "2026-12-18"
+  }
+}

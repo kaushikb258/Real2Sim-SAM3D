@@ -1,0 +1,37 @@
+{
+  "asset_id": "milwaukee_48_22_6500",
+  "model": "48-22-6500",
+  "name": "Milwaukee 9 in. High-Leverage Lineman Pliers with Crimper",
+  "source_url": "https://www.mscdirect.com/product/details/94961729",
+  "reference_image": "reference/product.jpg",
+  "image_url": "https://cdn.mscdirect.com/global/images/ProductImages/9496172-21.jpg",
+  "dimensions": {
+    "nominal_length": {
+      "inches": 9,
+      "meters": 0.2286,
+      "source_section": "Product title"
+    }
+  },
+  "scale_reference": "nominal_length",
+  "status": "reconstructed_pending_simulation_validation",
+  "mass_kg": null,
+  "friction": null,
+  "inertia": null,
+  "retrieved_date": "2026-12-18",
+  "simulation_assumption": "Rigid body in photographed pose for initial pick-and-place.",
+  "reference_image_sha256": "096e5960b20ff3bedd761dde7a6bf0c847713c9b105df6fcdab7ebec833314e4",
+  "sam_input": {
+    "rgb": "sam_input/rgb.png",
+    "mask": "sam_input/mask.png",
+    "mask_method": "white-background connected component with manually specified wrench crops",
+    "mask_status": "draft_pending_review"
+  },
+  "reconstruction": {
+    "gaussian_ply": "reconstruction/gaussians_raw.ply",
+    "mesh_glb": "reconstruction/mesh_raw.glb",
+    "turntable": "reconstruction/splat_turntable.mp4",
+    "multi_view": "reconstruction/splat_views.jpg",
+    "metric_calibration": "reconstruction/calibration.json"
+  },
+  "calibration": "reconstruction/calibration.json"
+}

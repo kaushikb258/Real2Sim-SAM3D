@@ -1,0 +1,36 @@
+{
+  "units": "meters",
+  "raw_center": [
+    0.00011277198791503906,
+    -2.1457672119140625e-06,
+    -0.11132164299488068
+  ],
+  "affine_matrix": [
+    [
+      1.2707461166254684e-16,
+      -0.6093378468168781,
+      0.0
+    ],
+    [
+      0.5722931737316964,
+      1.3530018146232294e-16,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.5613201249497934
+    ]
+  ],
+  "metric_extents": [
+    0.6096,
+    0.381,
+    0.127
+  ],
+  "origin": "bottom center",
+  "status": "envelope_scaled_pending_collision_and_render_alignment_validation",
+  "notes": [
+    "Anisotropic envelope fit to product dimensions; exact Gaussian covariance transformed.",
+    "Tote collision interior remains separately specified from manufacturer interior dimensions."
+  ]
+}

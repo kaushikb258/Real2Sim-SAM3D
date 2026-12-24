@@ -1,0 +1,19 @@
+{
+  "method": "CoACD",
+  "parts": 12,
+  "seed": 42,
+  "source_mesh": "../mesh_metric.glb",
+  "source_watertight": true,
+  "threshold": 0.05,
+  "max_convex_hull": 16,
+  "status": "provisional_not_grasp_validated",
+  "mass_kg": 0.15,
+  "mass_source": "placeholder estimate, not product specification; must calibrate per asset",
+  "friction": [
+    0.8,
+    0.01,
+    0.001
+  ],
+  "friction_source": "provisional estimate",
+  "caution": "Hull cap may prevent requested concavity threshold; review per-asset logs and geometry. Reconstruction scale limitations also apply."
+}

@@ -1,0 +1,53 @@
+{
+  "asset_id": "uline_s22723blu",
+  "model": "S-22723BLU",
+  "name": "Uline Straight Wall Container 24 x 15 x 5 in, Blue",
+  "role": "source_tote",
+  "source_url": "https://www.uline.com/Product/Detail/S-22723BLU/Straight-Wall-Containers/Straight-Wall-Container-24-x-15-x-5-Blue",
+  "reference_image": "reference/product.jpg",
+  "image_url": "https://img.uline.com/is/image/uline/S-22723BLU?$LargeRHD$=",
+  "reference_image_sha256": "0ef574915c6a7b7d26caedd8c58a4cd7b68ddcd348b84839fba8657171a708e1",
+  "dimensions": {
+    "outside_lwh_inches": [
+      24,
+      15,
+      5
+    ],
+    "outside_lwh_m": [
+      0.6096,
+      0.381,
+      0.127
+    ],
+    "inside_actual_lwh_inches": [
+      21.5,
+      13,
+      4.375
+    ],
+    "inside_actual_lwh_m": [
+      0.5461,
+      0.3302,
+      0.111125
+    ]
+  },
+  "mass_kg": 1.3607771100000001,
+  "material": "polypropylene",
+  "status": "reconstructed_pending_simulation_validation",
+  "notes": [
+    "Actual interior height is 4 3/8 in; product table rounds to 4 1/2 in.",
+    "Open top, no lid. Collision geometry must preserve the cavity."
+  ],
+  "retrieved_date": "2026-12-18",
+  "sam_input": {
+    "rgb": "sam_input/rgb.png",
+    "mask": "sam_input/mask.png",
+    "mask_method": "white-background connected component with manually specified wrench crops",
+    "mask_status": "draft_pending_review"
+  },
+  "reconstruction": {
+    "gaussian_ply": "reconstruction/gaussians_raw.ply",
+    "mesh_glb": "reconstruction/mesh_raw.glb",
+    "turntable": "reconstruction/splat_turntable.mp4",
+    "multi_view": "reconstruction/splat_views.jpg"
+  },
+  "calibration": "reconstruction/calibration.json"
+}
