@@ -180,11 +180,9 @@ PATH="$PWD/.sam3d-env/bin:$PATH" MUJOCO_GL=egl \
 
 Select only episodes whose audits and READY markers pass. The final showcase manifest records source episodes, playback speeds, camera position, and video validation. Presentation speed changes do not modify the underlying training recordings.
 
-## Future pi0.5 policy training
+## pi0.5 training
 
-These demonstrations can be adapted for **pi0.5** fine-tuning using **chin RGB + wrist fisheye RGB**, robot proprioception, and task text as inputs, with recorded robot actions as targets. Side RGB is for review, not a policy input. Object state and other privileged simulator information must remain outside the policy observation.
-
-A model-specific dataset adapter, action normalization/chunking, observation/action alignment checks, and training/evaluation configuration still need to be implemented and validated. The planned single-RTX-5090 approach is LoRA; the local OpenPI revision has a JAX LoRA path. This is a training plan, not a claim of a trained policy, measured training memory, or demonstrated sim-to-real transfer. Training requires a separate explicit go-ahead.
+Data collected from this environment will be used for pi0.5 training.
 
 ## Keeping the repository lightweight
 
