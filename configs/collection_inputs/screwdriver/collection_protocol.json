@@ -20,7 +20,7 @@
   "action_semantics": "13 desired joint angles recorded at native teacher cadence; first 7 arm and 6 coupled finger coordinates. Actuator controls stored separately. No image or action time compression.",
   "input_policy": "RGB chin and wrist plus robot proprioception and task text; object pose privileged replay only",
   "success": "Full pick, transport, release and settled destination containment, unchanged controller criteria; failures retained separately",
-  "training": "not started; JAX pi0.5 LoRA after all 6000 datasets validated and GitHub push",
+  "training": "Policy training is a separate stage after dataset validation",
   "saved_views": [
     "chin_rgb",
     "wrist_fisheye",

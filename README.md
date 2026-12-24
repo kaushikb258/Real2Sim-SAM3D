@@ -129,7 +129,7 @@ Passing IK is only a screening result. Execution must also establish a physical 
 
 ### Collect fresh demonstrations
 
-`collect_green_zone_data.py` samples fresh proposals near successful map support: a bounded 2 mm XY disk and +/-2 degrees yaw. Nearest-neighbor checks use periodic yaw and reject proposals closer to failed support. Frozen 20 mm XY cells reserve validation/test neighborhoods. The collected 6,000 demonstrations use training-support cells; held-out evaluation remains a later step.
+`collect_green_zone_data.py` samples fresh proposals near successful map support: a bounded 2 mm XY disk and +/-2 degrees yaw. Nearest-neighbor checks use periodic yaw and reject proposals closer to failed support. Frozen 20 mm XY cells reserve validation/test neighborhoods. Collection uses training-support cells; held-out evaluation is a separate step.
 
 Initialize from the published support labels and scenes (only once, after extracting runtime assets):
 
@@ -150,7 +150,7 @@ PATH="$PWD/.sam3d-env/bin:$PATH" MUJOCO_GL=egl \
   .sam3d-env/bin/python scripts/render_green_zone_data.py --item screwdriver --limit 1
 ```
 
-The full orchestrator is `run_green_zone_collection.py`: two CPU physics workers and one GPU renderer, progressing sequentially through screwdriver, pliers, and wrench to 2,000 successful recordings each. It resumes existing results and never launches training. The existing local collection is already complete; do not rerun `--prepare` against it.
+The full orchestrator is `run_green_zone_collection.py`: two CPU physics workers and one GPU renderer, progressing sequentially through screwdriver, pliers, and wrench to the configured recording target. It resumes existing results and never launches training. Do not rerun initialization against an existing collection.
 
 ### Saved episode format
 
@@ -188,4 +188,4 @@ A model-specific dataset adapter, action normalization/chunking, observation/act
 
 ## Keeping the repository lightweight
 
-Git stores source, frozen support labels/configuration, documentation, source photos/masks, and curated metric SAM 3D assets. Model weights, all 6,000 episode recordings, environments, caches, raw reconstruction duplicates are excluded. The three approved MP4 demonstrations are included; native robot/room runtime assets are a separate release download. See [THIRD_PARTY.md](THIRD_PARTY.md) for provenance and upstream terms.
+Git stores source, frozen support labels/configuration, documentation, source photos/masks, and curated metric SAM 3D assets. Model weights, episode recordings, environments, caches, raw reconstruction duplicates are excluded. The three approved MP4 demonstrations are included; native robot/room runtime assets are a separate release download. See [THIRD_PARTY.md](THIRD_PARTY.md) for provenance and upstream terms.

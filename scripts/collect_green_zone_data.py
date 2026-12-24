@@ -59,7 +59,7 @@ def prepare():
             action_semantics='13 desired joint angles recorded at native teacher cadence; first 7 arm and 6 coupled finger coordinates. Actuator controls stored separately. No image or action time compression.',
             input_policy='RGB chin and wrist plus robot proprioception and task text; object pose privileged replay only',
             success='Full pick, transport, release and settled destination containment, unchanged controller criteria; failures retained separately',
-            training='not started; JAX pi0.5 LoRA after all 6000 datasets validated and GitHub push'))
+            training='Policy training is a separate stage after dataset validation'))
     dump(OUT/'plan.json',dict(target_per_item=2000,target_total=6000,order=['collect_and_validate','push_simulator_to_github','pi05_lora_training'],training_started=False,github_destination='deferred by user',gpu='one RTX 5090',status='physics collection prepared; rendering/export pending'))
 
 def worker_init(name):

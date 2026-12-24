@@ -55,11 +55,9 @@ Dataset: `outputs/digit_stanley_wrench_best2_24000/` (historical directory name;
 - Unique pose, successful-candidate physics audit, and matching candidate spawn checks passed.
 - Proposed reduced continuation was never executed. Job stopped; progress monitor removed.
 
-## Authorized collection — 2,000 successful episodes per item
+## Demonstration collection procedure
 
-User authorized 2,000 fresh successful pick-and-place demonstrations for each of screwdriver, pliers and wrench: 6,000 total. First validate one complete recording per item, then collect the remaining episodes. Use the single RTX 5090 for rendering; pi0.5 LoRA training is a later stage. The local OpenPI implementation supports LoRA via JAX, not its current PyTorch training path; actual training memory still requires a smoke test.
-
-Required order: (1) collect and validate all 6,000 episodes including RGB/state/action data, (2) choose GitHub destination with user and push simulator code, (3) start pi0.5 LoRA training. No training during collection. GitHub destination decision deferred until collection is complete.
+Validate a complete recording per item before scaling collection. Use the GPU for rendering; VLA fine-tuning is a separate stage.
 
 Sample fresh positions and periodic yaw near observed successful poses, including successful angle neighborhoods of yellow XY locations. Green/yellow plot colors summarize tested-angle success fractions; no fixed numerical zone thresholds or continuous boundary have been established. Use nearest-neighbor support and physics validation, not a fitted probability function. Balance coverage across XY/yaw neighborhoods rather than repeatedly sampling easy points. Collection v1 samples uniformly across training XY locations having successes, then across their successful yaw anchors; it includes supported yellow neighborhoods without assigning unsupported continuous-zone labels or a fixed green/yellow quota. Fresh perturbations are bounded to a 2 mm XY disk and +/-2 degrees yaw; the nearest labeled neighbor in scaled periodic XY/yaw must be successful. Frozen 20 mm XY cells reserve validation/test regions before new sampling.
 
@@ -67,7 +65,7 @@ Count complete successful trajectories, not attempted starts, frames, or repeate
 
 Reserve spatial/yaw neighborhoods and randomization seeds for validation and test before generating training data; do not split adjacent video frames across sets. Evaluate fresh rollouts per object and zone. Any future physical deployment needs real-robot evaluation; simulation success does not establish sim-to-real transfer.
 
-Collection completed locally in `outputs/green_zone_6000_v1`: 2,000 successful recordings per item, 6,000 total. A physics success counts as a complete collected episode only after all three image streams and synchronization checks have READY markers. Training remains stopped until a separate explicit go-ahead.
+A physics success counts as a complete recorded episode only after all three image streams and synchronization checks have READY markers.
 
 ## Accepted release behavior
 
