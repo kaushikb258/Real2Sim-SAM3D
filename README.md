@@ -18,6 +18,22 @@ Each approximately one-minute video contains **two complete successful episodes*
 
 All three compact demonstration videos are included directly in `docs/videos/`. The original recorded training data remains at its native timing.
 
+## Camera views
+
+One synchronized scene per item during transfer. Left to right: **chin RGB**, **wrist fisheye RGB**, and **side-view RGB**.
+
+### Screwdriver
+
+![Screwdriver transfer: chin RGB, wrist fisheye RGB, and side-view RGB](docs/images/screwdriver_camera_views.jpg)
+
+### Pliers
+
+![Pliers transfer: chin RGB, wrist fisheye RGB, and side-view RGB](docs/images/pliers_camera_views.jpg)
+
+### Wrench
+
+![Wrench transfer: chin RGB, wrist fisheye RGB, and side-view RGB](docs/images/wrench_camera_views.jpg)
+
 ## Pipeline
 
 1. Prepare object images and inspect foreground masks.

@@ -1,0 +1,38 @@
+{
+  "screwdriver": {
+    "episode": 0,
+    "frame": 471,
+    "time_seconds": 47.119999999980884,
+    "stage": "transfer",
+    "views": [
+      "chin_rgb",
+      "wrist_fisheye",
+      "side_rgb"
+    ],
+    "source": "Original synchronized RGB frames; no synthesized content"
+  },
+  "pliers": {
+    "episode": 0,
+    "frame": 421,
+    "time_seconds": 42.11999999999254,
+    "stage": "transfer",
+    "views": [
+      "chin_rgb",
+      "wrist_fisheye",
+      "side_rgb"
+    ],
+    "source": "Original synchronized RGB frames; no synthesized content"
+  },
+  "wrench": {
+    "episode": 0,
+    "frame": 502,
+    "time_seconds": 50.21999999997366,
+    "stage": "transfer",
+    "views": [
+      "chin_rgb",
+      "wrist_fisheye",
+      "side_rgb"
+    ],
+    "source": "Original synchronized RGB frames; no synthesized content"
+  }
+}
